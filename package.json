@@ -1,0 +1,10 @@
+{
+  "name": "player-props",
+  "private": true,
+  "description": "Modelo de player props NBA: errores de cuota y de línea",
+  "scripts": {
+    "test": "node tests/props-nba.test.js",
+    "props": "node scripts/props-nba.js"
+  },
+  "engines": { "node": ">=18" }
+}
