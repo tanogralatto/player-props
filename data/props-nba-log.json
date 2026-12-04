@@ -23638,8 +23638,12 @@
    "ev": 0.17909554655550197,
    "grade": "A",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 2.358900387581412,
+    "bookOdds": 2.3
+   },
+   "clv": 0.22938637649442195,
    "result": null
   },
   {
@@ -23659,8 +23663,12 @@
    "ev": 0.17726034975170535,
    "grade": "A",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 4.070955111078445,
+    "bookOdds": 4.2
+   },
+   "clv": 0.007134662045895412,
    "result": null
   },
   {
@@ -23680,8 +23688,12 @@
    "ev": 0.1661705082364957,
    "grade": "A",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 3.598311688311689,
+    "bookOdds": 3.45
+   },
+   "clv": 0.2089002779081095,
    "result": null
   },
   {
@@ -23701,8 +23713,12 @@
    "ev": 0.15026699033405655,
    "grade": "A",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 3.6059006944251193,
+    "bookOdds": 3.43
+   },
+   "clv": 0.12315905045900943,
    "result": null
   },
   {
@@ -23722,8 +23738,12 @@
    "ev": 0.14285714285714302,
    "grade": "A",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 2.8818181818181823,
+    "bookOdds": 3.1
+   },
+   "clv": 0.11041009463722395,
    "result": null
   },
   {
@@ -23745,7 +23765,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 12,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "880849|nba:1631321|player_rebounds|4.5|Over",
@@ -23766,7 +23790,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 4,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "880849|nba:201950|player_points|16.5|Over",
@@ -23787,7 +23815,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 12,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "880849|nba:203994|player_points_rebounds_assists|24.5|Over",
@@ -23808,7 +23840,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 11,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "880849|nba:203994|player_points_rebounds_assists|19.5|Over",
@@ -23829,7 +23865,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 11,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "880849|nba:1629637|player_points|10.5|Over",
@@ -23850,7 +23890,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 16,
+    "outcome": "win",
+    "profit": 2.4
+   }
   },
   {
    "id": "919251|nba:1643516|player_rebounds|4.5|Over",
@@ -23869,8 +23913,12 @@
    "ev": 0.10007438496208443,
    "grade": "A",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 2.319533073929961,
+    "bookOdds": 2.4
+   },
+   "clv": 0.034691001811715694,
    "result": null
   },
   {
@@ -23890,8 +23938,12 @@
    "ev": 0.09512692823950575,
    "grade": "A",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 2.550353773584906,
+    "bookOdds": 2.45
+   },
+   "clv": -0.00013871549452082466,
    "result": null
   },
   {
@@ -23911,8 +23963,12 @@
    "ev": 0.09344349724236145,
    "grade": "A",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 3.2362512873326468,
+    "bookOdds": 3.02
+   },
+   "clv": -0.023561608961303437,
    "result": null
   },
   {
@@ -23934,7 +23990,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 5,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "880849|nba:1629637|player_points|11.5|Over",
@@ -23955,7 +24015,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 16,
+    "outcome": "win",
+    "profit": 3.1500000000000004
+   }
   },
   {
    "id": "919103|nba:1629014|player_points_rebounds_assists|13.5|Over",
@@ -23974,8 +24038,12 @@
    "ev": 0.09111799810894694,
    "grade": "A",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 2.267276107012354,
+    "bookOdds": null
+   },
+   "clv": 0.023254288626153308,
    "result": null
   },
   {
@@ -23997,7 +24065,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 4,
+    "outcome": "win",
+    "profit": 1.5
+   }
   },
   {
    "id": "880849|nba:1641739|player_points_rebounds_assists|22.5|Over",
@@ -24018,7 +24090,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 27,
+    "outcome": "win",
+    "profit": 2.3
+   }
   },
   {
    "id": "919251|nba:1642264|player_points_rebounds_assists|34.5|Over",
@@ -24037,8 +24113,12 @@
    "ev": 0.0839336311862664,
    "grade": "A",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 4.075159407799704,
+    "bookOdds": 4
+   },
+   "clv": 0.06253512235927272,
    "result": null
   },
   {
@@ -24058,8 +24138,12 @@
    "ev": 0.08283818037753465,
    "grade": "A",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 2.0555099329613262,
+    "bookOdds": 1.9523809523809523
+   },
+   "clv": 0.19191834625208593,
    "result": null
   },
   {
@@ -24081,7 +24165,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 2,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "880849|nba:1630703|player_points|16.5|Over",
@@ -24102,7 +24190,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 26,
+    "outcome": "win",
+    "profit": 2.35
+   }
   },
   {
    "id": "880849|nba:1642846|player_points_rebounds_assists|24.5|Over",
@@ -24123,7 +24215,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 25,
+    "outcome": "win",
+    "profit": 1.94
+   }
   },
   {
    "id": "880849|nba:203994|player_assists|6.5|Under",
@@ -24144,7 +24240,11 @@
    "type": "cuota",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 2,
+    "outcome": "win",
+    "profit": 1.15
+   }
   },
   {
    "id": "880849|nba:1642846|player_assists|2.5|Over",
@@ -24165,7 +24265,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 4,
+    "outcome": "win",
+    "profit": 2.25
+   }
   },
   {
    "id": "919251|nba:1642258|player_points_rebounds_assists|17.5|Over",
@@ -24184,8 +24288,12 @@
    "ev": 0.07408845618179072,
    "grade": "A",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 2.802179445148797,
+    "bookOdds": 2.8
+   },
+   "clv": -0.0007777678737064253,
    "result": null
   },
   {
@@ -24205,8 +24313,12 @@
    "ev": 0.07308598012750545,
    "grade": "A",
    "type": "cuota",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 1.7082273695786652,
+    "bookOdds": 1.7692307692307692
+   },
+   "clv": 0.09444752536217305,
    "result": null
   },
   {
@@ -24226,8 +24338,12 @@
    "ev": 0.07058713099987068,
    "grade": "A",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 2.8084413810649886,
+    "bookOdds": 2.9
+   },
+   "clv": 0.06820815995182716,
    "result": null
   },
   {
@@ -24247,8 +24363,12 @@
    "ev": 0.06966581865456756,
    "grade": "A",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 2.745419522792298,
+    "bookOdds": null
+   },
+   "clv": 0.1655777827154663,
    "result": null
   },
   {
@@ -24268,8 +24388,12 @@
    "ev": 0.06612149532710276,
    "grade": "A",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 2.6712697632376026,
+    "bookOdds": 2.65
+   },
+   "clv": -0.0266801070481264,
    "result": null
   },
   {
@@ -24289,8 +24413,12 @@
    "ev": 0.06549281841335453,
    "grade": "A",
    "type": "cuota",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 2.2384317735641557,
+    "bookOdds": 2.25
+   },
+   "clv": 0.005168004927585956,
    "result": null
   },
   {
@@ -24312,7 +24440,11 @@
    "type": "cuota",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 22,
+    "outcome": "win",
+    "profit": 1.2000000000000002
+   }
   },
   {
    "id": "880849|nba:203994|player_assists|6.5|Over",
@@ -24333,7 +24465,11 @@
    "type": "cuota",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 2,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "880849|nba:1642270|player_points|14.5|Over",
@@ -24354,7 +24490,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 13,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "880849|nba:1630703|player_points|15.5|Over",
@@ -24375,7 +24515,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 26,
+    "outcome": "win",
+    "profit": 1.7999999999999998
+   }
   },
   {
    "id": "880849|nba:1641729|player_assists|2.5|Over",
@@ -24396,7 +24540,11 @@
    "type": "cuota",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 3,
+    "outcome": "win",
+    "profit": 1.4100000000000001
+   }
   },
   {
    "id": "919103|nba:1629652|player_rebounds|3.5|Over",
@@ -24415,8 +24563,12 @@
    "ev": 0.060786853947906616,
    "grade": "A",
    "type": "cuota",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 2.320945203194946,
+    "bookOdds": 2.17
+   },
+   "clv": 0.055604413506790795,
    "result": null
   },
   {
@@ -24438,7 +24590,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 3,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919103|nba:1630178|player_points|26.5|Over",
@@ -24457,8 +24613,12 @@
    "ev": 0.058174904942965844,
    "grade": "A",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 2.334929717882803,
+    "bookOdds": 2.15
+   },
+   "clv": -0.057787485785717796,
    "result": null
   },
   {
@@ -24478,8 +24638,12 @@
    "ev": 0.05763117678544272,
    "grade": "A",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 2.431656024837443,
+    "bookOdds": 2.35
+   },
+   "clv": -0.033580417626256076,
    "result": null
   },
   {
@@ -24501,7 +24665,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 25,
+    "outcome": "win",
+    "profit": 0.7518796992481203
+   }
   },
   {
    "id": "880849|nba:1642270|player_threes|1.5|Over",
@@ -24522,7 +24690,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 0,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "880849|nba:1630703|player_points_rebounds_assists|22.5|Over",
@@ -24543,7 +24715,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 31,
+    "outcome": "win",
+    "profit": 2.25
+   }
   },
   {
    "id": "919103|nba:1630178|player_assists|6.5|Over",
@@ -24562,8 +24738,12 @@
    "ev": 0.051496782616805126,
    "grade": "A",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 2.451172161172161,
+    "bookOdds": 2.4
+   },
+   "clv": -0.05351405472450932,
    "result": null
   },
   {
@@ -24583,8 +24763,12 @@
    "ev": 0.051038207703802074,
    "grade": "A",
    "type": "cuota",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 1.2637858090372212,
+    "bookOdds": null
+   },
+   "clv": 0.10036446845324809,
    "result": null
   },
   {
@@ -24606,7 +24790,11 @@
    "type": "cuota",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 11,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919103|nba:1630178|player_assists|5.5|Over",
@@ -24625,8 +24813,12 @@
    "ev": 0.049318858485418504,
    "grade": "A",
    "type": "cuota",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 1.8784182569348813,
+    "bookOdds": 1.8695652173913042
+   },
+   "clv": 0.01632897893894958,
    "result": null
   },
   {
@@ -24646,8 +24838,12 @@
    "ev": 0.047069063584256776,
    "grade": "A",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 3.082183173939944,
+    "bookOdds": 2.85
+   },
+   "clv": 0.0057805863748456865,
    "result": null
   },
   {
@@ -24667,8 +24863,12 @@
    "ev": 0.045680238331678114,
    "grade": "A",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 3.602151311940231,
+    "bookOdds": null
+   },
+   "clv": 0.0826863344336688,
    "result": null
   },
   {
@@ -24690,7 +24890,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 13,
+    "outcome": "win",
+    "profit": 1.2000000000000002
+   }
   },
   {
    "id": "919103|nba:1630598|player_points|14.5|Over",
@@ -24709,8 +24913,12 @@
    "ev": 0.04448107568580606,
    "grade": "A",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 3.5613940469835064,
+    "bookOdds": 3.25
+   },
+   "clv": -0.045317660684081496,
    "result": null
   },
   {
@@ -24730,8 +24938,12 @@
    "ev": 0.042597402597402745,
    "grade": "A",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 2.177659574468085,
+    "bookOdds": 2.1
+   },
+   "clv": 0.02403517342452388,
    "result": null
   },
   {
@@ -24751,8 +24963,12 @@
    "ev": 0.04245332006261937,
    "grade": "A",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 2.8614492428784644,
+    "bookOdds": 2.5
+   },
+   "clv": 0.04841978499753541,
    "result": null
   },
   {
@@ -24774,7 +24990,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 16,
+    "outcome": "win",
+    "profit": 1.27
+   }
   },
   {
    "id": "880849|nba:1641739|player_assists|1.5|Over",
@@ -24795,7 +25015,11 @@
    "type": "cuota",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 1,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "880849|nba:1629630|player_points|17.5|Under",
@@ -24816,7 +25040,11 @@
    "type": "cuota",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 14,
+    "outcome": "win",
+    "profit": 1.17
+   }
   },
   {
    "id": "880849|nba:1630166|player_points|24.5|Over",
@@ -24837,7 +25065,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 27,
+    "outcome": "win",
+    "profit": 1.08
+   }
   },
   {
    "id": "919103|nba:1631230|player_points|7.5|Under",
@@ -24856,8 +25088,12 @@
    "ev": 0.5464972898630895,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 2.8334485141672436,
+    "bookOdds": 2.6
+   },
+   "clv": 0.12936585365853626,
    "result": null
   },
   {
@@ -24877,8 +25113,12 @@
    "ev": 0.4779487304842409,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 3.4661947459945974,
+    "bookOdds": 3.4
+   },
+   "clv": -0.09122244108181754,
    "result": null
   },
   {
@@ -24900,7 +25140,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 0,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919251|nba:1642264|player_points_rebounds_assists|29.5|Over",
@@ -24919,8 +25163,12 @@
    "ev": 0.34070796460176966,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 2.1925225225225224,
+    "bookOdds": 2.17
+   },
+   "clv": 0.3819698401610716,
    "result": null
   },
   {
@@ -24940,8 +25188,12 @@
    "ev": 0.26947978207794065,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 3.7411681803397765,
+    "bookOdds": 3.5
+   },
+   "clv": 0.002360711744164634,
    "result": null
   },
   {
@@ -24961,8 +25213,12 @@
    "ev": 0.2684990717001128,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 2.7741330834114337,
+    "bookOdds": 2.75
+   },
+   "clv": -0.044746621621621574,
    "result": null
   },
   {
@@ -24982,8 +25238,12 @@
    "ev": 0.2566135711404782,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 2.1568667376412796,
+    "bookOdds": 2.1
+   },
+   "clv": 0.1822705387856487,
    "result": null
   },
   {
@@ -25003,8 +25263,12 @@
    "ev": 0.2245159699099768,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 2.805612520237453,
+    "bookOdds": 2.6
+   },
+   "clv": -0.002000461644995233,
    "result": null
   },
   {
@@ -25024,8 +25288,12 @@
    "ev": 0.21646400483612815,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 3.349596588797702,
+    "bookOdds": 3.2
+   },
+   "clv": -0.029733905608451572,
    "result": null
   },
   {
@@ -25047,7 +25315,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 2,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919251|nba:1629640|player_rebounds|5.5|Over",
@@ -25066,8 +25338,12 @@
    "ev": 0.1951125160820566,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 3.538871604985399,
+    "bookOdds": 3.5
+   },
+   "clv": 0.01727341419465067,
    "result": null
   },
   {
@@ -25089,7 +25365,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 4,
+    "outcome": "win",
+    "profit": 2.75
+   }
   },
   {
    "id": "919251|nba:202681|player_threes|1.5|Under",
@@ -25108,8 +25388,12 @@
    "ev": 0.18508374591804522,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 4.743567251461989,
+    "bookOdds": 4.25
+   },
+   "clv": -0.051346853233064205,
    "result": null
   },
   {
@@ -25129,8 +25413,12 @@
    "ev": 0.1618721888818011,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 4.16761345334342,
+    "bookOdds": 4.4
+   },
+   "clv": 0.05576010089662975,
    "result": null
   },
   {
@@ -25150,8 +25438,12 @@
    "ev": 0.15476364321582325,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 5.337643706069578,
+    "bookOdds": null
+   },
+   "clv": -0.2655935435438558,
    "result": null
   },
   {
@@ -25171,8 +25463,12 @@
    "ev": 0.15412807388303928,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 2.605988731404387,
+    "bookOdds": null
+   },
+   "clv": -0.017647325504590028,
    "result": null
   },
   {
@@ -25194,7 +25490,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 3,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "880849|nba:1641718|player_points_rebounds_assists|30.5|Over",
@@ -25215,7 +25515,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 25,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919251|nba:1629655|player_points_rebounds_assists|18.5|Over",
@@ -25234,8 +25538,12 @@
    "ev": 0.13337954086532489,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 2.7760603820236414,
+    "bookOdds": 2.5700000000000003
+   },
+   "clv": 0.015828048359787017,
    "result": null
   },
   {
@@ -25255,8 +25563,12 @@
    "ev": 0.13103594669899543,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 2.998151370935562,
+    "bookOdds": 3.5
+   },
+   "clv": 0.1673860212427627,
    "result": null
   },
   {
@@ -25276,8 +25588,12 @@
    "ev": 0.1267206477732794,
    "grade": "B",
    "type": "cuota",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 2.138888888888889,
+    "bookOdds": 2.2
+   },
+   "clv": 0.07532467532467524,
    "result": null
   },
   {
@@ -25297,8 +25613,12 @@
    "ev": 0.12630732099758646,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 3.738961038961038,
+    "bookOdds": 3.75
+   },
+   "clv": 0.06981590830149376,
    "result": null
   },
   {
@@ -25318,8 +25638,12 @@
    "ev": 0.11503139799295048,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 2.858834367879942,
+    "bookOdds": 2.65
+   },
+   "clv": -0.07304878177843155,
    "result": null
   },
   {
@@ -25339,8 +25663,12 @@
    "ev": 0.11168799438047827,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 3.538871604985399,
+    "bookOdds": 3.7
+   },
+   "clv": 0.13030379354961186,
    "result": null
   },
   {
@@ -25360,8 +25688,12 @@
    "ev": 0.11129153841147699,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 3.103030303030303,
+    "bookOdds": 2.85
+   },
+   "clv": -0.0654296875,
    "result": null
   },
   {
@@ -25381,8 +25713,12 @@
    "ev": 0.11062099238283785,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 2.246638655462185,
+    "bookOdds": 2.65
+   },
+   "clv": 0.3798391621469983,
    "result": null
   },
   {
@@ -25402,8 +25738,12 @@
    "ev": 0.10728456292622446,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 2.655925925925926,
+    "bookOdds": 2.55
+   },
+   "clv": -0.07753451401478173,
    "result": null
   },
   {
@@ -25423,8 +25763,12 @@
    "ev": 0.10511092030724134,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 3.0029266789895255,
+    "bookOdds": 2.75
+   },
+   "clv": -0.03427545524493458,
    "result": null
   },
   {
@@ -25444,8 +25788,12 @@
    "ev": 0.1027823920265778,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 2.376305220883534,
+    "bookOdds": 2.25
+   },
+   "clv": -0.011069798884569826,
    "result": null
   },
   {
@@ -25465,8 +25813,12 @@
    "ev": 0.10180084255358546,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 4.505095595047587,
+    "bookOdds": 4
+   },
+   "clv": -0.11211650993662248,
    "result": null
   },
   {
@@ -25486,8 +25838,12 @@
    "ev": 0.10180084255358546,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 4.415142303877909,
+    "bookOdds": 4
+   },
+   "clv": -0.09402693623561831,
    "result": null
   },
   {
@@ -25507,8 +25863,12 @@
    "ev": 0.10139051211605032,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 4.787849430858425,
+    "bookOdds": 4.25
+   },
+   "clv": -0.16455183945021623,
    "result": null
   },
   {
@@ -25528,8 +25888,12 @@
    "ev": 0.09888759754275256,
    "grade": "B",
    "type": "cuota",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 4.790954500736227,
+    "bookOdds": 4.5
+   },
+   "clv": -0.06072996533185937,
    "result": null
   },
   {
@@ -25549,8 +25913,12 @@
    "ev": 0.0984120366264114,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 2.4632075471698114,
+    "bookOdds": 2.35
+   },
+   "clv": -0.08655687476062812,
    "result": null
   },
   {
@@ -25572,7 +25940,11 @@
    "type": "cuota",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 1,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919103|nba:1630552|player_assists|5.5|Under",
@@ -25591,8 +25963,12 @@
    "ev": 0.09204368174726962,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 3.166666666666667,
+    "bookOdds": 3
+   },
+   "clv": 0.10526315789473673,
    "result": null
   },
   {
@@ -25612,8 +25988,12 @@
    "ev": 0.09142811970421261,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 2.3363501727826232,
+    "bookOdds": 2.2
+   },
+   "clv": 0.027243273700521042,
    "result": null
   },
   {
@@ -25633,8 +26013,12 @@
    "ev": 0.09137079018468475,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 3.128509706439394,
+    "bookOdds": 2.95
+   },
+   "clv": -0.05705902272636976,
    "result": null
   },
   {
@@ -25654,8 +26038,12 @@
    "ev": 0.09056684622918731,
    "grade": "B",
    "type": "cuota",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 2.0245740498034075,
+    "bookOdds": 2.15
+   },
+   "clv": 0.11134487781194369,
    "result": null
   },
   {
@@ -25675,8 +26063,12 @@
    "ev": 0.08499095840867987,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 2.2210866370562514,
+    "bookOdds": 2.15
+   },
+   "clv": 0.08055217656024172,
    "result": null
   },
   {
@@ -25696,8 +26088,12 @@
    "ev": 0.08333333333333326,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 2.6623864324651723,
+    "bookOdds": 2.55
+   },
+   "clv": -0.023432523432523222,
    "result": null
   },
   {
@@ -25719,7 +26115,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 26,
+    "outcome": "win",
+    "profit": 3
+   }
   },
   {
    "id": "919103|nba:1630178|player_rebounds|2.5|Under",
@@ -25738,8 +26138,12 @@
    "ev": 0.08144501091543632,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 3.543483374649158,
+    "bookOdds": 3.1
+   },
+   "clv": -0.040492182262140464,
    "result": null
   },
   {
@@ -25759,8 +26163,12 @@
    "ev": 0.07996275990483093,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 3.736588945701682,
+    "bookOdds": 3.3
+   },
+   "clv": -0.036554447836389614,
    "result": null
   },
   {
@@ -25780,8 +26188,12 @@
    "ev": 0.07818988096347224,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 2.2282706965060433,
+    "bookOdds": null
+   },
+   "clv": 0.09950734614139622,
    "result": null
   },
   {
@@ -25801,8 +26213,12 @@
    "ev": 0.07683058369679552,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 2.345521188348016,
+    "bookOdds": 2.2
+   },
+   "clv": 0.04454396411808581,
    "result": null
   },
   {
@@ -25824,7 +26240,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 15,
+    "outcome": "win",
+    "profit": 1.7000000000000002
+   }
   },
   {
    "id": "919103|nba:1629652|player_points|8.5|Under",
@@ -25843,8 +26263,12 @@
    "ev": 0.07532467532467524,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 2.30686274509804,
+    "bookOdds": 2.15
+   },
+   "clv": -0.002974925626859748,
    "result": null
   },
   {
@@ -25864,8 +26288,12 @@
    "ev": 0.07457240592930447,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 2.6999999999999997,
+    "bookOdds": 2.83
+   },
+   "clv": 0.125925925925926,
    "result": null
   },
   {
@@ -25885,8 +26313,12 @@
    "ev": 0.07426892725100909,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 2.4950751451215307,
+    "bookOdds": 2.35
+   },
+   "clv": -0.018065646323183193,
    "result": null
   },
   {
@@ -25906,8 +26338,12 @@
    "ev": 0.07343528665667454,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 4.397648737980773,
+    "bookOdds": 4.25
+   },
+   "clv": -0.03357447280988779,
    "result": null
   },
   {
@@ -25929,7 +26365,11 @@
    "type": "cuota",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 2,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919251|nba:1629023|player_assists|1.5|Under",
@@ -25948,8 +26388,12 @@
    "ev": 0.06974459724950899,
    "grade": "B",
    "type": "cuota",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 1.7401878459911675,
+    "bookOdds": 1.78125
+   },
+   "clv": 0.05352611073381719,
    "result": null
   },
   {
@@ -25971,7 +26415,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 4,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919251|nba:202681|player_points|24.5|Under",
@@ -25990,8 +26438,12 @@
    "ev": 0.06619797696424712,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 1.6564102564102567,
+    "bookOdds": 1.625
+   },
+   "clv": 0.02007046012597402,
    "result": null
   },
   {
@@ -26013,7 +26465,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 13,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919251|nba:1630170|player_points|8.5|Under",
@@ -26032,8 +26488,12 @@
    "ev": 0.0659507779413504,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 2.9705799976660057,
+    "bookOdds": 2.7
+   },
+   "clv": -0.09108658843680395,
    "result": null
   },
   {
@@ -26053,8 +26513,12 @@
    "ev": 0.0643105328816409,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 2.3214841808845454,
+    "bookOdds": 2.15
+   },
+   "clv": 0.0338213888175356,
    "result": null
   },
   {
@@ -26076,7 +26540,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 3,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919103|nba:1630598|player_rebounds|1.5|Under",
@@ -26095,8 +26563,12 @@
    "ev": 0.06388397642696764,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 4.505095595047587,
+    "bookOdds": 4
+   },
+   "clv": -0.05662379180766142,
    "result": null
   },
   {
@@ -26118,7 +26590,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 4,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919103|nba:1629638|player_points|20.5|Under",
@@ -26137,8 +26613,12 @@
    "ev": 0.05933545993484857,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 2.0689506571859515,
+    "bookOdds": 2
+   },
+   "clv": 0.06334097063111854,
    "result": null
   },
   {
@@ -26158,8 +26638,12 @@
    "ev": 0.058174904942966066,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 2.3196120689655175,
+    "bookOdds": 2.25
+   },
+   "clv": -0.05156554863885543,
    "result": null
   },
   {
@@ -26179,8 +26663,12 @@
    "ev": 0.058156456120090905,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 2.1964577202820497,
+    "bookOdds": 2.1
+   },
+   "clv": 0.0016127238349461503,
    "result": null
   },
   {
@@ -26202,7 +26690,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 12,
+    "outcome": "win",
+    "profit": 1.2000000000000002
+   }
   },
   {
    "id": "880849|nba:1631321|player_points_rebounds_assists|13.5|Over",
@@ -26223,7 +26715,11 @@
    "type": "cuota",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 8,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "880849|nba:1641739|player_points|13.5|Over",
@@ -26244,7 +26740,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 18,
+    "outcome": "win",
+    "profit": 1.7000000000000002
+   }
   },
   {
    "id": "919251|nba:1629640|player_rebounds|4.5|Over",
@@ -26263,8 +26763,12 @@
    "ev": 0.05576723242119841,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 2.33755060728745,
+    "bookOdds": 2.35
+   },
+   "clv": 0.026715739337518585,
    "result": null
   },
   {
@@ -26284,8 +26788,12 @@
    "ev": 0.05532994923857859,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 2.2234453781512604,
+    "bookOdds": 2.1
+   },
+   "clv": -0.010544616198646883,
    "result": null
   },
   {
@@ -26307,7 +26815,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 2,
+    "outcome": "win",
+    "profit": 0.6711409395973154
+   }
   },
   {
    "id": "919103|nba:1642845|player_rebounds|4.5|Under",
@@ -26326,8 +26838,12 @@
    "ev": 0.05371423332228531,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 3.1688786776487716,
+    "bookOdds": 3.5
+   },
+   "clv": 0.1360485415210373,
    "result": null
   },
   {
@@ -26349,7 +26865,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 12,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919103|nba:1630552|player_points|22.5|Under",
@@ -26368,8 +26888,12 @@
    "ev": 0.05317258883248721,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 2.041322314049587,
+    "bookOdds": 1.9090909090909092
+   },
+   "clv": 0.05323886639676112,
    "result": null
   },
   {
@@ -26391,7 +26915,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 14,
+    "outcome": "win",
+    "profit": 2.45
+   }
   },
   {
    "id": "919103|nba:1630552|player_points_rebounds_assists|39.5|Under",
@@ -26410,8 +26938,12 @@
    "ev": 0.05269922879177358,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 2.0764148928269837,
+    "bookOdds": 2
+   },
+   "clv": 0.0835984695412606,
    "result": null
   },
   {
@@ -26433,7 +26965,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 4,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "880849|nba:1629006|player_rebounds|2.5|Over",
@@ -26454,7 +26990,11 @@
    "type": "cuota",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 3,
+    "outcome": "win",
+    "profit": 0.9090909090909092
+   }
   },
   {
    "id": "919103|nba:1629638|player_points|22.5|Over",
@@ -26473,8 +27013,12 @@
    "ev": 0.050243864065449895,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 2.382352027341929,
+    "bookOdds": 2.1
+   },
+   "clv": -0.07654285565235519,
    "result": null
   },
   {
@@ -26494,8 +27038,12 @@
    "ev": 0.049770777616957806,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 2.0850522026992615,
+    "bookOdds": 2.05
+   },
+   "clv": 0.031149242794333176,
    "result": null
   },
   {
@@ -26515,8 +27063,12 @@
    "ev": 0.0495376110472856,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 1.634920634920635,
+    "bookOdds": 1.6493506493506493
+   },
+   "clv": 0.07153806847215116,
    "result": null
   },
   {
@@ -26538,7 +27090,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 18,
+    "outcome": "win",
+    "profit": 2.95
+   }
   },
   {
    "id": "880849|nba:1641739|player_points|12.5|Over",
@@ -26559,7 +27115,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 18,
+    "outcome": "win",
+    "profit": 1.25
+   }
   },
   {
    "id": "919103|nba:1630168|player_assists|2.5|Over",
@@ -26578,8 +27138,12 @@
    "ev": 0.045753114382786064,
    "grade": "B",
    "type": "cuota",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 2.004052849152955,
+    "bookOdds": 2.1
+   },
+   "clv": 0.04787655719139283,
    "result": null
   },
   {
@@ -26601,7 +27165,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 27,
+    "outcome": "win",
+    "profit": 1.88
+   }
   },
   {
    "id": "919103|nba:1629638|player_points_rebounds_assists|26.5|Under",
@@ -26620,8 +27188,12 @@
    "ev": 0.04397762225993018,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 2.130434782608696,
+    "bookOdds": 2
+   },
+   "clv": 0.03265306122448974,
    "result": null
   },
   {
@@ -26641,8 +27213,12 @@
    "ev": 0.04379432624113466,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 2.0308945316411107,
+    "bookOdds": 1.9090909090909092
+   },
+   "clv": 0.03402710839102374,
    "result": null
   },
   {
@@ -26662,8 +27238,12 @@
    "ev": 0.04229632063074895,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 2.389571313809976,
+    "bookOdds": 2.35
+   },
+   "clv": 0.025288505030500952,
    "result": null
   },
   {
@@ -26683,8 +27263,12 @@
    "ev": 0.04193313407601629,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-04T13:48:31.178Z",
+    "fairOdds": 2.3686711146333943,
+    "bookOdds": 2.2
+   },
+   "clv": 0.07655300233382989,
    "result": null
   },
   {
@@ -26706,7 +27290,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 18,
+    "outcome": "win",
+    "profit": 2.25
+   }
   },
   {
    "id": "880849|nba:1641729|player_points|15.5|Over",
@@ -26727,34 +27315,1739 @@
    "type": "cuota",
    "close": null,
    "clv": null,
+   "result": {
+    "value": 12,
+    "outcome": "loss",
+    "profit": -1
+   }
+  },
+  {
+   "id": "919103|nba:1630598|player_rebounds|3.5|Over",
+   "loggedAt": "2026-12-04T13:48:31.178Z",
+   "eventId": "919103",
+   "game": "Philadelphia 76ers @ Atlanta Hawks",
+   "start": "2026-12-05T00:10:00Z",
+   "player": "Aaron Wiggins",
+   "playerKey": "nba:1630598",
+   "market": "player_rebounds",
+   "line": 3.5,
+   "side": "Over",
+   "book": "polymarket_us",
+   "odds": 2.8600000000000003,
+   "fairOdds": 2.511111111111111,
+   "ev": 0.1389380530973452,
+   "grade": "A",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919103|nba:1630700|player_points|14.5|Over",
+   "loggedAt": "2026-12-04T13:48:31.178Z",
+   "eventId": "919103",
+   "game": "Philadelphia 76ers @ Atlanta Hawks",
+   "start": "2026-12-05T00:10:00Z",
+   "player": "Dyson Daniels",
+   "playerKey": "nba:1630700",
+   "market": "player_points",
+   "line": 14.5,
+   "side": "Over",
+   "book": "polymarket_us",
+   "odds": 4.17,
+   "fairOdds": 3.6691591894968876,
+   "ev": 0.13650015838418494,
+   "grade": "A",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919251|nba:1629023|player_points|11.5|Under",
+   "loggedAt": "2026-12-04T13:48:31.178Z",
+   "eventId": "919251",
+   "game": "San Antonio Spurs @ Dallas Mavericks",
+   "start": "2026-12-05T02:40:00Z",
+   "player": "PJ Washington",
+   "playerKey": "nba:1629023",
+   "market": "player_points",
+   "line": 11.5,
+   "side": "Under",
+   "book": "prophetx",
+   "odds": 2.4,
+   "fairOdds": 2.191927181483528,
+   "ev": 0.09492688455811082,
+   "grade": "A",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919251|nba:1630577|player_threes|1.5|Under",
+   "loggedAt": "2026-12-04T13:48:31.178Z",
+   "eventId": "919251",
+   "game": "San Antonio Spurs @ Dallas Mavericks",
+   "start": "2026-12-05T02:40:00Z",
+   "player": "Julian Champagnie",
+   "playerKey": "nba:1630577",
+   "market": "player_threes",
+   "line": 1.5,
+   "side": "Under",
+   "book": "polymarket_us",
+   "odds": 2.94,
+   "fairOdds": 2.7015375854214123,
+   "ev": 0.0882691456396636,
+   "grade": "A",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919103|nba:1630700|player_assists|7.5|Over",
+   "loggedAt": "2026-12-04T13:48:31.178Z",
+   "eventId": "919103",
+   "game": "Philadelphia 76ers @ Atlanta Hawks",
+   "start": "2026-12-05T00:10:00Z",
+   "player": "Dyson Daniels",
+   "playerKey": "nba:1630700",
+   "market": "player_assists",
+   "line": 7.5,
+   "side": "Over",
+   "book": "polymarket_us",
+   "odds": 3.57,
+   "fairOdds": 3.2960121629321275,
+   "ev": 0.08312707099482708,
+   "grade": "A",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919251|nba:1642264|player_threes|2.5|Over",
+   "loggedAt": "2026-12-04T13:48:31.178Z",
+   "eventId": "919251",
+   "game": "San Antonio Spurs @ Dallas Mavericks",
+   "start": "2026-12-05T02:40:00Z",
+   "player": "Stephon Castle",
+   "playerKey": "nba:1642264",
+   "market": "player_threes",
+   "line": 2.5,
+   "side": "Over",
+   "book": "novig",
+   "odds": 2.96,
+   "fairOdds": 2.7442503294057423,
+   "ev": 0.07861880101913932,
+   "grade": "A",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919103|nba:1630598|player_threes|1.5|Under",
+   "loggedAt": "2026-12-04T13:48:31.178Z",
+   "eventId": "919103",
+   "game": "Philadelphia 76ers @ Atlanta Hawks",
+   "start": "2026-12-05T00:10:00Z",
+   "player": "Aaron Wiggins",
+   "playerKey": "nba:1630598",
+   "market": "player_threes",
+   "line": 1.5,
+   "side": "Under",
+   "book": "bovada",
+   "odds": 2.75,
+   "fairOdds": 2.5724137931034488,
+   "ev": 0.06903485254691666,
+   "grade": "A",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919251|nba:1630577|player_points_rebounds_assists|19.5|Over",
+   "loggedAt": "2026-12-04T13:48:31.178Z",
+   "eventId": "919251",
+   "game": "San Antonio Spurs @ Dallas Mavericks",
+   "start": "2026-12-05T02:40:00Z",
+   "player": "Julian Champagnie",
+   "playerKey": "nba:1630577",
+   "market": "player_points_rebounds_assists",
+   "line": 19.5,
+   "side": "Over",
+   "book": "polymarket_us",
+   "odds": 3.57,
+   "fairOdds": 3.356338613190277,
+   "ev": 0.06365906764294937,
+   "grade": "A",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919251|nba:1643516|player_rebounds|5.5|Over",
+   "loggedAt": "2026-12-04T13:48:31.178Z",
+   "eventId": "919251",
+   "game": "San Antonio Spurs @ Dallas Mavericks",
+   "start": "2026-12-05T02:40:00Z",
+   "player": "Morez Johnson Jr.",
+   "playerKey": "nba:1643516",
+   "market": "player_rebounds",
+   "line": 5.5,
+   "side": "Over",
+   "book": "stoiximan",
+   "odds": 3.7,
+   "fairOdds": 3.4836134453781513,
+   "ev": 0.062115546978651626,
+   "grade": "A",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919251|nba:1628368|player_assists|4.5|Under",
+   "loggedAt": "2026-12-04T13:48:31.178Z",
+   "eventId": "919251",
+   "game": "San Antonio Spurs @ Dallas Mavericks",
+   "start": "2026-12-05T02:40:00Z",
+   "player": "De'Aaron Fox",
+   "playerKey": "nba:1628368",
+   "market": "player_assists",
+   "line": 4.5,
+   "side": "Under",
+   "book": "bovada",
+   "odds": 2.45,
+   "fairOdds": 2.3097739348483866,
+   "ev": 0.060709865600253154,
+   "grade": "A",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919251|nba:1629023|player_points_rebounds_assists|18.5|Under",
+   "loggedAt": "2026-12-04T13:48:31.178Z",
+   "eventId": "919251",
+   "game": "San Antonio Spurs @ Dallas Mavericks",
+   "start": "2026-12-05T02:40:00Z",
+   "player": "P.J. Washington",
+   "playerKey": "nba:1629023",
+   "market": "player_points_rebounds_assists",
+   "line": 18.5,
+   "side": "Under",
+   "book": "bovada",
+   "odds": 2.3,
+   "fairOdds": 2.1754385964912277,
+   "ev": 0.05725806451612914,
+   "grade": "A",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919251|nba:1642258|player_points|10.5|Over",
+   "loggedAt": "2026-12-04T13:48:31.178Z",
+   "eventId": "919251",
+   "game": "San Antonio Spurs @ Dallas Mavericks",
+   "start": "2026-12-05T02:40:00Z",
+   "player": "Zaccharie Risacher",
+   "playerKey": "nba:1642258",
+   "market": "player_points",
+   "line": 10.5,
+   "side": "Over",
+   "book": "eurobet",
+   "odds": 2.85,
+   "fairOdds": 2.699588477366255,
+   "ev": 0.05571646341463432,
+   "grade": "A",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919103|nba:203484|player_points|6.5|Over",
+   "loggedAt": "2026-12-04T13:48:31.178Z",
+   "eventId": "919103",
+   "game": "Philadelphia 76ers @ Atlanta Hawks",
+   "start": "2026-12-05T00:10:00Z",
+   "player": "Kentavious Caldwell-Pope",
+   "playerKey": "nba:203484",
+   "market": "player_points",
+   "line": 6.5,
+   "side": "Over",
+   "book": "fanduel",
+   "odds": 3.2,
+   "fairOdds": 3.0329126187464674,
+   "ev": 0.05509139307897093,
+   "grade": "A",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919103|nba:1630552|player_points|23.5|Over",
+   "loggedAt": "2026-12-04T13:48:31.178Z",
+   "eventId": "919103",
+   "game": "Philadelphia 76ers @ Atlanta Hawks",
+   "start": "2026-12-05T00:10:00Z",
+   "player": "Jalen Johnson",
+   "playerKey": "nba:1630552",
+   "market": "player_points",
+   "line": 23.5,
+   "side": "Over",
+   "book": "novig",
+   "odds": 2.2199999999999998,
+   "fairOdds": 2.1044294754031436,
+   "ev": 0.05491774656630688,
+   "grade": "A",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919251|nba:1641705|player_points|34.5|Over",
+   "loggedAt": "2026-12-04T13:48:31.178Z",
+   "eventId": "919251",
+   "game": "San Antonio Spurs @ Dallas Mavericks",
+   "start": "2026-12-05T02:40:00Z",
+   "player": "Victor Wembanyama",
+   "playerKey": "nba:1641705",
+   "market": "player_points",
+   "line": 34.5,
+   "side": "Over",
+   "book": "kalshi",
+   "odds": 3.23,
+   "fairOdds": 3.061948881789137,
+   "ev": 0.05488371122403213,
+   "grade": "A",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919251|nba:1630170|player_threes|2.5|Over",
+   "loggedAt": "2026-12-04T13:48:31.178Z",
+   "eventId": "919251",
+   "game": "San Antonio Spurs @ Dallas Mavericks",
+   "start": "2026-12-05T02:40:00Z",
+   "player": "Devin Vassell",
+   "playerKey": "nba:1630170",
+   "market": "player_threes",
+   "line": 2.5,
+   "side": "Over",
+   "book": "kalshi",
+   "odds": 3.57,
+   "fairOdds": 3.387179497337414,
+   "ev": 0.05397425876198669,
+   "grade": "A",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919103|nba:1631230|player_rebounds|5.5|Under",
+   "loggedAt": "2026-12-04T13:48:31.178Z",
+   "eventId": "919103",
+   "game": "Philadelphia 76ers @ Atlanta Hawks",
+   "start": "2026-12-05T00:10:00Z",
+   "player": "Dominick Barlow",
+   "playerKey": "nba:1631230",
+   "market": "player_rebounds",
+   "line": 5.5,
+   "side": "Under",
+   "book": "polymarket_us",
+   "odds": 2.33,
+   "fairOdds": 2.214628099173554,
+   "ev": 0.05209538381162071,
+   "grade": "A",
+   "type": "cuota",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919103|nba:1630700|player_assists|6.5|Under",
+   "loggedAt": "2026-12-04T13:48:31.178Z",
+   "eventId": "919103",
+   "game": "Philadelphia 76ers @ Atlanta Hawks",
+   "start": "2026-12-05T00:10:00Z",
+   "player": "Dyson Daniels",
+   "playerKey": "nba:1630700",
+   "market": "player_assists",
+   "line": 6.5,
+   "side": "Under",
+   "book": "elabet",
+   "odds": 1.8695652173913042,
+   "fairOdds": 1.7784924981192978,
+   "ev": 0.05120781750179604,
+   "grade": "A",
+   "type": "cuota",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919251|nba:1642843|player_threes|2.5|Over",
+   "loggedAt": "2026-12-04T13:48:31.178Z",
+   "eventId": "919251",
+   "game": "San Antonio Spurs @ Dallas Mavericks",
+   "start": "2026-12-05T02:40:00Z",
+   "player": "Cooper Flagg",
+   "playerKey": "nba:1642843",
+   "market": "player_threes",
+   "line": 2.5,
+   "side": "Over",
+   "book": "eurobet",
+   "odds": 4,
+   "fairOdds": 3.807670579373548,
+   "ev": 0.050511045169798985,
+   "grade": "A",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919103|nba:1630598|player_threes|2.5|Over",
+   "loggedAt": "2026-12-04T13:48:31.178Z",
+   "eventId": "919103",
+   "game": "Philadelphia 76ers @ Atlanta Hawks",
+   "start": "2026-12-05T00:10:00Z",
+   "player": "Aaron Wiggins",
+   "playerKey": "nba:1630598",
+   "market": "player_threes",
+   "line": 2.5,
+   "side": "Over",
+   "book": "eurobet",
+   "odds": 2.7,
+   "fairOdds": 2.5724137931034483,
+   "ev": 0.04959785522788196,
+   "grade": "A",
+   "type": "cuota",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919251|nba:1641705|player_points_rebounds_assists|49.5|Over",
+   "loggedAt": "2026-12-04T13:48:31.178Z",
+   "eventId": "919251",
+   "game": "San Antonio Spurs @ Dallas Mavericks",
+   "start": "2026-12-05T02:40:00Z",
+   "player": "Victor Wembanyama",
+   "playerKey": "nba:1641705",
+   "market": "player_points_rebounds_assists",
+   "line": 49.5,
+   "side": "Over",
+   "book": "polymarket_us",
+   "odds": 2.7800000000000002,
+   "fairOdds": 2.649656958965007,
+   "ev": 0.04919242115247502,
+   "grade": "A",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919251|nba:1630170|player_assists|2.5|Over",
+   "loggedAt": "2026-12-04T13:48:31.178Z",
+   "eventId": "919251",
+   "game": "San Antonio Spurs @ Dallas Mavericks",
+   "start": "2026-12-05T02:40:00Z",
+   "player": "Devin Vassell",
+   "playerKey": "nba:1630170",
+   "market": "player_assists",
+   "line": 2.5,
+   "side": "Over",
+   "book": "prophetx",
+   "odds": 1.8928571428571428,
+   "fairOdds": 1.8045977011494254,
+   "ev": 0.04890809827115561,
+   "grade": "A",
+   "type": "cuota",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919251|nba:1630170|player_points|12.5|Over",
+   "loggedAt": "2026-12-04T13:48:31.178Z",
+   "eventId": "919251",
+   "game": "San Antonio Spurs @ Dallas Mavericks",
+   "start": "2026-12-05T02:40:00Z",
+   "player": "Devin Vassell",
+   "playerKey": "nba:1630170",
+   "market": "player_points",
+   "line": 12.5,
+   "side": "Over",
+   "book": "eurobet",
+   "odds": 2.65,
+   "fairOdds": 2.52668349318526,
+   "ev": 0.04880568031070687,
+   "grade": "A",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919251|nba:1630577|player_assists|1.5|Over",
+   "loggedAt": "2026-12-04T13:48:31.178Z",
+   "eventId": "919251",
+   "game": "San Antonio Spurs @ Dallas Mavericks",
+   "start": "2026-12-05T02:40:00Z",
+   "player": "Julian Champagnie",
+   "playerKey": "nba:1630577",
+   "market": "player_assists",
+   "line": 1.5,
+   "side": "Over",
+   "book": "betmgm",
+   "odds": 2.35,
+   "fairOdds": 2.2444666313063557,
+   "ev": 0.04701935293741499,
+   "grade": "A",
+   "type": "cuota",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919251|nba:1641705|player_assists|3.5|Over",
+   "loggedAt": "2026-12-04T13:48:31.178Z",
+   "eventId": "919251",
+   "game": "San Antonio Spurs @ Dallas Mavericks",
+   "start": "2026-12-05T02:40:00Z",
+   "player": "Victor Wembanyama",
+   "playerKey": "nba:1641705",
+   "market": "player_assists",
+   "line": 3.5,
+   "side": "Over",
+   "book": "fanduel",
+   "odds": 2.9,
+   "fairOdds": 2.774603174603175,
+   "ev": 0.045194508009153145,
+   "grade": "A",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919251|nba:1642264|player_points|18.5|Over",
+   "loggedAt": "2026-12-04T13:48:31.178Z",
+   "eventId": "919251",
+   "game": "San Antonio Spurs @ Dallas Mavericks",
+   "start": "2026-12-05T02:40:00Z",
+   "player": "Stephon Castle",
+   "playerKey": "nba:1642264",
+   "market": "player_points",
+   "line": 18.5,
+   "side": "Over",
+   "book": "eurobet",
+   "odds": 2.5,
+   "fairOdds": 2.3923214556482186,
+   "ev": 0.04501006505524341,
+   "grade": "A",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919103|nba:1630178|player_assists|7.5|Over",
+   "loggedAt": "2026-12-04T13:48:31.178Z",
+   "eventId": "919103",
+   "game": "Philadelphia 76ers @ Atlanta Hawks",
+   "start": "2026-12-05T00:10:00Z",
+   "player": "Tyrese Maxey",
+   "playerKey": "nba:1630178",
+   "market": "player_assists",
+   "line": 7.5,
+   "side": "Over",
+   "book": "polymarket_us",
+   "odds": 4,
+   "fairOdds": 3.8307264701073622,
+   "ev": 0.04418836249822178,
+   "grade": "A",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919251|nba:1642843|player_assists|7.5|Over",
+   "loggedAt": "2026-12-04T13:48:31.178Z",
+   "eventId": "919251",
+   "game": "San Antonio Spurs @ Dallas Mavericks",
+   "start": "2026-12-05T02:40:00Z",
+   "player": "Cooper Flagg",
+   "playerKey": "nba:1642843",
+   "market": "player_assists",
+   "line": 7.5,
+   "side": "Over",
+   "book": "kalshi",
+   "odds": 2.7,
+   "fairOdds": 2.5866159695817488,
+   "ev": 0.043834891515258656,
+   "grade": "A",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919251|nba:1642844|player_points|19.5|Over",
+   "loggedAt": "2026-12-04T13:48:31.178Z",
+   "eventId": "919251",
+   "game": "San Antonio Spurs @ Dallas Mavericks",
+   "start": "2026-12-05T02:40:00Z",
+   "player": "Dylan Harper",
+   "playerKey": "nba:1642844",
+   "market": "player_points",
+   "line": 19.5,
+   "side": "Over",
+   "book": "kalshi",
+   "odds": 2.7800000000000002,
+   "fairOdds": 2.6655425407478206,
+   "ev": 0.042939648308921274,
+   "grade": "A",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919251|nba:1630170|player_points|14.5|Over",
+   "loggedAt": "2026-12-04T13:48:31.178Z",
+   "eventId": "919251",
+   "game": "San Antonio Spurs @ Dallas Mavericks",
+   "start": "2026-12-05T02:40:00Z",
+   "player": "Devin Vassell",
+   "playerKey": "nba:1630170",
+   "market": "player_points",
+   "line": 14.5,
+   "side": "Over",
+   "book": "kalshi",
+   "odds": 4,
+   "fairOdds": 3.8398071959192372,
+   "ev": 0.04171897074702291,
+   "grade": "A",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919103|nba:1629014|player_assists|0.5|Under",
+   "loggedAt": "2026-12-04T13:48:31.178Z",
+   "eventId": "919103",
+   "game": "Philadelphia 76ers @ Atlanta Hawks",
+   "start": "2026-12-05T00:10:00Z",
+   "player": "Anfernee Simons",
+   "playerKey": "nba:1629014",
+   "market": "player_assists",
+   "line": 0.5,
+   "side": "Under",
+   "book": "hardrock",
+   "odds": 4,
+   "fairOdds": 3.140280144790122,
+   "ev": 0.2737717068447525,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919103|nba:1630178|player_threes|1.5|Under",
+   "loggedAt": "2026-12-04T13:48:31.178Z",
+   "eventId": "919103",
+   "game": "Philadelphia 76ers @ Atlanta Hawks",
+   "start": "2026-12-05T00:10:00Z",
+   "player": "Tyrese Maxey",
+   "playerKey": "nba:1630178",
+   "market": "player_threes",
+   "line": 1.5,
+   "side": "Under",
+   "book": "hardrock",
+   "odds": 3.75,
+   "fairOdds": 3.166752136752137,
+   "ev": 0.18417856468111515,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919103|nba:1629014|player_points_rebounds_assists|10.5|Under",
+   "loggedAt": "2026-12-04T13:48:31.178Z",
+   "eventId": "919103",
+   "game": "Philadelphia 76ers @ Atlanta Hawks",
+   "start": "2026-12-05T00:10:00Z",
+   "player": "Anfernee Simons",
+   "playerKey": "nba:1629014",
+   "market": "player_points_rebounds_assists",
+   "line": 10.5,
+   "side": "Under",
+   "book": "bovada",
+   "odds": 2.6,
+   "fairOdds": 2.204974570816093,
+   "ev": 0.1791519205764367,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919251|nba:1630230|player_assists|1.5|Under",
+   "loggedAt": "2026-12-04T13:48:31.178Z",
+   "eventId": "919251",
+   "game": "San Antonio Spurs @ Dallas Mavericks",
+   "start": "2026-12-05T02:40:00Z",
+   "player": "Naji Marshall",
+   "playerKey": "nba:1630230",
+   "market": "player_assists",
+   "line": 1.5,
+   "side": "Under",
+   "book": "polymarket_us",
+   "odds": 4.55,
+   "fairOdds": 3.960526315789474,
+   "ev": 0.14883720930232558,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919103|nba:1630700|player_assists|4.5|Under",
+   "loggedAt": "2026-12-04T13:48:31.178Z",
+   "eventId": "919103",
+   "game": "Philadelphia 76ers @ Atlanta Hawks",
+   "start": "2026-12-05T00:10:00Z",
+   "player": "Dyson Daniels",
+   "playerKey": "nba:1630700",
+   "market": "player_assists",
+   "line": 4.5,
+   "side": "Under",
+   "book": "hardrock",
+   "odds": 4,
+   "fairOdds": 3.5488904885413635,
+   "ev": 0.12711282946463864,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919251|nba:1642258|player_assists|0.5|Under",
+   "loggedAt": "2026-12-04T13:48:31.178Z",
+   "eventId": "919251",
+   "game": "San Antonio Spurs @ Dallas Mavericks",
+   "start": "2026-12-05T02:40:00Z",
+   "player": "Zaccharie Risacher",
+   "playerKey": "nba:1642258",
+   "market": "player_assists",
+   "line": 0.5,
+   "side": "Under",
+   "book": "hardrock",
+   "odds": 2.85,
+   "fairOdds": 2.6019159642128513,
+   "ev": 0.09534667498848326,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919103|nba:1642845|player_rebounds|6.5|Over",
+   "loggedAt": "2026-12-04T13:48:31.178Z",
+   "eventId": "919103",
+   "game": "Philadelphia 76ers @ Atlanta Hawks",
+   "start": "2026-12-05T00:10:00Z",
+   "player": "VJ Edgecombe",
+   "playerKey": "nba:1642845",
+   "market": "player_rebounds",
+   "line": 6.5,
+   "side": "Over",
+   "book": "prophetx",
+   "odds": 2.4,
+   "fairOdds": 2.2034297152012705,
+   "ev": 0.08921105286118647,
+   "grade": "B",
+   "type": "cuota",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919103|nba:1629014|player_points|12.5|Over",
+   "loggedAt": "2026-12-04T13:48:31.178Z",
+   "eventId": "919103",
+   "game": "Philadelphia 76ers @ Atlanta Hawks",
+   "start": "2026-12-05T00:10:00Z",
+   "player": "Anfernee Simons",
+   "playerKey": "nba:1629014",
+   "market": "player_points",
+   "line": 12.5,
+   "side": "Over",
+   "book": "eurobet",
+   "odds": 3.95,
+   "fairOdds": 3.6324718278815116,
+   "ev": 0.08741380172070712,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919103|nba:1642845|player_assists|3.5|Under",
+   "loggedAt": "2026-12-04T13:48:31.178Z",
+   "eventId": "919103",
+   "game": "Philadelphia 76ers @ Atlanta Hawks",
+   "start": "2026-12-05T00:10:00Z",
+   "player": "VJ Edgecombe",
+   "playerKey": "nba:1642845",
+   "market": "player_assists",
+   "line": 3.5,
+   "side": "Under",
+   "book": "bovada",
+   "odds": 2.85,
+   "fairOdds": 2.6258064516129034,
+   "ev": 0.08538083538083541,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919103|nba:1629014|player_points|11.5|Over",
+   "loggedAt": "2026-12-04T13:48:31.178Z",
+   "eventId": "919103",
+   "game": "Philadelphia 76ers @ Atlanta Hawks",
+   "start": "2026-12-05T00:10:00Z",
+   "player": "Anfernee Simons",
+   "playerKey": "nba:1629014",
+   "market": "player_points",
+   "line": 11.5,
+   "side": "Over",
+   "book": "eurobet",
+   "odds": 3.3,
+   "fairOdds": 3.050855154839683,
+   "ev": 0.08166393765534519,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919103|nba:1630700|player_points|13.5|Over",
+   "loggedAt": "2026-12-04T13:48:31.178Z",
+   "eventId": "919103",
+   "game": "Philadelphia 76ers @ Atlanta Hawks",
+   "start": "2026-12-05T00:10:00Z",
+   "player": "Dyson Daniels",
+   "playerKey": "nba:1630700",
+   "market": "player_points",
+   "line": 13.5,
+   "side": "Over",
+   "book": "eurobet",
+   "odds": 3.3,
+   "fairOdds": 3.053391946257411,
+   "ev": 0.08076527942796874,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919251|nba:1630230|player_points_rebounds_assists|20.5|Over",
+   "loggedAt": "2026-12-04T13:48:31.178Z",
+   "eventId": "919251",
+   "game": "San Antonio Spurs @ Dallas Mavericks",
+   "start": "2026-12-05T02:40:00Z",
+   "player": "Naji Marshall",
+   "playerKey": "nba:1630230",
+   "market": "player_points_rebounds_assists",
+   "line": 20.5,
+   "side": "Over",
+   "book": "fanatics",
+   "odds": 3.4,
+   "fairOdds": 3.1534022173854654,
+   "ev": 0.078200548364868,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919251|nba:1642258|player_threes|1.5|Over",
+   "loggedAt": "2026-12-04T13:48:31.178Z",
+   "eventId": "919251",
+   "game": "San Antonio Spurs @ Dallas Mavericks",
+   "start": "2026-12-05T02:40:00Z",
+   "player": "Zaccharie Risacher",
+   "playerKey": "nba:1642258",
+   "market": "player_threes",
+   "line": 1.5,
+   "side": "Over",
+   "book": "eurobet",
+   "odds": 3.25,
+   "fairOdds": 3.0142857142857142,
+   "ev": 0.0781990521327014,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919103|nba:1630598|player_points|13.5|Over",
+   "loggedAt": "2026-12-04T13:48:31.178Z",
+   "eventId": "919103",
+   "game": "Philadelphia 76ers @ Atlanta Hawks",
+   "start": "2026-12-05T00:10:00Z",
+   "player": "Aaron Wiggins",
+   "playerKey": "nba:1630598",
+   "market": "player_points",
+   "line": 13.5,
+   "side": "Over",
+   "book": "eurobet",
+   "odds": 3.2,
+   "fairOdds": 2.977227161892353,
+   "ev": 0.07482560986916797,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919103|nba:1630552|player_threes|0.5|Under",
+   "loggedAt": "2026-12-04T13:48:31.178Z",
+   "eventId": "919103",
+   "game": "Philadelphia 76ers @ Atlanta Hawks",
+   "start": "2026-12-05T00:10:00Z",
+   "player": "Jalen Johnson",
+   "playerKey": "nba:1630552",
+   "market": "player_threes",
+   "line": 0.5,
+   "side": "Under",
+   "book": "polymarket_us",
+   "odds": 4.17,
+   "fairOdds": 3.8817640047675797,
+   "ev": 0.07425386882829788,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919251|nba:1642844|player_rebounds|5.5|Over",
+   "loggedAt": "2026-12-04T13:48:31.178Z",
+   "eventId": "919251",
+   "game": "San Antonio Spurs @ Dallas Mavericks",
+   "start": "2026-12-05T02:40:00Z",
+   "player": "Dylan Harper",
+   "playerKey": "nba:1642844",
+   "market": "player_rebounds",
+   "line": 5.5,
+   "side": "Over",
+   "book": "polymarket_us",
+   "odds": 2.5,
+   "fairOdds": 2.32817630714827,
+   "ev": 0.07380183894328551,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919103|nba:203484|player_threes|0.5|Under",
+   "loggedAt": "2026-12-04T13:48:31.178Z",
+   "eventId": "919103",
+   "game": "Philadelphia 76ers @ Atlanta Hawks",
+   "start": "2026-12-05T00:10:00Z",
+   "player": "Kentavious Caldwell-Pope",
+   "playerKey": "nba:203484",
+   "market": "player_threes",
+   "line": 0.5,
+   "side": "Under",
+   "book": "polymarket_us",
+   "odds": 3.03,
+   "fairOdds": 2.8238805970149254,
+   "ev": 0.0729915433403805,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919251|nba:1642843|player_rebounds|5.5|Under",
+   "loggedAt": "2026-12-04T13:48:31.178Z",
+   "eventId": "919251",
+   "game": "San Antonio Spurs @ Dallas Mavericks",
+   "start": "2026-12-05T02:40:00Z",
+   "player": "Cooper Flagg",
+   "playerKey": "nba:1642843",
+   "market": "player_rebounds",
+   "line": 5.5,
+   "side": "Under",
+   "book": "polymarket_us",
+   "odds": 3.12,
+   "fairOdds": 2.9166666666666674,
+   "ev": 0.0697142857142854,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919103|nba:1630700|player_points|12.5|Over",
+   "loggedAt": "2026-12-04T13:48:31.178Z",
+   "eventId": "919103",
+   "game": "Philadelphia 76ers @ Atlanta Hawks",
+   "start": "2026-12-05T00:10:00Z",
+   "player": "Dyson Daniels",
+   "playerKey": "nba:1630700",
+   "market": "player_points",
+   "line": 12.5,
+   "side": "Over",
+   "book": "eurobet",
+   "odds": 2.75,
+   "fairOdds": 2.5796804107999107,
+   "ev": 0.06602352310272286,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919103|nba:1630700|player_points_rebounds_assists|27.5|Over",
+   "loggedAt": "2026-12-04T13:48:31.178Z",
+   "eventId": "919103",
+   "game": "Philadelphia 76ers @ Atlanta Hawks",
+   "start": "2026-12-05T00:10:00Z",
+   "player": "Dyson Daniels",
+   "playerKey": "nba:1630700",
+   "market": "player_points_rebounds_assists",
+   "line": 27.5,
+   "side": "Over",
+   "book": "fanatics",
+   "odds": 2.45,
+   "fairOdds": 2.3005192502532927,
+   "ev": 0.06497696106226858,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919103|nba:1630700|player_assists|7.5|Under",
+   "loggedAt": "2026-12-04T13:48:31.178Z",
+   "eventId": "919103",
+   "game": "Philadelphia 76ers @ Atlanta Hawks",
+   "start": "2026-12-05T00:10:00Z",
+   "player": "Dyson Daniels",
+   "playerKey": "nba:1630700",
+   "market": "player_assists",
+   "line": 7.5,
+   "side": "Under",
+   "book": "hardrock",
+   "odds": 1.526315789473684,
+   "fairOdds": 1.4355377624493713,
+   "ev": 0.0632362515280851,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919103|nba:1630168|player_assists|1.5|Under",
+   "loggedAt": "2026-12-04T13:48:31.178Z",
+   "eventId": "919103",
+   "game": "Philadelphia 76ers @ Atlanta Hawks",
+   "start": "2026-12-05T00:10:00Z",
+   "player": "Onyeka Okongwu",
+   "playerKey": "nba:1630168",
+   "market": "player_assists",
+   "line": 1.5,
+   "side": "Under",
+   "book": "polymarket_us",
+   "odds": 4,
+   "fairOdds": 3.7644643280066687,
+   "ev": 0.06256817742726506,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919103|nba:1630700|player_rebounds|8.5|Over",
+   "loggedAt": "2026-12-04T13:48:31.178Z",
+   "eventId": "919103",
+   "game": "Philadelphia 76ers @ Atlanta Hawks",
+   "start": "2026-12-05T00:10:00Z",
+   "player": "Dyson Daniels",
+   "playerKey": "nba:1630700",
+   "market": "player_rebounds",
+   "line": 8.5,
+   "side": "Over",
+   "book": "novig",
+   "odds": 2.2199999999999998,
+   "fairOdds": 2.09066656223842,
+   "ev": 0.06186229793769993,
+   "grade": "B",
+   "type": "cuota",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919251|nba:1642844|player_rebounds|6.5|Over",
+   "loggedAt": "2026-12-04T13:48:31.178Z",
+   "eventId": "919251",
+   "game": "San Antonio Spurs @ Dallas Mavericks",
+   "start": "2026-12-05T02:40:00Z",
+   "player": "Dylan Harper",
+   "playerKey": "nba:1642844",
+   "market": "player_rebounds",
+   "line": 6.5,
+   "side": "Over",
+   "book": "fanduel",
+   "odds": 3.5,
+   "fairOdds": 3.2962698877241525,
+   "ev": 0.06180625956465868,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919103|nba:1630552|player_assists|7.5|Over",
+   "loggedAt": "2026-12-04T13:48:31.178Z",
+   "eventId": "919103",
+   "game": "Philadelphia 76ers @ Atlanta Hawks",
+   "start": "2026-12-05T00:10:00Z",
+   "player": "Jalen Johnson",
+   "playerKey": "nba:1630552",
+   "market": "player_assists",
+   "line": 7.5,
+   "side": "Over",
+   "book": "kalshi",
+   "odds": 2.5,
+   "fairOdds": 2.3597777866592065,
+   "ev": 0.05942178714179236,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919103|nba:1630552|player_points_rebounds_assists|34.5|Under",
+   "loggedAt": "2026-12-04T13:48:31.178Z",
+   "eventId": "919103",
+   "game": "Philadelphia 76ers @ Atlanta Hawks",
+   "start": "2026-12-05T00:10:00Z",
+   "player": "Jalen Johnson",
+   "playerKey": "nba:1630552",
+   "market": "player_points_rebounds_assists",
+   "line": 34.5,
+   "side": "Under",
+   "book": "polymarket_us",
+   "odds": 3.7,
+   "fairOdds": 3.492833359723637,
+   "ev": 0.05931191641297029,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919251|nba:1630230|player_points|12.5|Over",
+   "loggedAt": "2026-12-04T13:48:31.178Z",
+   "eventId": "919251",
+   "game": "San Antonio Spurs @ Dallas Mavericks",
+   "start": "2026-12-05T02:40:00Z",
+   "player": "Naji Marshall",
+   "playerKey": "nba:1630230",
+   "market": "player_points",
+   "line": 12.5,
+   "side": "Over",
+   "book": "eurobet",
+   "odds": 2.75,
+   "fairOdds": 2.5972964476579694,
+   "ev": 0.05879327039457749,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919103|nba:1629014|player_rebounds|1.5|Over",
+   "loggedAt": "2026-12-04T13:48:31.178Z",
+   "eventId": "919103",
+   "game": "Philadelphia 76ers @ Atlanta Hawks",
+   "start": "2026-12-05T00:10:00Z",
+   "player": "Anfernee Simons",
+   "playerKey": "nba:1629014",
+   "market": "player_rebounds",
+   "line": 1.5,
+   "side": "Over",
+   "book": "elabet",
+   "odds": 1.9090909090909092,
+   "fairOdds": 1.8074728227636159,
+   "ev": 0.05622108672810899,
+   "grade": "B",
+   "type": "cuota",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919103|nba:2544|player_rebounds|5.5|Under",
+   "loggedAt": "2026-12-04T13:48:31.178Z",
+   "eventId": "919103",
+   "game": "Philadelphia 76ers @ Atlanta Hawks",
+   "start": "2026-12-05T00:10:00Z",
+   "player": "LeBron James",
+   "playerKey": "nba:2544",
+   "market": "player_rebounds",
+   "line": 5.5,
+   "side": "Under",
+   "book": "polymarket_us",
+   "odds": 4.17,
+   "fairOdds": 3.95172094056513,
+   "ev": 0.055236455892974545,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919251|nba:1630230|player_rebounds|1.5|Under",
+   "loggedAt": "2026-12-04T13:48:31.178Z",
+   "eventId": "919251",
+   "game": "San Antonio Spurs @ Dallas Mavericks",
+   "start": "2026-12-05T02:40:00Z",
+   "player": "Naji Marshall",
+   "playerKey": "nba:1630230",
+   "market": "player_rebounds",
+   "line": 1.5,
+   "side": "Under",
+   "book": "polymarket_us",
+   "odds": 4.17,
+   "fairOdds": 3.95172094056513,
+   "ev": 0.055236455892974545,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919251|nba:1643516|player_points|4.5|Under",
+   "loggedAt": "2026-12-04T13:48:31.178Z",
+   "eventId": "919251",
+   "game": "San Antonio Spurs @ Dallas Mavericks",
+   "start": "2026-12-05T02:40:00Z",
+   "player": "Morez Johnson Jr.",
+   "playerKey": "nba:1643516",
+   "market": "player_points",
+   "line": 4.5,
+   "side": "Under",
+   "book": "polymarket_us",
+   "odds": 2.44,
+   "fairOdds": 2.3159688913117655,
+   "ev": 0.053554738646762745,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919103|nba:1642845|player_rebounds|8.5|Over",
+   "loggedAt": "2026-12-04T13:48:31.178Z",
+   "eventId": "919103",
+   "game": "Philadelphia 76ers @ Atlanta Hawks",
+   "start": "2026-12-05T00:10:00Z",
+   "player": "VJ Edgecombe",
+   "playerKey": "nba:1642845",
+   "market": "player_rebounds",
+   "line": 8.5,
+   "side": "Over",
+   "book": "fanduel",
+   "odds": 4.2,
+   "fairOdds": 3.989582437483205,
+   "ev": 0.05274175075062115,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919103|nba:1630168|player_assists|3.5|Over",
+   "loggedAt": "2026-12-04T13:48:31.178Z",
+   "eventId": "919103",
+   "game": "Philadelphia 76ers @ Atlanta Hawks",
+   "start": "2026-12-05T00:10:00Z",
+   "player": "Onyeka Okongwu",
+   "playerKey": "nba:1630168",
+   "market": "player_assists",
+   "line": 3.5,
+   "side": "Over",
+   "book": "kalshi",
+   "odds": 3.33,
+   "fairOdds": 3.166666666666667,
+   "ev": 0.051578947368420947,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919103|nba:1629014|player_assists|2.5|Over",
+   "loggedAt": "2026-12-04T13:48:31.178Z",
+   "eventId": "919103",
+   "game": "Philadelphia 76ers @ Atlanta Hawks",
+   "start": "2026-12-05T00:10:00Z",
+   "player": "Anfernee Simons",
+   "playerKey": "nba:1629014",
+   "market": "player_assists",
+   "line": 2.5,
+   "side": "Over",
+   "book": "courtside",
+   "odds": 3.97,
+   "fairOdds": 3.7760886754569403,
+   "ev": 0.051352428719009025,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919251|nba:1630230|player_points_rebounds_assists|19.5|Over",
+   "loggedAt": "2026-12-04T13:48:31.178Z",
+   "eventId": "919251",
+   "game": "San Antonio Spurs @ Dallas Mavericks",
+   "start": "2026-12-05T02:40:00Z",
+   "player": "Naji Marshall",
+   "playerKey": "nba:1630230",
+   "market": "player_points_rebounds_assists",
+   "line": 19.5,
+   "side": "Over",
+   "book": "fanatics",
+   "odds": 2.9,
+   "fairOdds": 2.7609892022430422,
+   "ev": 0.05034818594872603,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919251|nba:1629023|player_threes|2.5|Over",
+   "loggedAt": "2026-12-04T13:48:31.178Z",
+   "eventId": "919251",
+   "game": "San Antonio Spurs @ Dallas Mavericks",
+   "start": "2026-12-05T02:40:00Z",
+   "player": "P.J. Washington Jr.",
+   "playerKey": "nba:1629023",
+   "market": "player_threes",
+   "line": 2.5,
+   "side": "Over",
+   "book": "eurobet",
+   "odds": 3.25,
+   "fairOdds": 3.094444444444444,
+   "ev": 0.050269299820466795,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919251|nba:1642843|player_rebounds|8.5|Over",
+   "loggedAt": "2026-12-04T13:48:31.178Z",
+   "eventId": "919251",
+   "game": "San Antonio Spurs @ Dallas Mavericks",
+   "start": "2026-12-05T02:40:00Z",
+   "player": "Cooper Flagg",
+   "playerKey": "nba:1642843",
+   "market": "player_rebounds",
+   "line": 8.5,
+   "side": "Over",
+   "book": "williamhill_it",
+   "odds": 3.5,
+   "fairOdds": 3.333719630000154,
+   "ev": 0.04987833065009073,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919251|nba:1630230|player_points|14.5|Over",
+   "loggedAt": "2026-12-04T13:48:31.178Z",
+   "eventId": "919251",
+   "game": "San Antonio Spurs @ Dallas Mavericks",
+   "start": "2026-12-05T02:40:00Z",
+   "player": "Naji Marshall",
+   "playerKey": "nba:1630230",
+   "market": "player_points",
+   "line": 14.5,
+   "side": "Over",
+   "book": "kalshi",
+   "odds": 4,
+   "fairOdds": 3.8104166666666672,
+   "ev": 0.04975396391470732,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919251|nba:1642844|player_points_rebounds_assists|24.5|Under",
+   "loggedAt": "2026-12-04T13:48:31.178Z",
+   "eventId": "919251",
+   "game": "San Antonio Spurs @ Dallas Mavericks",
+   "start": "2026-12-05T02:40:00Z",
+   "player": "Dylan Harper",
+   "playerKey": "nba:1642844",
+   "market": "player_points_rebounds_assists",
+   "line": 24.5,
+   "side": "Under",
+   "book": "polymarket_us",
+   "odds": 2.7800000000000002,
+   "fairOdds": 2.649643795529266,
+   "ev": 0.04919763354254769,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919103|nba:1630598|player_points|12.5|Over",
+   "loggedAt": "2026-12-04T13:48:31.178Z",
+   "eventId": "919103",
+   "game": "Philadelphia 76ers @ Atlanta Hawks",
+   "start": "2026-12-05T00:10:00Z",
+   "player": "Aaron Wiggins",
+   "playerKey": "nba:1630598",
+   "market": "player_points",
+   "line": 12.5,
+   "side": "Over",
+   "book": "eurobet",
+   "odds": 2.65,
+   "fairOdds": 2.526288879420537,
+   "ev": 0.048969506847466704,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919103|nba:1630178|player_threes|3.5|Under",
+   "loggedAt": "2026-12-04T13:48:31.178Z",
+   "eventId": "919103",
+   "game": "Philadelphia 76ers @ Atlanta Hawks",
+   "start": "2026-12-05T00:10:00Z",
+   "player": "Tyrese Maxey",
+   "playerKey": "nba:1630178",
+   "market": "player_threes",
+   "line": 3.5,
+   "side": "Under",
+   "book": "hardrock",
+   "odds": 1.4166666666666667,
+   "fairOdds": 1.3506493506493507,
+   "ev": 0.04887820512820529,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919103|nba:1629014|player_points_rebounds_assists|11.5|Under",
+   "loggedAt": "2026-12-04T13:48:31.178Z",
+   "eventId": "919103",
+   "game": "Philadelphia 76ers @ Atlanta Hawks",
+   "start": "2026-12-05T00:10:00Z",
+   "player": "Anfernee Simons",
+   "playerKey": "nba:1629014",
+   "market": "player_points_rebounds_assists",
+   "line": 11.5,
+   "side": "Under",
+   "book": "bovada",
+   "odds": 2.2,
+   "fairOdds": 2.09771333726802,
+   "ev": 0.04876102988656905,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919251|nba:202681|player_points_rebounds_assists|34.5|Over",
+   "loggedAt": "2026-12-04T13:48:31.178Z",
+   "eventId": "919251",
+   "game": "San Antonio Spurs @ Dallas Mavericks",
+   "start": "2026-12-05T02:40:00Z",
+   "player": "Kyrie Irving",
+   "playerKey": "nba:202681",
+   "market": "player_points_rebounds_assists",
+   "line": 34.5,
+   "side": "Over",
+   "book": "polymarket_us",
+   "odds": 2.7,
+   "fairOdds": 2.5771672311478144,
+   "ev": 0.04766193181708234,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919103|nba:1642845|player_rebounds|7.5|Over",
+   "loggedAt": "2026-12-04T13:48:31.178Z",
+   "eventId": "919103",
+   "game": "Philadelphia 76ers @ Atlanta Hawks",
+   "start": "2026-12-05T00:10:00Z",
+   "player": "VJ Edgecombe",
+   "playerKey": "nba:1642845",
+   "market": "player_rebounds",
+   "line": 7.5,
+   "side": "Over",
+   "book": "polymarket_us",
+   "odds": 3.03,
+   "fairOdds": 2.896774193548387,
+   "ev": 0.04599109131403112,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919251|nba:1631108|player_threes|1.5|Over",
+   "loggedAt": "2026-12-04T13:48:31.178Z",
+   "eventId": "919251",
+   "game": "San Antonio Spurs @ Dallas Mavericks",
+   "start": "2026-12-05T02:40:00Z",
+   "player": "Max Christie",
+   "playerKey": "nba:1631108",
+   "market": "player_threes",
+   "line": 1.5,
+   "side": "Over",
+   "book": "novig",
+   "odds": 2.41,
+   "fairOdds": 2.306862745098039,
+   "ev": 0.04470888227794312,
+   "grade": "B",
+   "type": "cuota",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919103|nba:1630552|player_points_rebounds_assists|41.5|Over",
+   "loggedAt": "2026-12-04T13:48:31.178Z",
+   "eventId": "919103",
+   "game": "Philadelphia 76ers @ Atlanta Hawks",
+   "start": "2026-12-05T00:10:00Z",
+   "player": "Jalen Johnson",
+   "playerKey": "nba:1630552",
+   "market": "player_points_rebounds_assists",
+   "line": 41.5,
+   "side": "Over",
+   "book": "fanduel",
+   "odds": 2.16,
+   "fairOdds": 2.071688592235058,
+   "ev": 0.042627742458950735,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919103|nba:203954|player_points|23.5|Under",
+   "loggedAt": "2026-12-04T13:48:31.178Z",
+   "eventId": "919103",
+   "game": "Philadelphia 76ers @ Atlanta Hawks",
+   "start": "2026-12-05T00:10:00Z",
+   "player": "Joel Embiid",
+   "playerKey": "nba:203954",
+   "market": "player_points",
+   "line": 23.5,
+   "side": "Under",
+   "book": "novig",
+   "odds": 2.06,
+   "fairOdds": 1.9760153501758877,
+   "ev": 0.04250202298106487,
+   "grade": "B",
+   "type": "cuota",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919251|nba:202681|player_threes|3.5|Over",
+   "loggedAt": "2026-12-04T13:48:31.178Z",
+   "eventId": "919251",
+   "game": "San Antonio Spurs @ Dallas Mavericks",
+   "start": "2026-12-05T02:40:00Z",
+   "player": "Kyrie Irving",
+   "playerKey": "nba:202681",
+   "market": "player_threes",
+   "line": 3.5,
+   "side": "Over",
+   "book": "kalshi",
+   "odds": 2.56,
+   "fairOdds": 2.456895306859206,
+   "ev": 0.04196544022569637,
+   "grade": "B",
+   "type": "cuota",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919251|nba:1629655|player_points|6.5|Under",
+   "loggedAt": "2026-12-04T13:48:31.178Z",
+   "eventId": "919251",
+   "game": "San Antonio Spurs @ Dallas Mavericks",
+   "start": "2026-12-05T02:40:00Z",
+   "player": "Daniel Gafford",
+   "playerKey": "nba:1629655",
+   "market": "player_points",
+   "line": 6.5,
+   "side": "Under",
+   "book": "bovada",
+   "odds": 2.35,
+   "fairOdds": 2.2567621058956857,
+   "ev": 0.04131489706457536,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919103|nba:1630168|player_points_rebounds_assists|29.5|Over",
+   "loggedAt": "2026-12-04T13:48:31.178Z",
+   "eventId": "919103",
+   "game": "Philadelphia 76ers @ Atlanta Hawks",
+   "start": "2026-12-05T00:10:00Z",
+   "player": "Onyeka Okongwu",
+   "playerKey": "nba:1630168",
+   "market": "player_points_rebounds_assists",
+   "line": 29.5,
+   "side": "Over",
+   "book": "polymarket_us",
+   "odds": 3.12,
+   "fairOdds": 2.9964707417841585,
+   "ev": 0.04122491719785315,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919251|nba:1641705|player_threes|1.5|Under",
+   "loggedAt": "2026-12-04T13:48:31.178Z",
+   "eventId": "919251",
+   "game": "San Antonio Spurs @ Dallas Mavericks",
+   "start": "2026-12-05T02:40:00Z",
+   "player": "Victor Wembanyama",
+   "playerKey": "nba:1641705",
+   "market": "player_threes",
+   "line": 1.5,
+   "side": "Under",
+   "book": "polymarket_us",
+   "odds": 2.63,
+   "fairOdds": 2.5265836298932385,
+   "ev": 0.04093130695663194,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
    "result": null
   }
  ],
- "updatedAt": "2026-12-04T01:16:03.746Z",
+ "updatedAt": "2026-12-04T13:48:31.178Z",
  "summary": {
   "A": {
-   "picks": 447,
-   "settled": 374,
-   "wins": 131,
-   "losses": 243,
-   "profit": -31.512149992687295,
-   "clvSum": 0,
-   "clvN": 0,
-   "beatClose": 0,
-   "roi": -0.08425708554194464,
-   "avgClv": null
+   "picks": 477,
+   "settled": 404,
+   "wins": 148,
+   "losses": 256,
+   "profit": -15.34027029343918,
+   "clvSum": 1.4166526154822812,
+   "clvN": 28,
+   "beatClose": 20,
+   "roi": -0.03797096607286926,
+   "avgClv": 0.05059473626722433
   },
   "B": {
-   "picks": 650,
-   "settled": 549,
-   "wins": 212,
-   "losses": 337,
-   "profit": 33.70729281011603,
-   "clvSum": 0,
-   "clvN": 0,
-   "beatClose": 0,
-   "roi": 0.061397618961959985,
-   "avgClv": null
+   "picks": 701,
+   "settled": 575,
+   "wins": 224,
+   "losses": 351,
+   "profit": 42.41752465880427,
+   "clvSum": 1.2127894697688375,
+   "clvN": 64,
+   "beatClose": 35,
+   "roi": 0.07376960810226829,
+   "avgClv": 0.018949835465138086
   }
  }
 }
