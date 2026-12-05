@@ -23644,7 +23644,11 @@
     "bookOdds": 2.75
    },
    "clv": 0.06533372279507255,
-   "result": null
+   "result": {
+    "value": 19,
+    "outcome": "win",
+    "profit": 1.9
+   }
   },
   {
    "id": "919251|nba:1643516|player_points|8.5|Over",
@@ -23669,7 +23673,11 @@
     "bookOdds": 3.85
    },
    "clv": 0.03762517367813767,
-   "result": null
+   "result": {
+    "value": 4,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919251|nba:1642264|player_assists|7.5|Over",
@@ -23694,7 +23702,11 @@
     "bookOdds": null
    },
    "clv": 0.48254466430252063,
-   "result": null
+   "result": {
+    "value": 4,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919103|nba:1629652|player_rebounds|4.5|Over",
@@ -23719,7 +23731,11 @@
     "bookOdds": 3.38
    },
    "clv": 0.12233772109036112,
-   "result": null
+   "result": {
+    "value": 0,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919103|nba:203484|player_threes|1.5|Over",
@@ -23744,7 +23760,11 @@
     "bookOdds": 3
    },
    "clv": 0.05530783127033723,
-   "result": null
+   "result": {
+    "value": 1,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "880849|nba:201950|player_points|17.5|Over",
@@ -23919,7 +23939,11 @@
     "bookOdds": 2.35
    },
    "clv": 0.0290879592073241,
-   "result": null
+   "result": {
+    "value": 2,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919251|nba:1630577|player_points_rebounds_assists|17.5|Over",
@@ -23944,7 +23968,11 @@
     "bookOdds": 2.65
    },
    "clv": 0.012320015964468967,
-   "result": null
+   "result": {
+    "value": 10,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919251|nba:1643516|player_points|7.5|Over",
@@ -23969,7 +23997,11 @@
     "bookOdds": 3.12
    },
    "clv": -0.012499999999999956,
-   "result": null
+   "result": {
+    "value": 4,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "880849|nba:203994|player_points|9.5|Over",
@@ -24044,7 +24076,11 @@
     "bookOdds": null
    },
    "clv": 0.06338002685261057,
-   "result": null
+   "result": {
+    "value": 2,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "880849|nba:1629630|player_assists|5.5|Under",
@@ -24119,7 +24155,11 @@
     "bookOdds": 4
    },
    "clv": 0.06253512235927272,
-   "result": null
+   "result": {
+    "value": 27,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919103|nba:1643412|player_points_rebounds_assists|15.5|Over",
@@ -24144,7 +24184,11 @@
     "bookOdds": 2.35
    },
    "clv": 0.02043222003929257,
-   "result": null
+   "result": {
+    "value": 19,
+    "outcome": "win",
+    "profit": 1.4500000000000002
+   }
   },
   {
    "id": "880849|nba:1643408|player_rebounds|5.5|Over",
@@ -24294,7 +24338,11 @@
     "bookOdds": 3
    },
    "clv": -0.15867120601691254,
-   "result": null
+   "result": {
+    "value": 12,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919251|nba:1629655|player_assists|1.5|Over",
@@ -24319,7 +24367,11 @@
     "bookOdds": 1.7142857142857144
    },
    "clv": 0.021895978417717288,
-   "result": null
+   "result": {
+    "value": 5,
+    "outcome": "win",
+    "profit": 0.8695652173913042
+   }
   },
   {
    "id": "919251|nba:1629655|player_points|9.5|Over",
@@ -24344,7 +24396,11 @@
     "bookOdds": 2.8
    },
    "clv": 0.0038797284190104087,
-   "result": null
+   "result": {
+    "value": 32,
+    "outcome": "win",
+    "profit": 2
+   }
   },
   {
    "id": "919103|nba:1643412|player_points|9.5|Over",
@@ -24369,7 +24425,11 @@
     "bookOdds": 3.1
    },
    "clv": -0.015210405540713512,
-   "result": null
+   "result": {
+    "value": 4,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919251|nba:1643516|player_points|6.5|Over",
@@ -24394,7 +24454,11 @@
     "bookOdds": 2.55
    },
    "clv": -0.015128506520844853,
-   "result": null
+   "result": {
+    "value": 4,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919103|nba:1629014|player_rebounds|1.5|Under",
@@ -24419,7 +24483,11 @@
     "bookOdds": 1.9090909090909092
    },
    "clv": 0.13592233009708732,
-   "result": null
+   "result": {
+    "value": 0,
+    "outcome": "win",
+    "profit": 1.25
+   }
   },
   {
    "id": "880849|nba:1643408|player_points|18.5|Over",
@@ -24569,7 +24637,11 @@
     "bookOdds": 2.17
    },
    "clv": 0.04791904683908599,
-   "result": null
+   "result": {
+    "value": 0,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "880849|nba:1630703|player_rebounds|3.5|Over",
@@ -24619,7 +24691,11 @@
     "bookOdds": 2.2
    },
    "clv": -0.07284390725421397,
-   "result": null
+   "result": {
+    "value": 15,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919103|nba:1630598|player_points_rebounds_assists|17.5|Over",
@@ -24644,7 +24720,11 @@
     "bookOdds": 2.3
    },
    "clv": -0.014352025311186067,
-   "result": null
+   "result": {
+    "value": 28,
+    "outcome": "win",
+    "profit": 1.35
+   }
   },
   {
    "id": "880849|nba:1642846|player_points_rebounds_assists|19.5|Over",
@@ -24744,7 +24824,11 @@
     "bookOdds": 2.42
    },
    "clv": -0.08764044943820204,
-   "result": null
+   "result": {
+    "value": 4,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919103|nba:1631230|player_threes|0.5|Under",
@@ -24769,7 +24853,11 @@
     "bookOdds": null
    },
    "clv": 0.07001318916199484,
-   "result": null
+   "result": {
+    "value": 0,
+    "outcome": "win",
+    "profit": 0.390625
+   }
   },
   {
    "id": "880849|nba:203994|player_points_rebounds_assists|23.5|Over",
@@ -24819,7 +24907,11 @@
     "bookOdds": 1.8695652173913042
    },
    "clv": 0.012987012987013102,
-   "result": null
+   "result": {
+    "value": 4,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919251|nba:1630170|player_points|13.5|Over",
@@ -24844,7 +24936,11 @@
     "bookOdds": 2.75
    },
    "clv": 0.1175829566076152,
-   "result": null
+   "result": {
+    "value": 7,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919103|nba:1629652|player_threes|2.5|Over",
@@ -24869,7 +24965,11 @@
     "bookOdds": 3.7
    },
    "clv": 0.09408085609487427,
-   "result": null
+   "result": {
+    "value": 1,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "880849|nba:1642270|player_points|12.5|Over",
@@ -24919,7 +25019,11 @@
     "bookOdds": 3.5
    },
    "clv": -0.047262973298481614,
-   "result": null
+   "result": {
+    "value": 18,
+    "outcome": "win",
+    "profit": 2.4
+   }
   },
   {
    "id": "919251|nba:1630170|player_points|11.5|Over",
@@ -24944,7 +25048,11 @@
     "bookOdds": 2.02
    },
    "clv": 0.07244643459462763,
-   "result": null
+   "result": {
+    "value": 7,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919251|nba:1628368|player_points_rebounds_assists|24.5|Over",
@@ -24969,7 +25077,11 @@
     "bookOdds": 3
    },
    "clv": 0.07070601932648568,
-   "result": null
+   "result": {
+    "value": 42,
+    "outcome": "win",
+    "profit": 2
+   }
   },
   {
    "id": "880849|nba:1629637|player_points|8.5|Over",
@@ -25094,7 +25206,11 @@
     "bookOdds": 2.4
    },
    "clv": 0.27036237297501997,
-   "result": null
+   "result": {
+    "value": 8,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919103|nba:1631230|player_points|12.5|Over",
@@ -25119,7 +25235,11 @@
     "bookOdds": 3.4
    },
    "clv": -0.20769195515080363,
-   "result": null
+   "result": {
+    "value": 8,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "880849|nba:203994|player_threes|1.5|Over",
@@ -25169,7 +25289,11 @@
     "bookOdds": 2.08
    },
    "clv": 0.46370345113851985,
-   "result": null
+   "result": {
+    "value": 27,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919251|nba:1643516|player_rebounds|2.5|Under",
@@ -25194,7 +25318,11 @@
     "bookOdds": 3.4
    },
    "clv": 0.22211004260808354,
-   "result": null
+   "result": {
+    "value": 2,
+    "outcome": "win",
+    "profit": 2.75
+   }
   },
   {
    "id": "919103|nba:1631230|player_points|11.5|Over",
@@ -25219,7 +25347,11 @@
     "bookOdds": null
    },
    "clv": -0.17880469829009393,
-   "result": null
+   "result": {
+    "value": 8,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919103|nba:1631230|player_points|8.5|Under",
@@ -25244,7 +25376,11 @@
     "bookOdds": 1.9523809523809523
    },
    "clv": 0.2232233502538068,
-   "result": null
+   "result": {
+    "value": 8,
+    "outcome": "win",
+    "profit": 1.5499999999999998
+   }
   },
   {
    "id": "919103|nba:1629652|player_points|7.5|Under",
@@ -25269,7 +25405,11 @@
     "bookOdds": 2.6
    },
    "clv": -0.016990654205607747,
-   "result": null
+   "result": {
+    "value": 3,
+    "outcome": "win",
+    "profit": 1.7999999999999998
+   }
   },
   {
    "id": "919103|nba:1631230|player_rebounds|4.5|Under",
@@ -25294,7 +25434,11 @@
     "bookOdds": 3
    },
    "clv": 0.0017537800127001013,
-   "result": null
+   "result": {
+    "value": 5,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "880849|nba:203994|player_assists|8.5|Over",
@@ -25344,7 +25488,11 @@
     "bookOdds": 3
    },
    "clv": 0.06736047383573074,
-   "result": null
+   "result": {
+    "value": 5,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "880849|nba:1629630|player_assists|4.5|Under",
@@ -25394,7 +25542,11 @@
     "bookOdds": 4.5
    },
    "clv": 0.17272030222690038,
-   "result": null
+   "result": {
+    "value": 2,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919103|nba:1630598|player_rebounds|4.5|Over",
@@ -25419,7 +25571,11 @@
     "bookOdds": 4.4
    },
    "clv": 0.04766997453463029,
-   "result": null
+   "result": {
+    "value": 7,
+    "outcome": "win",
+    "profit": 3.4000000000000004
+   }
   },
   {
    "id": "919103|nba:1631230|player_rebounds|3.5|Under",
@@ -25444,7 +25600,11 @@
     "bookOdds": null
    },
    "clv": -0.2854557345380003,
-   "result": null
+   "result": {
+    "value": 5,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919103|nba:1629014|player_points_rebounds_assists|14.5|Over",
@@ -25469,7 +25629,11 @@
     "bookOdds": null
    },
    "clv": 0.1158756458326089,
-   "result": null
+   "result": {
+    "value": 2,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "880849|nba:1643408|player_assists|2.5|Under",
@@ -25544,7 +25708,11 @@
     "bookOdds": 2.8
    },
    "clv": 0.40863109665880426,
-   "result": null
+   "result": {
+    "value": 48,
+    "outcome": "win",
+    "profit": 1.8200000000000003
+   }
   },
   {
    "id": "919251|nba:1629023|player_assists|0.5|Under",
@@ -25569,7 +25737,11 @@
     "bookOdds": 3.5
    },
    "clv": 0.05328531011876514,
-   "result": null
+   "result": {
+    "value": 2,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919103|nba:1629014|player_assists|1.5|Over",
@@ -25594,7 +25766,11 @@
     "bookOdds": 2.25
    },
    "clv": -0.11767884158201869,
-   "result": null
+   "result": {
+    "value": 2,
+    "outcome": "win",
+    "profit": 1.2999999999999998
+   }
   },
   {
    "id": "919103|nba:2544|player_assists|5.5|Under",
@@ -25619,7 +25795,11 @@
     "bookOdds": 3.5
    },
    "clv": 0.1423666208457992,
-   "result": null
+   "result": {
+    "value": 4,
+    "outcome": "win",
+    "profit": 3
+   }
   },
   {
    "id": "919103|nba:1630598|player_points_rebounds_assists|18.5|Over",
@@ -25644,7 +25824,11 @@
     "bookOdds": 2.55
    },
    "clv": -0.03494620971897944,
-   "result": null
+   "result": {
+    "value": 28,
+    "outcome": "win",
+    "profit": 1.65
+   }
   },
   {
    "id": "919103|nba:2544|player_rebounds|9.5|Over",
@@ -25669,7 +25853,11 @@
     "bookOdds": 4
    },
    "clv": -0.01850208439688017,
-   "result": null
+   "result": {
+    "value": 4,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919251|nba:1643516|player_points|3.5|Under",
@@ -25694,7 +25882,11 @@
     "bookOdds": 2.9
    },
    "clv": -0.07478197674418618,
-   "result": null
+   "result": {
+    "value": 4,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919103|nba:1630700|player_assists|5.5|Under",
@@ -25719,7 +25911,11 @@
     "bookOdds": 2.15
    },
    "clv": 0.3720425607193554,
-   "result": null
+   "result": {
+    "value": 3,
+    "outcome": "win",
+    "profit": 2.1
+   }
   },
   {
    "id": "919251|nba:1630230|player_points_rebounds_assists|14.5|Under",
@@ -25744,7 +25940,11 @@
     "bookOdds": 2.4
    },
    "clv": 0.02143936621488618,
-   "result": null
+   "result": {
+    "value": 1,
+    "outcome": "win",
+    "profit": 1.4500000000000002
+   }
   },
   {
    "id": "919103|nba:1630552|player_rebounds|8.5|Under",
@@ -25769,7 +25969,11 @@
     "bookOdds": 2.75
    },
    "clv": 0.004776195754113921,
-   "result": null
+   "result": {
+    "value": 9,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919251|nba:202681|player_points_rebounds_assists|29.5|Under",
@@ -25794,7 +25998,11 @@
     "bookOdds": 2.3
    },
    "clv": 0.04037055095075548,
-   "result": null
+   "result": {
+    "value": 28,
+    "outcome": "win",
+    "profit": 1.35
+   }
   },
   {
    "id": "919251|nba:1630170|player_assists|1.5|Under",
@@ -25819,7 +26027,11 @@
     "bookOdds": 3.6
    },
    "clv": 0.17730851265780467,
-   "result": null
+   "result": {
+    "value": 2,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919251|nba:1641705|player_assists|1.5|Under",
@@ -25844,7 +26056,11 @@
     "bookOdds": 4
    },
    "clv": -0.21579689703808214,
-   "result": null
+   "result": {
+    "value": 2,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919251|nba:1642843|player_assists|4.5|Under",
@@ -25869,7 +26085,11 @@
     "bookOdds": 3.75
    },
    "clv": 0.03954469804095995,
-   "result": null
+   "result": {
+    "value": 8,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919103|nba:1631230|player_threes|0.5|Over",
@@ -25894,7 +26114,11 @@
     "bookOdds": 4.75
    },
    "clv": 0.03748541035219666,
-   "result": null
+   "result": {
+    "value": 0,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919103|nba:1631230|player_points|10.5|Over",
@@ -25919,7 +26143,11 @@
     "bookOdds": 2.5
    },
    "clv": -0.15625,
-   "result": null
+   "result": {
+    "value": 8,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "880849|nba:1643408|player_threes|2.5|Over",
@@ -25969,7 +26197,11 @@
     "bookOdds": 2.95
    },
    "clv": 0.16239875886782862,
-   "result": null
+   "result": {
+    "value": 6,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919251|nba:202681|player_points_rebounds_assists|33.5|Over",
@@ -25994,7 +26226,11 @@
     "bookOdds": 2.35
    },
    "clv": -0.06893935593550693,
-   "result": null
+   "result": {
+    "value": 28,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919251|nba:1641705|player_rebounds|10.5|Under",
@@ -26019,7 +26255,11 @@
     "bookOdds": 2.95
    },
    "clv": -0.09457984804074004,
-   "result": null
+   "result": {
+    "value": 6,
+    "outcome": "win",
+    "profit": 1.9500000000000002
+   }
   },
   {
    "id": "919251|nba:1628368|player_rebounds|3.5|Over",
@@ -26044,7 +26284,11 @@
     "bookOdds": 1.9090909090909092
    },
    "clv": 0.10222672064777338,
-   "result": null
+   "result": {
+    "value": 10,
+    "outcome": "win",
+    "profit": 1.25
+   }
   },
   {
    "id": "919103|nba:1630552|player_assists|6.5|Under",
@@ -26069,7 +26313,11 @@
     "bookOdds": 2
    },
    "clv": 0.11683168316831671,
-   "result": null
+   "result": {
+    "value": 6,
+    "outcome": "win",
+    "profit": 1.4
+   }
   },
   {
    "id": "919103|nba:1629638|player_rebounds|2.5|Under",
@@ -26094,7 +26342,11 @@
     "bookOdds": 2.55
    },
    "clv": -0.057429402314171596,
-   "result": null
+   "result": {
+    "value": 3,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "880849|nba:1630703|player_points|17.5|Over",
@@ -26144,7 +26396,11 @@
     "bookOdds": 3
    },
    "clv": 0.19762231899018845,
-   "result": null
+   "result": {
+    "value": 4,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919103|nba:203954|player_rebounds|7.5|Under",
@@ -26169,7 +26425,11 @@
     "bookOdds": 3.4
    },
    "clv": 0.010852242543826218,
-   "result": null
+   "result": {
+    "value": 7,
+    "outcome": "win",
+    "profit": 2.6
+   }
   },
   {
    "id": "919251|nba:1629023|player_points_rebounds_assists|17.5|Under",
@@ -26194,7 +26454,11 @@
     "bookOdds": null
    },
    "clv": -0.26424621268854986,
-   "result": null
+   "result": {
+    "value": 28,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919103|nba:1629638|player_points_rebounds_assists|25.5|Under",
@@ -26219,7 +26483,11 @@
     "bookOdds": 2.25
    },
    "clv": 0.07590807367877428,
-   "result": null
+   "result": {
+    "value": 26,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "880849|nba:1641729|player_points_rebounds_assists|19.5|Under",
@@ -26269,7 +26537,11 @@
     "bookOdds": 2.2
    },
    "clv": -0.01593959731543615,
-   "result": null
+   "result": {
+    "value": 3,
+    "outcome": "win",
+    "profit": 1.2999999999999998
+   }
   },
   {
    "id": "919251|nba:1630230|player_rebounds|3.5|Over",
@@ -26294,7 +26566,11 @@
     "bookOdds": 2.84
    },
    "clv": 0.0529192780736063,
-   "result": null
+   "result": {
+    "value": 1,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919251|nba:202681|player_points|20.5|Under",
@@ -26319,7 +26595,11 @@
     "bookOdds": 2.35
    },
    "clv": 0.05447709913576659,
-   "result": null
+   "result": {
+    "value": 16,
+    "outcome": "win",
+    "profit": 1.4500000000000002
+   }
   },
   {
    "id": "919251|nba:1642843|player_rebounds|4.5|Under",
@@ -26344,7 +26624,11 @@
     "bookOdds": 4
    },
    "clv": -0.010587970763237031,
-   "result": null
+   "result": {
+    "value": 7,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "880849|nba:1631321|player_assists|1.5|Under",
@@ -26394,7 +26678,11 @@
     "bookOdds": 1.847457627118644
    },
    "clv": -0.006230529595015355,
-   "result": null
+   "result": {
+    "value": 2,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "880849|nba:203994|player_rebounds|10.5|Over",
@@ -26444,7 +26732,11 @@
     "bookOdds": 1.625
    },
    "clv": 0.06196427281271921,
-   "result": null
+   "result": {
+    "value": 16,
+    "outcome": "win",
+    "profit": 0.6896551724137931
+   }
   },
   {
    "id": "880849|nba:1642270|player_points|15.5|Over",
@@ -26494,7 +26786,11 @@
     "bookOdds": null
    },
    "clv": -0.13563288802230078,
-   "result": null
+   "result": {
+    "value": 7,
+    "outcome": "win",
+    "profit": 1.7000000000000002
+   }
   },
   {
    "id": "919103|nba:1630552|player_points|21.5|Under",
@@ -26519,7 +26815,11 @@
     "bookOdds": 2.25
    },
    "clv": 0.010441834218116286,
-   "result": null
+   "result": {
+    "value": 23,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "880849|nba:1629006|player_rebounds|3.5|Over",
@@ -26569,7 +26869,11 @@
     "bookOdds": 4
    },
    "clv": 0.21117867690883418,
-   "result": null
+   "result": {
+    "value": 7,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "880849|nba:1629630|player_assists|7.5|Over",
@@ -26619,7 +26923,11 @@
     "bookOdds": 1.8333333333333335
    },
    "clv": 0.12673580781010974,
-   "result": null
+   "result": {
+    "value": 21,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919103|nba:203954|player_points_rebounds_assists|36.5|Under",
@@ -26644,7 +26952,11 @@
     "bookOdds": 2.15
    },
    "clv": -0.05584165951406783,
-   "result": null
+   "result": {
+    "value": 40,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919103|nba:1630552|player_rebounds|9.5|Under",
@@ -26669,7 +26981,11 @@
     "bookOdds": 2.1
    },
    "clv": 0.00989246889545492,
-   "result": null
+   "result": {
+    "value": 9,
+    "outcome": "win",
+    "profit": 1.2000000000000002
+   }
   },
   {
    "id": "880849|nba:1641729|player_points|14.5|Under",
@@ -26769,7 +27085,11 @@
     "bookOdds": 2.15
    },
    "clv": 0.01960784313725461,
-   "result": null
+   "result": {
+    "value": 5,
+    "outcome": "win",
+    "profit": 1.4
+   }
   },
   {
    "id": "919251|nba:202681|player_points|21.5|Under",
@@ -26794,7 +27114,11 @@
     "bookOdds": 2.1
    },
    "clv": 0.07914691943127994,
-   "result": null
+   "result": {
+    "value": 16,
+    "outcome": "win",
+    "profit": 1.2000000000000002
+   }
   },
   {
    "id": "880849|nba:203994|player_assists|7.5|Under",
@@ -26844,7 +27168,11 @@
     "bookOdds": 3.1
    },
    "clv": 0.155349900779699,
-   "result": null
+   "result": {
+    "value": 6,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "880849|nba:201950|player_points|15.5|Over",
@@ -26894,7 +27222,11 @@
     "bookOdds": 1.9523809523809523
    },
    "clv": 0.06922142427109335,
-   "result": null
+   "result": {
+    "value": 23,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "880849|nba:1629630|player_points|14.5|Under",
@@ -26944,7 +27276,11 @@
     "bookOdds": 2.05
    },
    "clv": 0.10367298578199069,
-   "result": null
+   "result": {
+    "value": 38,
+    "outcome": "win",
+    "profit": 1.25
+   }
   },
   {
    "id": "880849|nba:203994|player_rebounds|9.5|Over",
@@ -27019,7 +27355,11 @@
     "bookOdds": 2.3
    },
    "clv": -0.13991769547325095,
-   "result": null
+   "result": {
+    "value": 21,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919251|nba:202681|player_points_rebounds_assists|30.5|Under",
@@ -27044,7 +27384,11 @@
     "bookOdds": 2.05
    },
    "clv": 0.05323886639676112,
-   "result": null
+   "result": {
+    "value": 28,
+    "outcome": "win",
+    "profit": 1.15
+   }
   },
   {
    "id": "919251|nba:202681|player_assists|5.5|Under",
@@ -27069,7 +27413,11 @@
     "bookOdds": 1.62111801242236
    },
    "clv": 0.05411822586337811,
-   "result": null
+   "result": {
+    "value": 8,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "880849|nba:1641739|player_points|15.5|Over",
@@ -27144,7 +27492,11 @@
     "bookOdds": 2.02
    },
    "clv": 0.002164598126020989,
-   "result": null
+   "result": {
+    "value": 2,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "880849|nba:1641739|player_points_rebounds_assists|21.5|Over",
@@ -27194,7 +27546,11 @@
     "bookOdds": 1.8695652173913042
    },
    "clv": 0.08382052520150074,
-   "result": null
+   "result": {
+    "value": 26,
+    "outcome": "win",
+    "profit": 1.2000000000000002
+   }
   },
   {
    "id": "919103|nba:1630700|player_points_rebounds_assists|25.5|Under",
@@ -27219,7 +27575,11 @@
     "bookOdds": 1.8333333333333335
    },
    "clv": 0.050000000000000044,
-   "result": null
+   "result": {
+    "value": 30,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919103|nba:1629652|player_rebounds|2.5|Under",
@@ -27244,7 +27604,11 @@
     "bookOdds": 2.35
    },
    "clv": 0.00130919854280509,
-   "result": null
+   "result": {
+    "value": 0,
+    "outcome": "win",
+    "profit": 1.4500000000000002
+   }
   },
   {
    "id": "919251|nba:1629023|player_points|13.5|Over",
@@ -27269,7 +27633,11 @@
     "bookOdds": 1.9345794392523366
    },
    "clv": 0.2207016795616692,
-   "result": null
+   "result": {
+    "value": 18,
+    "outcome": "win",
+    "profit": 1.5499999999999998
+   }
   },
   {
    "id": "880849|nba:1641739|player_points|14.5|Over",
@@ -27344,7 +27712,11 @@
     "bookOdds": 2.7
    },
    "clv": 0.10083783250316403,
-   "result": null
+   "result": {
+    "value": 7,
+    "outcome": "win",
+    "profit": 1.8600000000000003
+   }
   },
   {
    "id": "919103|nba:1630700|player_points|14.5|Over",
@@ -27369,7 +27741,11 @@
     "bookOdds": 4.35
    },
    "clv": -0.05096911341753163,
-   "result": null
+   "result": {
+    "value": 17,
+    "outcome": "win",
+    "profit": 3.17
+   }
   },
   {
    "id": "919251|nba:1629023|player_points|11.5|Under",
@@ -27394,7 +27770,11 @@
     "bookOdds": 1.8264462809917354
    },
    "clv": -0.024146347242956168,
-   "result": null
+   "result": {
+    "value": 18,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919251|nba:1630577|player_threes|1.5|Under",
@@ -27419,7 +27799,11 @@
     "bookOdds": 2.7800000000000002
    },
    "clv": 0.008193938296475523,
-   "result": null
+   "result": {
+    "value": 2,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919103|nba:1630700|player_assists|7.5|Over",
@@ -27444,7 +27828,11 @@
     "bookOdds": 3.45
    },
    "clv": 0.0373989868532143,
-   "result": null
+   "result": {
+    "value": 3,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919251|nba:1642264|player_threes|2.5|Over",
@@ -27469,7 +27857,11 @@
     "bookOdds": 2.74
    },
    "clv": 0.09344969534490422,
-   "result": null
+   "result": {
+    "value": 3,
+    "outcome": "win",
+    "profit": 1.96
+   }
   },
   {
    "id": "919103|nba:1630598|player_threes|1.5|Under",
@@ -27494,7 +27886,11 @@
     "bookOdds": 2.45
    },
    "clv": 0.0867683964577266,
-   "result": null
+   "result": {
+    "value": 2,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919251|nba:1630577|player_points_rebounds_assists|19.5|Over",
@@ -27519,7 +27915,11 @@
     "bookOdds": null
    },
    "clv": 0.0409900448906273,
-   "result": null
+   "result": {
+    "value": 10,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919251|nba:1643516|player_rebounds|5.5|Over",
@@ -27544,7 +27944,11 @@
     "bookOdds": 3.7
    },
    "clv": 0.006400000000000183,
-   "result": null
+   "result": {
+    "value": 2,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919251|nba:1628368|player_assists|4.5|Under",
@@ -27569,7 +27973,11 @@
     "bookOdds": 2.35
    },
    "clv": 0.02230493474753459,
-   "result": null
+   "result": {
+    "value": 13,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919251|nba:1629023|player_points_rebounds_assists|18.5|Under",
@@ -27594,7 +28002,11 @@
     "bookOdds": 2.6
    },
    "clv": -0.17889776750841047,
-   "result": null
+   "result": {
+    "value": 28,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919251|nba:1642258|player_points|10.5|Over",
@@ -27619,7 +28031,11 @@
     "bookOdds": 3.2
    },
    "clv": -0.10211879983832595,
-   "result": null
+   "result": {
+    "value": 6,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919103|nba:203484|player_points|6.5|Over",
@@ -27644,7 +28060,11 @@
     "bookOdds": 3
    },
    "clv": 0.054117647058823604,
-   "result": null
+   "result": {
+    "value": 4,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919103|nba:1630552|player_points|23.5|Over",
@@ -27669,7 +28089,11 @@
     "bookOdds": 2.2
    },
    "clv": 0.09154076414584433,
-   "result": null
+   "result": {
+    "value": 23,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919251|nba:1641705|player_points|34.5|Over",
@@ -27694,7 +28118,11 @@
     "bookOdds": 3.33
    },
    "clv": -0.0197313258721884,
-   "result": null
+   "result": {
+    "value": 40,
+    "outcome": "win",
+    "profit": 2.23
+   }
   },
   {
    "id": "919251|nba:1630170|player_threes|2.5|Over",
@@ -27719,7 +28147,11 @@
     "bookOdds": 3.23
    },
    "clv": 0.13590909090909076,
-   "result": null
+   "result": {
+    "value": 1,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919103|nba:1631230|player_rebounds|5.5|Under",
@@ -27744,7 +28176,11 @@
     "bookOdds": 2.08
    },
    "clv": 0.097603305785124,
-   "result": null
+   "result": {
+    "value": 5,
+    "outcome": "win",
+    "profit": 1.33
+   }
   },
   {
    "id": "919103|nba:1630700|player_assists|6.5|Under",
@@ -27769,7 +28205,11 @@
     "bookOdds": 1.7142857142857144
    },
    "clv": 0.05072646365833933,
-   "result": null
+   "result": {
+    "value": 3,
+    "outcome": "win",
+    "profit": 0.8695652173913042
+   }
   },
   {
    "id": "919251|nba:1642843|player_threes|2.5|Over",
@@ -27794,7 +28234,11 @@
     "bookOdds": 3.7
    },
    "clv": 0.04238823510209411,
-   "result": null
+   "result": {
+    "value": 2,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919103|nba:1630598|player_threes|2.5|Over",
@@ -27819,7 +28263,11 @@
     "bookOdds": 2.6
    },
    "clv": 0.01659461720819988,
-   "result": null
+   "result": {
+    "value": 2,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919251|nba:1641705|player_points_rebounds_assists|49.5|Over",
@@ -27844,7 +28292,11 @@
     "bookOdds": 2.7
    },
    "clv": 0.006898930665746761,
-   "result": null
+   "result": {
+    "value": 48,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919251|nba:1630170|player_assists|2.5|Over",
@@ -27869,7 +28321,11 @@
     "bookOdds": 1.8928571428571428
    },
    "clv": -0.03441295546558709,
-   "result": null
+   "result": {
+    "value": 2,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919251|nba:1630170|player_points|12.5|Over",
@@ -27894,7 +28350,11 @@
     "bookOdds": 2.35
    },
    "clv": 0.10751156600544998,
-   "result": null
+   "result": {
+    "value": 7,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919251|nba:1630577|player_assists|1.5|Over",
@@ -27919,7 +28379,11 @@
     "bookOdds": 2.05
    },
    "clv": 0.07622372048813042,
-   "result": null
+   "result": {
+    "value": 2,
+    "outcome": "win",
+    "profit": 1.35
+   }
   },
   {
    "id": "919251|nba:1641705|player_assists|3.5|Over",
@@ -27944,7 +28408,11 @@
     "bookOdds": 2.6799999999999997
    },
    "clv": 0.09219869330476271,
-   "result": null
+   "result": {
+    "value": 2,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919251|nba:1642264|player_points|18.5|Over",
@@ -27969,7 +28437,11 @@
     "bookOdds": 2.45
    },
    "clv": 0.058513904500228975,
-   "result": null
+   "result": {
+    "value": 14,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919103|nba:1630178|player_assists|7.5|Over",
@@ -27994,7 +28466,11 @@
     "bookOdds": null
    },
    "clv": 0.08374763200661617,
-   "result": null
+   "result": {
+    "value": 4,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919251|nba:1642843|player_assists|7.5|Over",
@@ -28019,7 +28495,11 @@
     "bookOdds": null
    },
    "clv": -0.09561510353227765,
-   "result": null
+   "result": {
+    "value": 8,
+    "outcome": "win",
+    "profit": 1.7000000000000002
+   }
   },
   {
    "id": "919251|nba:1642844|player_points|19.5|Over",
@@ -28044,7 +28524,11 @@
     "bookOdds": 2.7
    },
    "clv": 0.1216138328530263,
-   "result": null
+   "result": {
+    "value": 31,
+    "outcome": "win",
+    "profit": 1.7800000000000002
+   }
   },
   {
    "id": "919251|nba:1630170|player_points|14.5|Over",
@@ -28069,7 +28553,11 @@
     "bookOdds": 3.45
    },
    "clv": 0.18065981659978458,
-   "result": null
+   "result": {
+    "value": 7,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919103|nba:1629014|player_assists|0.5|Under",
@@ -28090,7 +28578,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 2,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919103|nba:1630178|player_threes|1.5|Under",
@@ -28115,7 +28607,11 @@
     "bookOdds": 3
    },
    "clv": 0.24970720385000345,
-   "result": null
+   "result": {
+    "value": 0,
+    "outcome": "win",
+    "profit": 2.75
+   }
   },
   {
    "id": "919103|nba:1629014|player_points_rebounds_assists|10.5|Under",
@@ -28140,7 +28636,11 @@
     "bookOdds": 2.3
    },
    "clv": 0.12077283577065101,
-   "result": null
+   "result": {
+    "value": 2,
+    "outcome": "win",
+    "profit": 1.6
+   }
   },
   {
    "id": "919251|nba:1630230|player_assists|1.5|Under",
@@ -28165,7 +28665,11 @@
     "bookOdds": null
    },
    "clv": 0.24606878919561437,
-   "result": null
+   "result": {
+    "value": 0,
+    "outcome": "win",
+    "profit": 3.55
+   }
   },
   {
    "id": "919103|nba:1630700|player_assists|4.5|Under",
@@ -28190,7 +28694,11 @@
     "bookOdds": 3.2
    },
    "clv": 0.3178395894058177,
-   "result": null
+   "result": {
+    "value": 3,
+    "outcome": "win",
+    "profit": 3
+   }
   },
   {
    "id": "919251|nba:1642258|player_assists|0.5|Under",
@@ -28215,7 +28723,11 @@
     "bookOdds": 2.9
    },
    "clv": 0.05591306114885519,
-   "result": null
+   "result": {
+    "value": 2,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919103|nba:1642845|player_rebounds|6.5|Over",
@@ -28240,7 +28752,11 @@
     "bookOdds": null
    },
    "clv": 0.012738853503184489,
-   "result": null
+   "result": {
+    "value": 6,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919103|nba:1629014|player_points|12.5|Over",
@@ -28265,7 +28781,11 @@
     "bookOdds": 4.1
    },
    "clv": -0.006262382935421362,
-   "result": null
+   "result": {
+    "value": 0,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919103|nba:1642845|player_assists|3.5|Under",
@@ -28290,7 +28810,11 @@
     "bookOdds": 2.5
    },
    "clv": 0.04100258397770484,
-   "result": null
+   "result": {
+    "value": 6,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919103|nba:1629014|player_points|11.5|Over",
@@ -28315,7 +28839,11 @@
     "bookOdds": 3.4
    },
    "clv": 0.007876143538657843,
-   "result": null
+   "result": {
+    "value": 0,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919103|nba:1630700|player_points|13.5|Over",
@@ -28340,7 +28868,11 @@
     "bookOdds": 3.3
    },
    "clv": -0.014897731660348468,
-   "result": null
+   "result": {
+    "value": 17,
+    "outcome": "win",
+    "profit": 2.3
+   }
   },
   {
    "id": "919251|nba:1630230|player_points_rebounds_assists|20.5|Over",
@@ -28361,7 +28893,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 1,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919251|nba:1642258|player_threes|1.5|Over",
@@ -28386,7 +28922,11 @@
     "bookOdds": 3.25
    },
    "clv": 0.05519480519480524,
-   "result": null
+   "result": {
+    "value": 0,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919103|nba:1630598|player_points|13.5|Over",
@@ -28411,7 +28951,11 @@
     "bookOdds": 3.2
    },
    "clv": 0.05566712417921327,
-   "result": null
+   "result": {
+    "value": 18,
+    "outcome": "win",
+    "profit": 2.2
+   }
   },
   {
    "id": "919103|nba:1630552|player_threes|0.5|Under",
@@ -28436,7 +28980,11 @@
     "bookOdds": null
    },
    "clv": 0.2603217571882843,
-   "result": null
+   "result": {
+    "value": 0,
+    "outcome": "win",
+    "profit": 3.17
+   }
   },
   {
    "id": "919251|nba:1642844|player_rebounds|5.5|Over",
@@ -28461,7 +29009,11 @@
     "bookOdds": null
    },
    "clv": -0.02263374485596703,
-   "result": null
+   "result": {
+    "value": 3,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919103|nba:203484|player_threes|0.5|Under",
@@ -28486,7 +29038,11 @@
     "bookOdds": null
    },
    "clv": 0.08768134747072875,
-   "result": null
+   "result": {
+    "value": 1,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919251|nba:1642843|player_rebounds|5.5|Under",
@@ -28511,7 +29067,11 @@
     "bookOdds": null
    },
    "clv": 0.07935135135135174,
-   "result": null
+   "result": {
+    "value": 7,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919103|nba:1630700|player_points|12.5|Over",
@@ -28536,7 +29096,11 @@
     "bookOdds": 2.75
    },
    "clv": 0.04681069958847717,
-   "result": null
+   "result": {
+    "value": 17,
+    "outcome": "win",
+    "profit": 1.75
+   }
   },
   {
    "id": "919103|nba:1630700|player_points_rebounds_assists|27.5|Over",
@@ -28561,7 +29125,11 @@
     "bookOdds": 2.4
    },
    "clv": -0.016874983783266018,
-   "result": null
+   "result": {
+    "value": 30,
+    "outcome": "win",
+    "profit": 1.4500000000000002
+   }
   },
   {
    "id": "919103|nba:1630700|player_assists|7.5|Under",
@@ -28586,7 +29154,11 @@
     "bookOdds": 1.3333333333333333
    },
    "clv": 0.08278681086918449,
-   "result": null
+   "result": {
+    "value": 3,
+    "outcome": "win",
+    "profit": 0.5263157894736841
+   }
   },
   {
    "id": "919103|nba:1630168|player_assists|1.5|Under",
@@ -28611,7 +29183,11 @@
     "bookOdds": null
    },
    "clv": 0.28292064348238366,
-   "result": null
+   "result": {
+    "value": 2,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919103|nba:1630700|player_rebounds|8.5|Over",
@@ -28636,7 +29212,11 @@
     "bookOdds": null
    },
    "clv": 0.016635514018691566,
-   "result": null
+   "result": {
+    "value": 10,
+    "outcome": "win",
+    "profit": 1.2199999999999998
+   }
   },
   {
    "id": "919251|nba:1642844|player_rebounds|6.5|Over",
@@ -28661,7 +29241,11 @@
     "bookOdds": 3.5
    },
    "clv": -0.09626533509044699,
-   "result": null
+   "result": {
+    "value": 3,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919103|nba:1630552|player_assists|7.5|Over",
@@ -28686,7 +29270,11 @@
     "bookOdds": 2.56
    },
    "clv": 0.028105938695472288,
-   "result": null
+   "result": {
+    "value": 6,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919103|nba:1630552|player_points_rebounds_assists|34.5|Under",
@@ -28707,7 +29295,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 38,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919251|nba:1630230|player_points|12.5|Over",
@@ -28732,7 +29324,11 @@
     "bookOdds": 2.85
    },
    "clv": -0.004125632811264213,
-   "result": null
+   "result": {
+    "value": 0,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919103|nba:1629014|player_rebounds|1.5|Over",
@@ -28757,7 +29353,11 @@
     "bookOdds": 1.8
    },
    "clv": -0.054721977052074045,
-   "result": null
+   "result": {
+    "value": 0,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919103|nba:2544|player_rebounds|5.5|Under",
@@ -28782,7 +29382,11 @@
     "bookOdds": null
    },
    "clv": 0.2125760839878228,
-   "result": null
+   "result": {
+    "value": 4,
+    "outcome": "win",
+    "profit": 3.17
+   }
   },
   {
    "id": "919251|nba:1630230|player_rebounds|1.5|Under",
@@ -28807,7 +29411,11 @@
     "bookOdds": null
    },
    "clv": 0.29492503369025647,
-   "result": null
+   "result": {
+    "value": 1,
+    "outcome": "win",
+    "profit": 3.17
+   }
   },
   {
    "id": "919251|nba:1643516|player_points|4.5|Under",
@@ -28832,7 +29440,11 @@
     "bookOdds": null
    },
    "clv": 0.03785252171426534,
-   "result": null
+   "result": {
+    "value": 4,
+    "outcome": "win",
+    "profit": 1.44
+   }
   },
   {
    "id": "919103|nba:1642845|player_rebounds|8.5|Over",
@@ -28857,7 +29469,11 @@
     "bookOdds": 4.7
    },
    "clv": -0.2789086748195847,
-   "result": null
+   "result": {
+    "value": 6,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919103|nba:1630168|player_assists|3.5|Over",
@@ -28882,7 +29498,11 @@
     "bookOdds": null
    },
    "clv": -0.05973407426262767,
-   "result": null
+   "result": {
+    "value": 2,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919103|nba:1629014|player_assists|2.5|Over",
@@ -28903,7 +29523,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 2,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919251|nba:1630230|player_points_rebounds_assists|19.5|Over",
@@ -28928,7 +29552,11 @@
     "bookOdds": 2.85
    },
    "clv": 0.006914814896806121,
-   "result": null
+   "result": {
+    "value": 1,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919251|nba:1629023|player_threes|2.5|Over",
@@ -28953,7 +29581,11 @@
     "bookOdds": 2.9
    },
    "clv": 0.014744145706851786,
-   "result": null
+   "result": {
+    "value": 4,
+    "outcome": "win",
+    "profit": 2.25
+   }
   },
   {
    "id": "919251|nba:1642843|player_rebounds|8.5|Over",
@@ -28978,7 +29610,11 @@
     "bookOdds": 3.5
    },
    "clv": 0.05351145929680001,
-   "result": null
+   "result": {
+    "value": 7,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919251|nba:1630230|player_points|14.5|Over",
@@ -29003,7 +29639,11 @@
     "bookOdds": null
    },
    "clv": 0.017918294435326443,
-   "result": null
+   "result": {
+    "value": 0,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919251|nba:1642844|player_points_rebounds_assists|24.5|Under",
@@ -29028,7 +29668,11 @@
     "bookOdds": null
    },
    "clv": -0.051256162762921664,
-   "result": null
+   "result": {
+    "value": 38,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919103|nba:1630598|player_points|12.5|Over",
@@ -29053,7 +29697,11 @@
     "bookOdds": 2.65
    },
    "clv": 0.01677260628700772,
-   "result": null
+   "result": {
+    "value": 18,
+    "outcome": "win",
+    "profit": 1.65
+   }
   },
   {
    "id": "919103|nba:1630178|player_threes|3.5|Under",
@@ -29078,7 +29726,11 @@
     "bookOdds": 1.2857142857142856
    },
    "clv": 0.09932552185899968,
-   "result": null
+   "result": {
+    "value": 0,
+    "outcome": "win",
+    "profit": 0.41666666666666674
+   }
   },
   {
    "id": "919103|nba:1629014|player_points_rebounds_assists|11.5|Under",
@@ -29103,7 +29755,11 @@
     "bookOdds": 1.9523809523809523
    },
    "clv": 0.09185552719591628,
-   "result": null
+   "result": {
+    "value": 2,
+    "outcome": "win",
+    "profit": 1.2000000000000002
+   }
   },
   {
    "id": "919251|nba:202681|player_points_rebounds_assists|34.5|Over",
@@ -29128,7 +29784,11 @@
     "bookOdds": 2.7800000000000002
    },
    "clv": -0.0769827595346061,
-   "result": null
+   "result": {
+    "value": 28,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919103|nba:1642845|player_rebounds|7.5|Over",
@@ -29153,7 +29813,11 @@
     "bookOdds": null
    },
    "clv": -0.1514344262295083,
-   "result": null
+   "result": {
+    "value": 6,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919251|nba:1631108|player_threes|1.5|Over",
@@ -29178,7 +29842,11 @@
     "bookOdds": 2.44
    },
    "clv": 0.000506740735722655,
-   "result": null
+   "result": {
+    "value": 1,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919103|nba:1630552|player_points_rebounds_assists|41.5|Over",
@@ -29203,7 +29871,11 @@
     "bookOdds": 2.24
    },
    "clv": 0.013877551020408108,
-   "result": null
+   "result": {
+    "value": 38,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919103|nba:203954|player_points|23.5|Under",
@@ -29228,7 +29900,11 @@
     "bookOdds": 2.08
    },
    "clv": 0.011237855602779012,
-   "result": null
+   "result": {
+    "value": 24,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919251|nba:202681|player_threes|3.5|Over",
@@ -29253,7 +29929,11 @@
     "bookOdds": 2.44
    },
    "clv": 0.046663386037356425,
-   "result": null
+   "result": {
+    "value": 2,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919251|nba:1629655|player_points|6.5|Under",
@@ -29278,7 +29958,11 @@
     "bookOdds": 2.15
    },
    "clv": 0.026200873362445254,
-   "result": null
+   "result": {
+    "value": 32,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919103|nba:1630168|player_points_rebounds_assists|29.5|Over",
@@ -29299,7 +29983,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 16,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919251|nba:1641705|player_threes|1.5|Under",
@@ -29324,7 +30012,11 @@
     "bookOdds": null
    },
    "clv": 0.010534287023367117,
-   "result": null
+   "result": {
+    "value": 3,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919222|nba:1641744|player_points|10.5|Over",
@@ -29343,8 +30035,12 @@
    "ev": 0.26367456908575737,
    "grade": "A",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-05T08:07:35.373Z",
+    "fairOdds": 3.3794371968376673,
+    "bookOdds": 3.4
+   },
+   "clv": 0.1096522236037083,
    "result": null
   },
   {
@@ -29366,7 +30062,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 4,
+    "outcome": "win",
+    "profit": 2
+   }
   },
   {
    "id": "919222|nba:1631321|player_points|9.5|Over",
@@ -29385,8 +30085,12 @@
    "ev": 0.2073161317450949,
    "grade": "A",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-05T08:07:35.373Z",
+    "fairOdds": 3.4172972972972966,
+    "bookOdds": 2.9
+   },
+   "clv": -0.12211325529895589,
    "result": null
   },
   {
@@ -29406,8 +30110,12 @@
    "ev": 0.19246615470157336,
    "grade": "A",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-05T08:07:35.373Z",
+    "fairOdds": 2.6012714357453266,
+    "bookOdds": 2.55
+   },
+   "clv": 0.15328218300310836,
    "result": null
   },
   {
@@ -29427,8 +30135,12 @@
    "ev": 0.1849876443508338,
    "grade": "A",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-05T08:07:35.373Z",
+    "fairOdds": 2.6375242280820372,
+    "bookOdds": 2.7
+   },
+   "clv": 0.023687278870379913,
    "result": null
   },
   {
@@ -29448,8 +30160,12 @@
    "ev": 0.17892104642749196,
    "grade": "A",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-05T08:07:35.373Z",
+    "fairOdds": 2.9853515254930096,
+    "bookOdds": 3.2
+   },
+   "clv": 0.1053974621816196,
    "result": null
   },
   {
@@ -29471,7 +30187,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 19,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919107|nba:1628381|player_points|11.5|Over",
@@ -29490,8 +30210,12 @@
    "ev": 0.16341859221421062,
    "grade": "A",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-05T08:07:35.373Z",
+    "fairOdds": 2.1228070175438596,
+    "bookOdds": 2.2
+   },
+   "clv": 0.08347107438016521,
    "result": null
   },
   {
@@ -29511,8 +30235,12 @@
    "ev": 0.16224749518211667,
    "grade": "A",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-05T08:07:35.373Z",
+    "fairOdds": 3.637234042553192,
+    "bookOdds": 3.85
+   },
+   "clv": 0.0997367651360046,
    "result": null
   },
   {
@@ -29534,7 +30262,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 18,
+    "outcome": "win",
+    "profit": 3.0999999999999996
+   }
   },
   {
    "id": "919222|nba:1630191|player_threes|1.5|Over",
@@ -29553,8 +30285,12 @@
    "ev": 0.15161113029605877,
    "grade": "A",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-05T08:07:35.373Z",
+    "fairOdds": 4.041176470588235,
+    "bookOdds": 3.85
+   },
+   "clv": -0.010189228529839833,
    "result": null
   },
   {
@@ -29576,7 +30312,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 26,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919107|nba:1642450|player_points|12.5|Under",
@@ -29595,8 +30335,12 @@
    "ev": 0.14015354597091,
    "grade": "A",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-05T08:07:35.373Z",
+    "fairOdds": 2.681314717859221,
+    "bookOdds": null
+   },
+   "clv": -0.030326435504797078,
    "result": null
   },
   {
@@ -29618,7 +30362,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 2,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919251|nba:1629655|player_points_rebounds_assists|16.5|Over",
@@ -29639,7 +30387,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 48,
+    "outcome": "win",
+    "profit": 1.27
+   }
   },
   {
    "id": "919107|nba:1630194|player_points|11.5|Over",
@@ -29658,8 +30410,12 @@
    "ev": 0.1293730221896523,
    "grade": "A",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-05T08:07:35.373Z",
+    "fairOdds": 2.550220710477537,
+    "bookOdds": 2.65
+   },
+   "clv": 0.03912574669028501,
    "result": null
   },
   {
@@ -29681,7 +30437,11 @@
    "type": "cuota",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 4,
+    "outcome": "win",
+    "profit": 1.1
+   }
   },
   {
    "id": "919103|nba:1630700|player_points_rebounds_assists|26.5|Over",
@@ -29702,7 +30462,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 30,
+    "outcome": "win",
+    "profit": 1.44
+   }
   },
   {
    "id": "919222|nba:1641744|player_points|9.5|Over",
@@ -29721,8 +30485,12 @@
    "ev": 0.11903738192243662,
    "grade": "A",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-05T08:07:35.373Z",
+    "fairOdds": 2.717516818852242,
+    "bookOdds": 2.75
+   },
+   "clv": 0.06715070901560449,
    "result": null
   },
   {
@@ -29742,8 +30510,12 @@
    "ev": 0.10639008669222538,
    "grade": "A",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-05T08:07:35.373Z",
+    "fairOdds": 2.9136140192602147,
+    "bookOdds": 2.8
+   },
+   "clv": -0.03899419020816708,
    "result": null
   },
   {
@@ -29763,8 +30535,12 @@
    "ev": 0.09874900851473067,
    "grade": "A",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-05T08:07:35.373Z",
+    "fairOdds": 3.6346281900132102,
+    "bookOdds": 3.5
+   },
+   "clv": 0.08676865789280197,
    "result": null
   },
   {
@@ -29784,8 +30560,12 @@
    "ev": 0.09376509444034342,
    "grade": "A",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-05T08:07:35.373Z",
+    "fairOdds": 2.5055770514726037,
+    "bookOdds": 2.44
+   },
+   "clv": -0.034154627742262966,
    "result": null
   },
   {
@@ -29807,7 +30587,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 6,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919103|nba:203954|player_points_rebounds_assists|42.5|Over",
@@ -29828,7 +30612,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 40,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919251|nba:1630170|player_rebounds|4.5|Over",
@@ -29849,7 +30637,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 2,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919222|nba:1631321|player_points|8.5|Over",
@@ -29868,8 +30660,12 @@
    "ev": 0.08406314744220889,
    "grade": "A",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-05T08:07:35.373Z",
+    "fairOdds": 2.542450842696629,
+    "bookOdds": 2.4
+   },
+   "clv": -0.016696819456144874,
    "result": null
   },
   {
@@ -29891,7 +30687,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 6,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919107|nba:1642450|player_rebounds|3.5|Over",
@@ -29910,8 +30710,12 @@
    "ev": 0.08199124890036291,
    "grade": "A",
    "type": "cuota",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-05T08:07:35.373Z",
+    "fairOdds": 1.765191297824456,
+    "bookOdds": 1.7692307692307692
+   },
+   "clv": 0.08152068925549605,
    "result": null
   },
   {
@@ -29933,7 +30737,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 3,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919103|nba:1629014|player_points_rebounds_assists|12.5|Over",
@@ -29954,7 +30762,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 2,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919222|nba:1642270|player_rebounds|12.5|Over",
@@ -29973,8 +30785,12 @@
    "ev": 0.07598861812344948,
    "grade": "A",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-05T08:07:35.373Z",
+    "fairOdds": 2.2118665328650273,
+    "bookOdds": 2.25
+   },
+   "clv": 0.13026711279986403,
    "result": null
   },
   {
@@ -29996,7 +30812,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 7,
+    "outcome": "win",
+    "profit": 1.38
+   }
   },
   {
    "id": "919103|nba:1630552|player_rebounds|10.5|Over",
@@ -30017,7 +30837,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 9,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919222|nba:1642270|player_assists|2.5|Over",
@@ -30036,8 +30860,12 @@
    "ev": 0.07428139183056004,
    "grade": "A",
    "type": "cuota",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-05T08:07:35.373Z",
+    "fairOdds": 2.508803966325504,
+    "bookOdds": 2.4299999999999997
+   },
+   "clv": 0.04830829164065964,
    "result": null
   },
   {
@@ -30059,7 +30887,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 12,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919222|nba:201950|player_points|16.5|Over",
@@ -30078,8 +30910,12 @@
    "ev": 0.06721088548280663,
    "grade": "A",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-05T08:07:35.373Z",
+    "fairOdds": 2.844102033446604,
+    "bookOdds": 3.15
+   },
+   "clv": -0.05066697036602974,
    "result": null
   },
   {
@@ -30101,7 +30937,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 4,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919222|nba:1630191|player_points|9.5|Over",
@@ -30120,8 +30960,12 @@
    "ev": 0.06704068553729359,
    "grade": "A",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-05T08:07:35.373Z",
+    "fairOdds": 2.201075268817204,
+    "bookOdds": 2.25
+   },
+   "clv": 0.022227650219833972,
    "result": null
   },
   {
@@ -30143,7 +30987,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 15,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919251|nba:1642843|player_points_rebounds_assists|38.5|Over",
@@ -30164,7 +31012,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 53,
+    "outcome": "win",
+    "profit": 1.27
+   }
   },
   {
    "id": "919251|nba:1628368|player_threes|0.5|Under",
@@ -30185,7 +31037,11 @@
    "type": "cuota",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 1,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919251|nba:1630577|player_points|13.5|Over",
@@ -30206,7 +31062,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 6,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919107|nba:1629674|player_points|9.5|Over",
@@ -30225,8 +31085,12 @@
    "ev": 0.06148275056459784,
    "grade": "A",
    "type": "cuota",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-05T08:07:35.373Z",
+    "fairOdds": 2.1024833241381344,
+    "bookOdds": 1.99009900990099
+   },
+   "clv": 0.07016306582233489,
    "result": null
   },
   {
@@ -30248,7 +31112,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 6,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919251|nba:1630577|player_points|11.5|Over",
@@ -30269,7 +31137,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 6,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919107|nba:1630198|player_points_rebounds_assists|24.5|Over",
@@ -30288,8 +31160,12 @@
    "ev": 0.059520642845639404,
    "grade": "A",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-05T08:07:35.373Z",
+    "fairOdds": 2.5485624288995257,
+    "bookOdds": 2.46
+   },
+   "clv": -0.0269023933343987,
    "result": null
   },
   {
@@ -30311,7 +31187,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 38,
+    "outcome": "win",
+    "profit": 0.5208333333333335
+   }
   },
   {
    "id": "919103|nba:1630598|player_assists|2.5|Over",
@@ -30332,7 +31212,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 3,
+    "outcome": "win",
+    "profit": 2.25
+   }
   },
   {
    "id": "919251|nba:1642264|player_points|19.5|Over",
@@ -30353,7 +31237,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 14,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919222|nba:1642270|player_points_rebounds_assists|26.5|Over",
@@ -30372,8 +31260,12 @@
    "ev": 0.057258064516128915,
    "grade": "A",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-05T08:07:35.373Z",
+    "fairOdds": 1.9920483460559795,
+    "bookOdds": 2
+   },
+   "clv": 0.15459045186013087,
    "result": null
   },
   {
@@ -30395,7 +31287,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 2,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919103|nba:1643412|player_assists|5.5|Over",
@@ -30416,7 +31312,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 9,
+    "outcome": "win",
+    "profit": 3.2
+   }
   },
   {
    "id": "919251|nba:1629640|player_rebounds|4.5|Under",
@@ -30437,7 +31337,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 5,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919251|nba:1642844|player_points_rebounds_assists|29.5|Over",
@@ -30458,7 +31362,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 38,
+    "outcome": "win",
+    "profit": 1.63
+   }
   },
   {
    "id": "919251|nba:1642258|player_rebounds|5.5|Over",
@@ -30479,7 +31387,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 4,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919251|nba:1630170|player_rebounds|5.5|Over",
@@ -30500,7 +31412,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 2,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919103|nba:1630552|player_points_rebounds_assists|37.5|Over",
@@ -30521,7 +31437,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 38,
+    "outcome": "win",
+    "profit": 0.6493506493506493
+   }
   },
   {
    "id": "919251|nba:1642843|player_points|26.5|Over",
@@ -30542,7 +31462,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 38,
+    "outcome": "win",
+    "profit": 1.65
+   }
   },
   {
    "id": "919222|nba:1641739|player_points_rebounds_assists|20.5|Over",
@@ -30561,8 +31485,12 @@
    "ev": 0.04734749961778473,
    "grade": "A",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-05T08:07:35.373Z",
+    "fairOdds": 2.4527762863979534,
+    "bookOdds": 2.35
+   },
+   "clv": 0.03963823123258625,
    "result": null
   },
   {
@@ -30584,7 +31512,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 19,
+    "outcome": "win",
+    "profit": 1.7999999999999998
+   }
   },
   {
    "id": "919251|nba:1642844|player_points_rebounds_assists|24.5|Over",
@@ -30605,7 +31537,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 38,
+    "outcome": "win",
+    "profit": 0.5882352941176472
+   }
   },
   {
    "id": "919103|nba:1630598|player_points_rebounds_assists|19.5|Over",
@@ -30626,7 +31562,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 28,
+    "outcome": "win",
+    "profit": 2.35
+   }
   },
   {
    "id": "919251|nba:202681|player_threes|2.5|Under",
@@ -30647,7 +31587,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 2,
+    "outcome": "win",
+    "profit": 1.5
+   }
   },
   {
    "id": "919251|nba:202681|player_points|24.5|Over",
@@ -30668,7 +31612,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 16,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919107|nba:1642450|player_points|16.5|Over",
@@ -30687,8 +31635,12 @@
    "ev": 0.5009871894740028,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-05T08:07:35.373Z",
+    "fairOdds": 2.49651009243539,
+    "bookOdds": 2.55
+   },
+   "clv": 0.5221248299833758,
    "result": null
   },
   {
@@ -30708,8 +31660,12 @@
    "ev": 0.3369284194468172,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-05T08:07:35.373Z",
+    "fairOdds": 2.4640000000000004,
+    "bookOdds": 2.8
+   },
+   "clv": 0.13636363636363602,
    "result": null
   },
   {
@@ -30729,8 +31685,12 @@
    "ev": 0.3361458365410277,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-05T08:07:35.373Z",
+    "fairOdds": 3.533263969803738,
+    "bookOdds": 2.85
+   },
+   "clv": 0.2736099081354404,
    "result": null
   },
   {
@@ -30750,8 +31710,12 @@
    "ev": 0.3336556302550937,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-05T08:07:35.373Z",
+    "fairOdds": 3.1955622733609634,
+    "bookOdds": 3.3
+   },
+   "clv": 0.03268211278799238,
    "result": null
   },
   {
@@ -30771,8 +31735,12 @@
    "ev": 0.23202617704092532,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-05T08:07:35.373Z",
+    "fairOdds": 3.5083322107173096,
+    "bookOdds": 4.25
+   },
+   "clv": 0.21140181280924075,
    "result": null
   },
   {
@@ -30792,8 +31760,12 @@
    "ev": 0.23034098422518468,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-05T08:07:35.373Z",
+    "fairOdds": 3.0310144927536236,
+    "bookOdds": 3.2
+   },
+   "clv": 0.05575212776130822,
    "result": null
   },
   {
@@ -30813,8 +31785,12 @@
    "ev": 0.2063391599479376,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-05T08:07:35.373Z",
+    "fairOdds": 3.188368995459642,
+    "bookOdds": 3.2
+   },
+   "clv": 0.003647948075307772,
    "result": null
   },
   {
@@ -30834,8 +31810,12 @@
    "ev": 0.18240388457341727,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-05T08:07:35.373Z",
+    "fairOdds": 2.49460404961306,
+    "bookOdds": 2.65
+   },
+   "clv": 0.1023793537201041,
    "result": null
   },
   {
@@ -30857,7 +31837,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 16,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919107|nba:1642450|player_points|13.5|Over",
@@ -30876,8 +31860,12 @@
    "ev": 0.17713486311617155,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-05T08:07:35.373Z",
+    "fairOdds": 1.7590419741139471,
+    "bookOdds": null
+   },
+   "clv": 0.25068078668683813,
    "result": null
   },
   {
@@ -30897,8 +31885,12 @@
    "ev": 0.17655895913979558,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-05T08:07:35.373Z",
+    "fairOdds": 2.754486597001363,
+    "bookOdds": 2.5
+   },
+   "clv": -0.09238984763200764,
    "result": null
   },
   {
@@ -30920,7 +31912,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 6,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919222|nba:1629660|player_points_rebounds_assists|31.5|Over",
@@ -30939,8 +31935,12 @@
    "ev": 0.16086631455773714,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-05T08:07:35.373Z",
+    "fairOdds": 2.5996835272511944,
+    "bookOdds": 2.7
+   },
+   "clv": -0.019111375184858836,
    "result": null
   },
   {
@@ -30960,8 +31960,12 @@
    "ev": 0.1416680175068894,
    "grade": "B",
    "type": "cuota",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-05T08:07:35.373Z",
+    "fairOdds": 2.039983951620006,
+    "bookOdds": 1.9523809523809523
+   },
+   "clv": 0.1519698466910988,
    "result": null
   },
   {
@@ -30983,7 +31987,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 4,
+    "outcome": "win",
+    "profit": 1.4
+   }
   },
   {
    "id": "919222|nba:1642907|player_assists|3.5|Over",
@@ -31002,8 +32010,12 @@
    "ev": 0.13532110091743133,
    "grade": "B",
    "type": "cuota",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-05T08:07:35.373Z",
+    "fairOdds": 1.971885291991325,
+    "bookOdds": 1.7692307692307692
+   },
+   "clv": 0.14104000325892097,
    "result": null
   },
   {
@@ -31023,8 +32035,12 @@
    "ev": 0.13180749291860394,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-05T08:07:35.373Z",
+    "fairOdds": 2.5666666666666664,
+    "bookOdds": 2.4
+   },
+   "clv": 0.1298701298701299,
    "result": null
   },
   {
@@ -31044,8 +32060,12 @@
    "ev": 0.12433492207781027,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-05T08:07:35.373Z",
+    "fairOdds": 4.1691831510859965,
+    "bookOdds": 4.25
+   },
+   "clv": 0.019384336448004635,
    "result": null
   },
   {
@@ -31065,8 +32085,12 @@
    "ev": 0.1239589229400826,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-05T08:07:35.373Z",
+    "fairOdds": 4.157943704170936,
+    "bookOdds": 4
+   },
+   "clv": -0.03798601313733496,
    "result": null
   },
   {
@@ -31088,7 +32112,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 4,
+    "outcome": "win",
+    "profit": 2.12
+   }
   },
   {
    "id": "919222|nba:1631200|player_points|4.5|Under",
@@ -31107,8 +32135,12 @@
    "ev": 0.1209776581153097,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-05T08:07:35.373Z",
+    "fairOdds": 3.1810292535866322,
+    "bookOdds": 3.2
+   },
+   "clv": 0.005963713283044569,
    "result": null
   },
   {
@@ -31128,8 +32160,12 @@
    "ev": 0.11452592371332626,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-05T08:07:35.373Z",
+    "fairOdds": 2.9353498671390614,
+    "bookOdds": 2.9
+   },
+   "clv": 0.12422714475816288,
    "result": null
   },
   {
@@ -31149,8 +32185,12 @@
    "ev": 0.11357993554664136,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-05T08:07:35.373Z",
+    "fairOdds": 2.3437100213219617,
+    "bookOdds": 2.25
+   },
+   "clv": 0.10935225618631739,
    "result": null
   },
   {
@@ -31170,8 +32210,12 @@
    "ev": 0.11162449061055169,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-05T08:07:35.373Z",
+    "fairOdds": 4.137769653456079,
+    "bookOdds": 4.4
+   },
+   "clv": 0.06337480539181128,
    "result": null
   },
   {
@@ -31191,8 +32235,12 @@
    "ev": 0.10876803551609338,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-05T08:07:35.373Z",
+    "fairOdds": 3.34,
+    "bookOdds": 3.6
+   },
+   "clv": 0.07784431137724557,
    "result": null
   },
   {
@@ -31214,7 +32262,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 2,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919107|nba:1629674|player_assists|1.5|Over",
@@ -31233,8 +32285,12 @@
    "ev": 0.10736307679794144,
    "grade": "B",
    "type": "cuota",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-05T08:07:35.373Z",
+    "fairOdds": 1.7435897261850737,
+    "bookOdds": 1.6896551724137931
+   },
+   "clv": 0.09491979702584485,
    "result": null
   },
   {
@@ -31254,8 +32310,12 @@
    "ev": 0.10466079471942091,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-05T08:07:35.373Z",
+    "fairOdds": 3.415164835164835,
+    "bookOdds": 3.25
+   },
+   "clv": -0.04836218546882032,
    "result": null
   },
   {
@@ -31277,7 +32337,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 21,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919107|nba:1629674|player_assists|2.5|Over",
@@ -31296,8 +32360,12 @@
    "ev": 0.10124737760459257,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-05T08:07:35.373Z",
+    "fairOdds": 2.8692307692307697,
+    "bookOdds": 2.95
+   },
+   "clv": 0.08042895442359232,
    "result": null
   },
   {
@@ -31317,8 +32385,12 @@
    "ev": 0.09332862274038733,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-05T08:07:35.373Z",
+    "fairOdds": 1.7474026692086575,
+    "bookOdds": 1.4694835680751175
+   },
+   "clv": 0.08784365183656151,
    "result": null
   },
   {
@@ -31340,7 +32412,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 15,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919222|nba:1629660|player_points_rebounds_assists|30.5|Over",
@@ -31359,8 +32435,12 @@
    "ev": 0.08900453198588232,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-05T08:07:35.373Z",
+    "fairOdds": 2.3138267477416226,
+    "bookOdds": 2.45
+   },
+   "clv": -0.005975705724345248,
    "result": null
   },
   {
@@ -31380,8 +32460,12 @@
    "ev": 0.08794335169321998,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-05T08:07:35.373Z",
+    "fairOdds": 2.505460573670767,
+    "bookOdds": 2.4
+   },
+   "clv": 0.0776461734714955,
    "result": null
   },
   {
@@ -31401,8 +32485,12 @@
    "ev": 0.08584659715968068,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-05T08:07:35.373Z",
+    "fairOdds": 2.1927733141724914,
+    "bookOdds": null
+   },
+   "clv": 0.11730655611548291,
    "result": null
   },
   {
@@ -31422,8 +32510,12 @@
    "ev": 0.0819536795993181,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-05T08:07:35.373Z",
+    "fairOdds": 4.207108743859827,
+    "bookOdds": 4
+   },
+   "clv": -0.04922828395203649,
    "result": null
   },
   {
@@ -31445,7 +32537,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 32,
+    "outcome": "win",
+    "profit": 2.81
+   }
   },
   {
    "id": "919103|nba:1642845|player_points|17.5|Over",
@@ -31466,7 +32562,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 15,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919103|nba:1630552|player_points_rebounds_assists|40.5|Over",
@@ -31487,7 +32587,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 38,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919103|nba:1630168|player_points_rebounds_assists|27.5|Over",
@@ -31508,7 +32612,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 16,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919107|nba:1630202|player_points|16.5|Over",
@@ -31527,8 +32635,12 @@
    "ev": 0.07608954596032302,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-05T08:07:35.373Z",
+    "fairOdds": 3.843059875587044,
+    "bookOdds": 4
+   },
+   "clv": 0.06685821525840963,
    "result": null
   },
   {
@@ -31550,7 +32662,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 5,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919103|nba:1630178|player_rebounds|4.5|Over",
@@ -31571,7 +32687,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 4,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919107|nba:202331|player_threes|1.5|Under",
@@ -31590,8 +32710,12 @@
    "ev": 0.07398568019093066,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-05T08:07:35.373Z",
+    "fairOdds": 3.686056338028169,
+    "bookOdds": 3.6
+   },
+   "clv": -0.02334645217989373,
    "result": null
   },
   {
@@ -31611,8 +32735,12 @@
    "ev": 0.07240236772219233,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-05T08:07:35.373Z",
+    "fairOdds": 3.4299999999999997,
+    "bookOdds": 3
+   },
+   "clv": 0.06413994169096227,
    "result": null
   },
   {
@@ -31632,8 +32760,12 @@
    "ev": 0.07110702400406499,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-05T08:07:35.373Z",
+    "fairOdds": 2.1578500411544144,
+    "bookOdds": 2.25
+   },
+   "clv": 0.135389370565014,
    "result": null
   },
   {
@@ -31653,8 +32785,12 @@
    "ev": 0.07080924855491322,
    "grade": "B",
    "type": "cuota",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-05T08:07:35.373Z",
+    "fairOdds": 2.1029748379123365,
+    "bookOdds": 2.15
+   },
+   "clv": 0.0699129440053683,
    "result": null
   },
   {
@@ -31674,8 +32810,12 @@
    "ev": 0.06974459724950899,
    "grade": "B",
    "type": "cuota",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-05T08:07:35.373Z",
+    "fairOdds": 1.7138047138047139,
+    "bookOdds": 1.7692307692307692
+   },
+   "clv": 0.06974459724950877,
    "result": null
   },
   {
@@ -31697,7 +32837,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 6,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919251|nba:1642843|player_points|23.5|Under",
@@ -31718,7 +32862,11 @@
    "type": "cuota",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 38,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919222|nba:1629660|player_points_rebounds_assists|26.5|Under",
@@ -31737,8 +32885,12 @@
    "ev": 0.06536251232920365,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-05T08:07:35.373Z",
+    "fairOdds": 2.3734479199745957,
+    "bookOdds": 2.35
+   },
+   "clv": -0.009879264582661085,
    "result": null
   },
   {
@@ -31758,8 +32910,12 @@
    "ev": 0.06386083829021993,
    "grade": "B",
    "type": "cuota",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-05T08:07:35.373Z",
+    "fairOdds": 2.120465732399392,
+    "bookOdds": 2
+   },
+   "clv": 0.03750792403073255,
    "result": null
   },
   {
@@ -31779,8 +32935,12 @@
    "ev": 0.06176125463777682,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-05T08:07:35.373Z",
+    "fairOdds": 3.524251294502883,
+    "bookOdds": 3.75
+   },
+   "clv": 0.0640557913248807,
    "result": null
   },
   {
@@ -31800,8 +32960,12 @@
    "ev": 0.05971050012779244,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-05T08:07:35.373Z",
+    "fairOdds": 1.5999213217938633,
+    "bookOdds": 1.7142857142857144
+   },
+   "clv": 0.0560864146240132,
    "result": null
   },
   {
@@ -31821,8 +32985,12 @@
    "ev": 0.059101218073738915,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-05T08:07:35.373Z",
+    "fairOdds": 2.130434782608696,
+    "bookOdds": 2.05
+   },
+   "clv": 0.12653061224489792,
    "result": null
   },
   {
@@ -31842,8 +33010,12 @@
    "ev": 0.0588025997720949,
    "grade": "B",
    "type": "cuota",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-05T08:07:35.373Z",
+    "fairOdds": 2.103474178403756,
+    "bookOdds": 2.15
+   },
+   "clv": 0.06965895902151575,
    "result": null
   },
   {
@@ -31863,8 +33035,12 @@
    "ev": 0.058726300626590344,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-05T08:07:35.373Z",
+    "fairOdds": 2.6051724137931034,
+    "bookOdds": 2.5
+   },
+   "clv": 0.017207147584381133,
    "result": null
   },
   {
@@ -31884,8 +33060,12 @@
    "ev": 0.0584712857195786,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-05T08:07:35.373Z",
+    "fairOdds": 2.36764705882353,
+    "bookOdds": 2.25
+   },
+   "clv": -0.049689440993789025,
    "result": null
   },
   {
@@ -31905,8 +33085,12 @@
    "ev": 0.058114721034525196,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-05T08:07:35.373Z",
+    "fairOdds": 3.663003549358585,
+    "bookOdds": 3.85
+   },
+   "clv": 0.0783500334559244,
    "result": null
   },
   {
@@ -31928,7 +33112,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 16,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919103|nba:1630700|player_assists|6.5|Over",
@@ -31949,7 +33137,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 3,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919222|nba:1642285|player_points|15.5|Over",
@@ -31968,8 +33160,12 @@
    "ev": 0.05292548480793724,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-05T08:07:35.373Z",
+    "fairOdds": 3.0999372891149966,
+    "bookOdds": 3.2
+   },
+   "clv": 0.06453766390291049,
    "result": null
   },
   {
@@ -31991,7 +33187,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 5,
+    "outcome": "win",
+    "profit": 1.9900000000000002
+   }
   },
   {
    "id": "919107|nba:1630198|player_points_rebounds_assists|25.5|Over",
@@ -32010,8 +33210,12 @@
    "ev": 0.04989312000369095,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-05T08:07:35.373Z",
+    "fairOdds": 2.8924957082745597,
+    "bookOdds": 2.65
+   },
+   "clv": -0.08383615145248191,
    "result": null
   },
   {
@@ -32031,8 +33235,12 @@
    "ev": 0.0491404284971102,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-05T08:07:35.373Z",
+    "fairOdds": 2.177659574468085,
+    "bookOdds": 2.2
+   },
+   "clv": 0.010258915486077269,
    "result": null
   },
   {
@@ -32054,7 +33262,11 @@
    "type": "cuota",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 4,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919251|nba:1629655|player_points|4.5|Under",
@@ -32075,7 +33287,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 32,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919107|nba:1630202|player_points|15.5|Over",
@@ -32094,8 +33310,12 @@
    "ev": 0.04819369834592657,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-05T08:07:35.373Z",
+    "fairOdds": 3.2161129610320844,
+    "bookOdds": 3.35
+   },
+   "clv": 0.05717679733142966,
    "result": null
   },
   {
@@ -32115,8 +33335,12 @@
    "ev": 0.0477000510690726,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-05T08:07:35.373Z",
+    "fairOdds": 3.47992643678161,
+    "bookOdds": 3.6
+   },
+   "clv": 0.03450462686488276,
    "result": null
   },
   {
@@ -32159,7 +33383,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 19,
+    "outcome": "win",
+    "profit": 2.35
+   }
   },
   {
    "id": "919222|nba:201950|player_rebounds|5.5|Over",
@@ -32178,8 +33406,12 @@
    "ev": 0.04624926220204317,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-05T08:07:35.373Z",
+    "fairOdds": 4.080459770114943,
+    "bookOdds": 4.1
+   },
+   "clv": 0.004788732394366058,
    "result": null
   },
   {
@@ -32201,7 +33433,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 14,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919251|nba:1630577|player_points_rebounds_assists|16.5|Over",
@@ -32222,7 +33458,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 10,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919103|nba:1630552|player_points_rebounds_assists|42.5|Over",
@@ -32243,7 +33483,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 38,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919251|nba:1630577|player_points_rebounds_assists|18.5|Over",
@@ -32264,7 +33508,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 10,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919107|nba:1630202|player_points_rebounds_assists|22.5|Over",
@@ -32283,8 +33531,12 @@
    "ev": 0.043158183671798245,
    "grade": "B",
    "type": "línea",
-   "close": null,
-   "clv": null,
+   "close": {
+    "at": "2026-12-05T08:07:35.373Z",
+    "fairOdds": 3.041448336600562,
+    "bookOdds": 3
+   },
+   "clv": 0.01925124378896448,
    "result": null
   },
   {
@@ -32306,7 +33558,11 @@
    "type": "cuota",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 5,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919103|nba:1629638|player_threes|3.5|Over",
@@ -32327,7 +33583,11 @@
    "type": "cuota",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 3,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919103|nba:1629638|player_points|19.5|Under",
@@ -32348,7 +33608,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 21,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919103|nba:1643412|player_points|7.5|Under",
@@ -32369,7 +33633,11 @@
    "type": "cuota",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 4,
+    "outcome": "win",
+    "profit": 0.9523809523809523
+   }
   },
   {
    "id": "919103|nba:1643412|player_points_rebounds_assists|16.5|Under",
@@ -32390,7 +33658,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 19,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919103|nba:1629014|player_points|10.5|Over",
@@ -32411,7 +33683,11 @@
    "type": "línea",
    "close": null,
    "clv": null,
-   "result": null
+   "result": {
+    "value": 0,
+    "outcome": "loss",
+    "profit": -1
+   }
   },
   {
    "id": "919251|nba:1642258|player_rebounds|4.5|Over",
@@ -32432,34 +33708,1697 @@
    "type": "cuota",
    "close": null,
    "clv": null,
+   "result": {
+    "value": 4,
+    "outcome": "loss",
+    "profit": -1
+   }
+  },
+  {
+   "id": "919222|nba:1642270|player_threes|1.5|Over",
+   "loggedAt": "2026-12-05T08:07:35.373Z",
+   "eventId": "919222",
+   "game": "Memphis Grizzlies @ Portland Trail Blazers",
+   "start": "2026-12-06T03:10:00Z",
+   "player": "Donovan Clingan",
+   "playerKey": "nba:1642270",
+   "market": "player_threes",
+   "line": 1.5,
+   "side": "Over",
+   "book": "polymarket_us",
+   "odds": 4.55,
+   "fairOdds": 3.498980082234207,
+   "ev": 0.30037893702289487,
+   "grade": "A",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919222|nba:1642907|player_points_rebounds_assists|24.5|Over",
+   "loggedAt": "2026-12-05T08:07:35.373Z",
+   "eventId": "919222",
+   "game": "Memphis Grizzlies @ Portland Trail Blazers",
+   "start": "2026-12-06T03:10:00Z",
+   "player": "Cedric Coward",
+   "playerKey": "nba:1642907",
+   "market": "player_points_rebounds_assists",
+   "line": 24.5,
+   "side": "Over",
+   "book": "kalshi",
+   "odds": 1.5154639175257731,
+   "fairOdds": 1.3544747921916889,
+   "ev": 0.11885723253187042,
+   "grade": "A",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919222|nba:1631200|player_rebounds|3.5|Under",
+   "loggedAt": "2026-12-05T08:07:35.373Z",
+   "eventId": "919222",
+   "game": "Memphis Grizzlies @ Portland Trail Blazers",
+   "start": "2026-12-06T03:10:00Z",
+   "player": "Kris Murray",
+   "playerKey": "nba:1631200",
+   "market": "player_rebounds",
+   "line": 3.5,
+   "side": "Under",
+   "book": "bovada",
+   "odds": 2.65,
+   "fairOdds": 2.3894244604316546,
+   "ev": 0.10905368379851277,
+   "grade": "A",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919222|nba:201950|player_assists|4.5|Over",
+   "loggedAt": "2026-12-05T08:07:35.373Z",
+   "eventId": "919222",
+   "game": "Memphis Grizzlies @ Portland Trail Blazers",
+   "start": "2026-12-06T03:10:00Z",
+   "player": "Jrue Holiday",
+   "playerKey": "nba:201950",
+   "market": "player_assists",
+   "line": 4.5,
+   "side": "Over",
+   "book": "novig",
+   "odds": 2.63,
+   "fairOdds": 2.3788549618320607,
+   "ev": 0.10557391778711933,
+   "grade": "A",
+   "type": "cuota",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919222|nba:1641739|player_points_rebounds_assists|22.5|Over",
+   "loggedAt": "2026-12-05T08:07:35.373Z",
+   "eventId": "919222",
+   "game": "Memphis Grizzlies @ Portland Trail Blazers",
+   "start": "2026-12-06T03:10:00Z",
+   "player": "Toumani Camara",
+   "playerKey": "nba:1641739",
+   "market": "player_points_rebounds_assists",
+   "line": 22.5,
+   "side": "Over",
+   "book": "fanatics",
+   "odds": 3.1,
+   "fairOdds": 2.8273849674180567,
+   "ev": 0.09641949565534147,
+   "grade": "A",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919107|nba:1630202|player_rebounds|2.5|Under",
+   "loggedAt": "2026-12-05T08:07:35.373Z",
+   "eventId": "919107",
+   "game": "Boston Celtics @ Detroit Pistons",
+   "start": "2026-12-06T00:40:00Z",
+   "player": "Payton Pritchard",
+   "playerKey": "nba:1630202",
+   "market": "player_rebounds",
+   "line": 2.5,
+   "side": "Under",
+   "book": "novig",
+   "odds": 2.35,
+   "fairOdds": 2.143900758097863,
+   "ev": 0.09613282756847141,
+   "grade": "A",
+   "type": "cuota",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919107|nba:1629674|player_rebounds|8.5|Over",
+   "loggedAt": "2026-12-05T08:07:35.373Z",
+   "eventId": "919107",
+   "game": "Boston Celtics @ Detroit Pistons",
+   "start": "2026-12-06T00:40:00Z",
+   "player": "Neemias Queta",
+   "playerKey": "nba:1629674",
+   "market": "player_rebounds",
+   "line": 8.5,
+   "side": "Over",
+   "book": "fanduel",
+   "odds": 3.9,
+   "fairOdds": 3.569784486180305,
+   "ev": 0.09250292702488272,
+   "grade": "A",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919222|nba:1641744|player_rebounds|8.5|Over",
+   "loggedAt": "2026-12-05T08:07:35.373Z",
+   "eventId": "919222",
+   "game": "Memphis Grizzlies @ Portland Trail Blazers",
+   "start": "2026-12-06T03:10:00Z",
+   "player": "Zach Edey",
+   "playerKey": "nba:1641744",
+   "market": "player_rebounds",
+   "line": 8.5,
+   "side": "Over",
+   "book": "fanatics",
+   "odds": 3.4,
+   "fairOdds": 3.135046731092069,
+   "ev": 0.08451333955575091,
+   "grade": "A",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919222|nba:1630703|player_threes|1.5|Over",
+   "loggedAt": "2026-12-05T08:07:35.373Z",
+   "eventId": "919222",
+   "game": "Memphis Grizzlies @ Portland Trail Blazers",
+   "start": "2026-12-06T03:10:00Z",
+   "player": "Scoot Henderson",
+   "playerKey": "nba:1630703",
+   "market": "player_threes",
+   "line": 1.5,
+   "side": "Over",
+   "book": "eurobet",
+   "odds": 2.15,
+   "fairOdds": 1.9903381642512077,
+   "ev": 0.08021844660194177,
+   "grade": "A",
+   "type": "cuota",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919107|nba:1630194|player_assists|2.5|Over",
+   "loggedAt": "2026-12-05T08:07:35.373Z",
+   "eventId": "919107",
+   "game": "Boston Celtics @ Detroit Pistons",
+   "start": "2026-12-06T00:40:00Z",
+   "player": "Paul Reed",
+   "playerKey": "nba:1630194",
+   "market": "player_assists",
+   "line": 2.5,
+   "side": "Over",
+   "book": "bovada",
+   "odds": 2.9,
+   "fairOdds": 2.6908105988185405,
+   "ev": 0.07774214999498996,
+   "grade": "A",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919222|nba:1630166|player_rebounds|9.5|Over",
+   "loggedAt": "2026-12-05T08:07:35.373Z",
+   "eventId": "919222",
+   "game": "Memphis Grizzlies @ Portland Trail Blazers",
+   "start": "2026-12-06T03:10:00Z",
+   "player": "Deni Avdija",
+   "playerKey": "nba:1630166",
+   "market": "player_rebounds",
+   "line": 9.5,
+   "side": "Over",
+   "book": "eplay24",
+   "odds": 4.15,
+   "fairOdds": 3.8602266594711283,
+   "ev": 0.07506640570390033,
+   "grade": "A",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919107|nba:1630198|player_points|19.5|Over",
+   "loggedAt": "2026-12-05T08:07:35.373Z",
+   "eventId": "919107",
+   "game": "Boston Celtics @ Detroit Pistons",
+   "start": "2026-12-06T00:40:00Z",
+   "player": "Isaiah Joe",
+   "playerKey": "nba:1630198",
+   "market": "player_points",
+   "line": 19.5,
+   "side": "Over",
+   "book": "polymarket_us",
+   "odds": 3.45,
+   "fairOdds": 3.2110810810810815,
+   "ev": 0.07440451140476378,
+   "grade": "A",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919222|nba:201950|player_threes|2.5|Over",
+   "loggedAt": "2026-12-05T08:07:35.373Z",
+   "eventId": "919222",
+   "game": "Memphis Grizzlies @ Portland Trail Blazers",
+   "start": "2026-12-06T03:10:00Z",
+   "player": "Jrue Holiday",
+   "playerKey": "nba:201950",
+   "market": "player_threes",
+   "line": 2.5,
+   "side": "Over",
+   "book": "polymarket_us",
+   "odds": 2.7800000000000002,
+   "fairOdds": 2.5907918018864993,
+   "ev": 0.07303103166210723,
+   "grade": "A",
+   "type": "cuota",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919107|nba:1628369|player_assists|5.5|Under",
+   "loggedAt": "2026-12-05T08:07:35.373Z",
+   "eventId": "919107",
+   "game": "Boston Celtics @ Detroit Pistons",
+   "start": "2026-12-06T00:40:00Z",
+   "player": "Jayson Tatum",
+   "playerKey": "nba:1628369",
+   "market": "player_assists",
+   "line": 5.5,
+   "side": "Under",
+   "book": "bovada",
+   "odds": 2.8,
+   "fairOdds": 2.6186185808641618,
+   "ev": 0.06926607046222855,
+   "grade": "A",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919222|nba:1642270|player_points|14.5|Over",
+   "loggedAt": "2026-12-05T08:07:35.373Z",
+   "eventId": "919222",
+   "game": "Memphis Grizzlies @ Portland Trail Blazers",
+   "start": "2026-12-06T03:10:00Z",
+   "player": "Donovan Clingan",
+   "playerKey": "nba:1642270",
+   "market": "player_points",
+   "line": 14.5,
+   "side": "Over",
+   "book": "eurobet",
+   "odds": 3.2,
+   "fairOdds": 2.9984133088495595,
+   "ev": 0.06723112205894854,
+   "grade": "A",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919222|nba:1642285|player_assists|6.5|Over",
+   "loggedAt": "2026-12-05T08:07:35.373Z",
+   "eventId": "919222",
+   "game": "Memphis Grizzlies @ Portland Trail Blazers",
+   "start": "2026-12-06T03:10:00Z",
+   "player": "Cam Spencer",
+   "playerKey": "nba:1642285",
+   "market": "player_assists",
+   "line": 6.5,
+   "side": "Over",
+   "book": "eurobet",
+   "odds": 3.6,
+   "fairOdds": 3.3752027361616954,
+   "ev": 0.06660259587663941,
+   "grade": "A",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919222|nba:1641739|player_points_rebounds_assists|21.5|Over",
+   "loggedAt": "2026-12-05T08:07:35.373Z",
+   "eventId": "919222",
+   "game": "Memphis Grizzlies @ Portland Trail Blazers",
+   "start": "2026-12-06T03:10:00Z",
+   "player": "Toumani Camara",
+   "playerKey": "nba:1641739",
+   "market": "player_points_rebounds_assists",
+   "line": 21.5,
+   "side": "Over",
+   "book": "stoiximan",
+   "odds": 2.8,
+   "fairOdds": 2.629350038139457,
+   "ev": 0.06490195652355824,
+   "grade": "A",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919107|nba:1630573|player_points|8.5|Over",
+   "loggedAt": "2026-12-05T08:07:35.373Z",
+   "eventId": "919107",
+   "game": "Boston Celtics @ Detroit Pistons",
+   "start": "2026-12-06T00:40:00Z",
+   "player": "Sam Hauser",
+   "playerKey": "nba:1630573",
+   "market": "player_points",
+   "line": 8.5,
+   "side": "Over",
+   "book": "bovada",
+   "odds": 3,
+   "fairOdds": 2.833830845771144,
+   "ev": 0.05863764044943842,
+   "grade": "A",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919222|nba:1642270|player_points|12.5|Over",
+   "loggedAt": "2026-12-05T08:07:35.373Z",
+   "eventId": "919222",
+   "game": "Memphis Grizzlies @ Portland Trail Blazers",
+   "start": "2026-12-06T03:10:00Z",
+   "player": "Donovan Clingan",
+   "playerKey": "nba:1642270",
+   "market": "player_points",
+   "line": 12.5,
+   "side": "Over",
+   "book": "eurobet",
+   "odds": 2.2,
+   "fairOdds": 2.07905138339921,
+   "ev": 0.058174904942965844,
+   "grade": "A",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919107|nba:1629674|player_rebounds|7.5|Over",
+   "loggedAt": "2026-12-05T08:07:35.373Z",
+   "eventId": "919107",
+   "game": "Boston Celtics @ Detroit Pistons",
+   "start": "2026-12-06T00:40:00Z",
+   "player": "Neemias Queta",
+   "playerKey": "nba:1629674",
+   "market": "player_rebounds",
+   "line": 7.5,
+   "side": "Over",
+   "book": "fanduel",
+   "odds": 2.8200000000000003,
+   "fairOdds": 2.666885245901639,
+   "ev": 0.05741332677649402,
+   "grade": "A",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919222|nba:1629630|player_points|16.5|Under",
+   "loggedAt": "2026-12-05T08:07:35.373Z",
+   "eventId": "919222",
+   "game": "Memphis Grizzlies @ Portland Trail Blazers",
+   "start": "2026-12-06T03:10:00Z",
+   "player": "Ja Morant",
+   "playerKey": "nba:1629630",
+   "market": "player_points",
+   "line": 16.5,
+   "side": "Under",
+   "book": "bovada",
+   "odds": 2.35,
+   "fairOdds": 2.2231995936141855,
+   "ev": 0.05703509786077232,
+   "grade": "A",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919107|nba:1628381|player_points_rebounds_assists|21.5|Over",
+   "loggedAt": "2026-12-05T08:07:35.373Z",
+   "eventId": "919107",
+   "game": "Boston Celtics @ Detroit Pistons",
+   "start": "2026-12-06T00:40:00Z",
+   "player": "John Collins",
+   "playerKey": "nba:1628381",
+   "market": "player_points_rebounds_assists",
+   "line": 21.5,
+   "side": "Over",
+   "book": "stoiximan",
+   "odds": 3.45,
+   "fairOdds": 3.271859574736526,
+   "ev": 0.05444623193457776,
+   "grade": "A",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919107|nba:1628381|player_points_rebounds_assists|20.5|Over",
+   "loggedAt": "2026-12-05T08:07:35.373Z",
+   "eventId": "919107",
+   "game": "Boston Celtics @ Detroit Pistons",
+   "start": "2026-12-06T00:40:00Z",
+   "player": "John Collins",
+   "playerKey": "nba:1628381",
+   "market": "player_points_rebounds_assists",
+   "line": 20.5,
+   "side": "Over",
+   "book": "stoiximan",
+   "odds": 3,
+   "fairOdds": 2.851429376805133,
+   "ev": 0.052103911253566615,
+   "grade": "A",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919107|nba:1630202|player_assists|4.5|Over",
+   "loggedAt": "2026-12-05T08:07:35.373Z",
+   "eventId": "919107",
+   "game": "Boston Celtics @ Detroit Pistons",
+   "start": "2026-12-06T00:40:00Z",
+   "player": "Payton Pritchard",
+   "playerKey": "nba:1630202",
+   "market": "player_assists",
+   "line": 4.5,
+   "side": "Over",
+   "book": "bovada",
+   "odds": 2.9,
+   "fairOdds": 2.761290322580645,
+   "ev": 0.050233644859813076,
+   "grade": "A",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919222|nba:1630191|player_threes|0.5|Over",
+   "loggedAt": "2026-12-05T08:07:35.373Z",
+   "eventId": "919222",
+   "game": "Memphis Grizzlies @ Portland Trail Blazers",
+   "start": "2026-12-06T03:10:00Z",
+   "player": "Isaiah Stewart",
+   "playerKey": "nba:1630191",
+   "market": "player_threes",
+   "line": 0.5,
+   "side": "Over",
+   "book": "elabet",
+   "odds": 1.8,
+   "fairOdds": 1.7163997365125678,
+   "ev": 0.048706756187980815,
+   "grade": "A",
+   "type": "cuota",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919107|nba:1629130|player_threes|2.5|Under",
+   "loggedAt": "2026-12-05T08:07:35.373Z",
+   "eventId": "919107",
+   "game": "Boston Celtics @ Detroit Pistons",
+   "start": "2026-12-06T00:40:00Z",
+   "player": "Duncan Robinson",
+   "playerKey": "nba:1629130",
+   "market": "player_threes",
+   "line": 2.5,
+   "side": "Under",
+   "book": "polymarket_us",
+   "odds": 2.17,
+   "fairOdds": 2.079664570230608,
+   "ev": 0.04343750000000002,
+   "grade": "A",
+   "type": "cuota",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919107|nba:1628401|player_assists|4.5|Over",
+   "loggedAt": "2026-12-05T08:07:35.373Z",
+   "eventId": "919107",
+   "game": "Boston Celtics @ Detroit Pistons",
+   "start": "2026-12-06T00:40:00Z",
+   "player": "Derrick White",
+   "playerKey": "nba:1628401",
+   "market": "player_assists",
+   "line": 4.5,
+   "side": "Over",
+   "book": "fanduel",
+   "odds": 2.48,
+   "fairOdds": 2.3771903046584044,
+   "ev": 0.04324840764331195,
+   "grade": "A",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919222|nba:1630191|player_rebounds|3.5|Under",
+   "loggedAt": "2026-12-05T08:07:35.373Z",
+   "eventId": "919222",
+   "game": "Memphis Grizzlies @ Portland Trail Blazers",
+   "start": "2026-12-06T03:10:00Z",
+   "player": "Isaiah Stewart",
+   "playerKey": "nba:1630191",
+   "market": "player_rebounds",
+   "line": 3.5,
+   "side": "Under",
+   "book": "hardrock",
+   "odds": 2.65,
+   "fairOdds": 2.5415094046081803,
+   "ev": 0.042687465643490574,
+   "grade": "A",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919222|nba:1629660|player_threes|3.5|Over",
+   "loggedAt": "2026-12-05T08:07:35.373Z",
+   "eventId": "919222",
+   "game": "Memphis Grizzlies @ Portland Trail Blazers",
+   "start": "2026-12-06T03:10:00Z",
+   "player": "Ty Jerome",
+   "playerKey": "nba:1629660",
+   "market": "player_threes",
+   "line": 3.5,
+   "side": "Over",
+   "book": "fanatics",
+   "odds": 3.75,
+   "fairOdds": 3.6051351351351353,
+   "ev": 0.04018292225804032,
+   "grade": "A",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919222|nba:1630703|player_threes|0.5|Under",
+   "loggedAt": "2026-12-05T08:07:35.373Z",
+   "eventId": "919222",
+   "game": "Memphis Grizzlies @ Portland Trail Blazers",
+   "start": "2026-12-06T03:10:00Z",
+   "player": "Scoot Henderson",
+   "playerKey": "nba:1630703",
+   "market": "player_threes",
+   "line": 0.5,
+   "side": "Under",
+   "book": "polymarket_us",
+   "odds": 5.26,
+   "fairOdds": 3.9120000000000017,
+   "ev": 0.344580777096114,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919222|nba:1630703|player_points|16.5|Over",
+   "loggedAt": "2026-12-05T08:07:35.373Z",
+   "eventId": "919222",
+   "game": "Memphis Grizzlies @ Portland Trail Blazers",
+   "start": "2026-12-06T03:10:00Z",
+   "player": "Scoot Henderson",
+   "playerKey": "nba:1630703",
+   "market": "player_points",
+   "line": 16.5,
+   "side": "Over",
+   "book": "eurobet",
+   "odds": 3.65,
+   "fairOdds": 2.7983487947174632,
+   "ev": 0.30434061932887957,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919222|nba:1630703|player_points|15.5|Over",
+   "loggedAt": "2026-12-05T08:07:35.373Z",
+   "eventId": "919222",
+   "game": "Memphis Grizzlies @ Portland Trail Blazers",
+   "start": "2026-12-06T03:10:00Z",
+   "player": "Scoot Henderson",
+   "playerKey": "nba:1630703",
+   "market": "player_points",
+   "line": 15.5,
+   "side": "Over",
+   "book": "eurobet",
+   "odds": 3,
+   "fairOdds": 2.4424471482240824,
+   "ev": 0.22827632204091608,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919107|nba:1628369|player_points_rebounds_assists|44.5|Over",
+   "loggedAt": "2026-12-05T08:07:35.373Z",
+   "eventId": "919107",
+   "game": "Boston Celtics @ Detroit Pistons",
+   "start": "2026-12-06T00:40:00Z",
+   "player": "Jayson Tatum",
+   "playerKey": "nba:1628369",
+   "market": "player_points_rebounds_assists",
+   "line": 44.5,
+   "side": "Over",
+   "book": "polymarket_us",
+   "odds": 3.03,
+   "fairOdds": 2.5546093657851046,
+   "ev": 0.1860913220557281,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919222|nba:1630703|player_points|14.5|Over",
+   "loggedAt": "2026-12-05T08:07:35.373Z",
+   "eventId": "919222",
+   "game": "Memphis Grizzlies @ Portland Trail Blazers",
+   "start": "2026-12-06T03:10:00Z",
+   "player": "Scoot Henderson",
+   "playerKey": "nba:1630703",
+   "market": "player_points",
+   "line": 14.5,
+   "side": "Over",
+   "book": "eurobet",
+   "odds": 2.5,
+   "fairOdds": 2.156980103932885,
+   "ev": 0.15902784427249794,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919107|nba:1630198|player_assists|1.5|Under",
+   "loggedAt": "2026-12-05T08:07:35.373Z",
+   "eventId": "919107",
+   "game": "Boston Celtics @ Detroit Pistons",
+   "start": "2026-12-06T00:40:00Z",
+   "player": "Isaiah Joe",
+   "playerKey": "nba:1630198",
+   "market": "player_assists",
+   "line": 1.5,
+   "side": "Under",
+   "book": "hardrock",
+   "odds": 3.75,
+   "fairOdds": 3.2600300300300287,
+   "ev": 0.15029615232270044,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919222|nba:1641739|player_points|9.5|Under",
+   "loggedAt": "2026-12-05T08:07:35.373Z",
+   "eventId": "919222",
+   "game": "Memphis Grizzlies @ Portland Trail Blazers",
+   "start": "2026-12-06T03:10:00Z",
+   "player": "Toumani Camara",
+   "playerKey": "nba:1641739",
+   "market": "player_points",
+   "line": 9.5,
+   "side": "Under",
+   "book": "bovada",
+   "odds": 3.15,
+   "fairOdds": 2.7753623188405805,
+   "ev": 0.13498694516971255,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919222|nba:1631321|player_points|4.5|Under",
+   "loggedAt": "2026-12-05T08:07:35.373Z",
+   "eventId": "919222",
+   "game": "Memphis Grizzlies @ Portland Trail Blazers",
+   "start": "2026-12-06T03:10:00Z",
+   "player": "Sidy Cissoko",
+   "playerKey": "nba:1631321",
+   "market": "player_points",
+   "line": 4.5,
+   "side": "Under",
+   "book": "polymarket_us",
+   "odds": 3.85,
+   "fairOdds": 3.4000000000000004,
+   "ev": 0.13235294117647034,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919222|nba:201950|player_points|17.5|Over",
+   "loggedAt": "2026-12-05T08:07:35.373Z",
+   "eventId": "919222",
+   "game": "Memphis Grizzlies @ Portland Trail Blazers",
+   "start": "2026-12-06T03:10:00Z",
+   "player": "Jrue Holiday",
+   "playerKey": "nba:201950",
+   "market": "player_points",
+   "line": 17.5,
+   "side": "Over",
+   "book": "eurobet",
+   "odds": 3.75,
+   "fairOdds": 3.3162182480235027,
+   "ev": 0.13080615313393062,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919222|nba:1641744|player_rebounds|5.5|Under",
+   "loggedAt": "2026-12-05T08:07:35.373Z",
+   "eventId": "919222",
+   "game": "Memphis Grizzlies @ Portland Trail Blazers",
+   "start": "2026-12-06T03:10:00Z",
+   "player": "Zach Edey",
+   "playerKey": "nba:1641744",
+   "market": "player_rebounds",
+   "line": 5.5,
+   "side": "Under",
+   "book": "polymarket_us",
+   "odds": 3.12,
+   "fairOdds": 2.7875000000000005,
+   "ev": 0.11928251121076205,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919107|nba:1628381|player_assists|1.5|Over",
+   "loggedAt": "2026-12-05T08:07:35.373Z",
+   "eventId": "919107",
+   "game": "Boston Celtics @ Detroit Pistons",
+   "start": "2026-12-06T00:40:00Z",
+   "player": "John Collins",
+   "playerKey": "nba:1628381",
+   "market": "player_assists",
+   "line": 1.5,
+   "side": "Over",
+   "book": "fanatics",
+   "odds": 3.2,
+   "fairOdds": 2.867995468331868,
+   "ev": 0.11576187456852494,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919107|nba:1629130|player_assists|2.5|Over",
+   "loggedAt": "2026-12-05T08:07:35.373Z",
+   "eventId": "919107",
+   "game": "Boston Celtics @ Detroit Pistons",
+   "start": "2026-12-06T00:40:00Z",
+   "player": "Duncan Robinson",
+   "playerKey": "nba:1629130",
+   "market": "player_assists",
+   "line": 2.5,
+   "side": "Over",
+   "book": "fanduel",
+   "odds": 3,
+   "fairOdds": 2.7151279199110125,
+   "ev": 0.10492031627678311,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919222|nba:1641739|player_threes|1.5|Under",
+   "loggedAt": "2026-12-05T08:07:35.373Z",
+   "eventId": "919222",
+   "game": "Memphis Grizzlies @ Portland Trail Blazers",
+   "start": "2026-12-06T03:10:00Z",
+   "player": "Toumani Camara",
+   "playerKey": "nba:1641739",
+   "market": "player_threes",
+   "line": 1.5,
+   "side": "Under",
+   "book": "polymarket_us",
+   "odds": 3.23,
+   "fairOdds": 2.9411764705882355,
+   "ev": 0.09819999999999984,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919222|nba:1642270|player_points|15.5|Over",
+   "loggedAt": "2026-12-05T08:07:35.373Z",
+   "eventId": "919222",
+   "game": "Memphis Grizzlies @ Portland Trail Blazers",
+   "start": "2026-12-06T03:10:00Z",
+   "player": "Donovan Clingan",
+   "playerKey": "nba:1642270",
+   "market": "player_points",
+   "line": 15.5,
+   "side": "Over",
+   "book": "eurobet",
+   "odds": 3.85,
+   "fairOdds": 3.5181154302996713,
+   "ev": 0.09433589553144905,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919222|nba:1629630|player_points|17.5|Over",
+   "loggedAt": "2026-12-05T08:07:35.373Z",
+   "eventId": "919222",
+   "game": "Memphis Grizzlies @ Portland Trail Blazers",
+   "start": "2026-12-06T03:10:00Z",
+   "player": "Ja Morant",
+   "playerKey": "nba:1629630",
+   "market": "player_points",
+   "line": 17.5,
+   "side": "Over",
+   "book": "betrivers",
+   "odds": 2.02,
+   "fairOdds": 1.8491418247515807,
+   "ev": 0.09239863214460198,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919107|nba:1628989|player_rebounds|1.5|Under",
+   "loggedAt": "2026-12-05T08:07:35.373Z",
+   "eventId": "919107",
+   "game": "Boston Celtics @ Detroit Pistons",
+   "start": "2026-12-06T00:40:00Z",
+   "player": "Kevin Huerter",
+   "playerKey": "nba:1628989",
+   "market": "player_rebounds",
+   "line": 1.5,
+   "side": "Under",
+   "book": "hardrock",
+   "odds": 3.75,
+   "fairOdds": 3.4329411764705875,
+   "ev": 0.09235777930089117,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919222|nba:1630703|player_points|13.5|Over",
+   "loggedAt": "2026-12-05T08:07:35.373Z",
+   "eventId": "919222",
+   "game": "Memphis Grizzlies @ Portland Trail Blazers",
+   "start": "2026-12-06T03:10:00Z",
+   "player": "Scoot Henderson",
+   "playerKey": "nba:1630703",
+   "market": "player_points",
+   "line": 13.5,
+   "side": "Over",
+   "book": "eurobet",
+   "odds": 2.1,
+   "fairOdds": 1.9253692914117353,
+   "ev": 0.09069985138291092,
+   "grade": "B",
+   "type": "cuota",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919222|nba:1629630|player_points|21.5|Over",
+   "loggedAt": "2026-12-05T08:07:35.373Z",
+   "eventId": "919222",
+   "game": "Memphis Grizzlies @ Portland Trail Blazers",
+   "start": "2026-12-06T03:10:00Z",
+   "player": "Ja Morant",
+   "playerKey": "nba:1629630",
+   "market": "player_points",
+   "line": 21.5,
+   "side": "Over",
+   "book": "betrivers",
+   "odds": 3.3,
+   "fairOdds": 3.028831351192272,
+   "ev": 0.08952913429827802,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919222|nba:1641739|player_rebounds|4.5|Under",
+   "loggedAt": "2026-12-05T08:07:35.373Z",
+   "eventId": "919222",
+   "game": "Memphis Grizzlies @ Portland Trail Blazers",
+   "start": "2026-12-06T03:10:00Z",
+   "player": "Toumani Camara",
+   "playerKey": "nba:1641739",
+   "market": "player_rebounds",
+   "line": 4.5,
+   "side": "Under",
+   "book": "novig",
+   "odds": 2.17,
+   "fairOdds": 2,
+   "ev": 0.08499999999999996,
+   "grade": "B",
+   "type": "cuota",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919222|nba:1629660|player_threes|2.5|Over",
+   "loggedAt": "2026-12-05T08:07:35.373Z",
+   "eventId": "919222",
+   "game": "Memphis Grizzlies @ Portland Trail Blazers",
+   "start": "2026-12-06T03:10:00Z",
+   "player": "Ty Jerome",
+   "playerKey": "nba:1629660",
+   "market": "player_threes",
+   "line": 2.5,
+   "side": "Over",
+   "book": "novig",
+   "odds": 2.35,
+   "fairOdds": 2.1668891855807746,
+   "ev": 0.08450400492914345,
+   "grade": "B",
+   "type": "cuota",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919107|nba:1628381|player_points|11.5|Under",
+   "loggedAt": "2026-12-05T08:07:35.373Z",
+   "eventId": "919107",
+   "game": "Boston Celtics @ Detroit Pistons",
+   "start": "2026-12-06T00:40:00Z",
+   "player": "John Collins",
+   "playerKey": "nba:1628381",
+   "market": "player_points",
+   "line": 11.5,
+   "side": "Under",
+   "book": "hardrock",
+   "odds": 2.05,
+   "fairOdds": 1.890625,
+   "ev": 0.08429752066115692,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919107|nba:1628989|player_assists|1.5|Under",
+   "loggedAt": "2026-12-05T08:07:35.373Z",
+   "eventId": "919107",
+   "game": "Boston Celtics @ Detroit Pistons",
+   "start": "2026-12-06T00:40:00Z",
+   "player": "Kevin Huerter",
+   "playerKey": "nba:1628989",
+   "market": "player_assists",
+   "line": 1.5,
+   "side": "Under",
+   "book": "hardrock",
+   "odds": 4,
+   "fairOdds": 3.6969201520912556,
+   "ev": 0.08198171327484571,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919107|nba:1630194|player_rebounds|6.5|Under",
+   "loggedAt": "2026-12-05T08:07:35.373Z",
+   "eventId": "919107",
+   "game": "Boston Celtics @ Detroit Pistons",
+   "start": "2026-12-06T00:40:00Z",
+   "player": "Paul Reed",
+   "playerKey": "nba:1630194",
+   "market": "player_rebounds",
+   "line": 6.5,
+   "side": "Under",
+   "book": "elabet",
+   "odds": 2,
+   "fairOdds": 1.8501704538261827,
+   "ev": 0.0809814824704218,
+   "grade": "B",
+   "type": "cuota",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919222|nba:1629630|player_points|19.5|Over",
+   "loggedAt": "2026-12-05T08:07:35.373Z",
+   "eventId": "919222",
+   "game": "Memphis Grizzlies @ Portland Trail Blazers",
+   "start": "2026-12-06T03:10:00Z",
+   "player": "Ja Morant",
+   "playerKey": "nba:1629630",
+   "market": "player_points",
+   "line": 19.5,
+   "side": "Over",
+   "book": "betrivers",
+   "odds": 2.5,
+   "fairOdds": 2.328091286307054,
+   "ev": 0.07384105370096417,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919107|nba:1629130|player_points|11.5|Under",
+   "loggedAt": "2026-12-05T08:07:35.373Z",
+   "eventId": "919107",
+   "game": "Boston Celtics @ Detroit Pistons",
+   "start": "2026-12-06T00:40:00Z",
+   "player": "Duncan Robinson",
+   "playerKey": "nba:1629130",
+   "market": "player_points",
+   "line": 11.5,
+   "side": "Under",
+   "book": "prophetx",
+   "odds": 2.42,
+   "fairOdds": 2.26,
+   "ev": 0.07079646017699126,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919107|nba:1630202|player_rebounds|1.5|Under",
+   "loggedAt": "2026-12-05T08:07:35.373Z",
+   "eventId": "919107",
+   "game": "Boston Celtics @ Detroit Pistons",
+   "start": "2026-12-06T00:40:00Z",
+   "player": "Payton Pritchard",
+   "playerKey": "nba:1630202",
+   "market": "player_rebounds",
+   "line": 1.5,
+   "side": "Under",
+   "book": "hardrock",
+   "odds": 3.6,
+   "fairOdds": 3.364065934065935,
+   "ev": 0.07013360337111663,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919107|nba:1629130|player_points|16.5|Over",
+   "loggedAt": "2026-12-05T08:07:35.373Z",
+   "eventId": "919107",
+   "game": "Boston Celtics @ Detroit Pistons",
+   "start": "2026-12-06T00:40:00Z",
+   "player": "Duncan Robinson",
+   "playerKey": "nba:1629130",
+   "market": "player_points",
+   "line": 16.5,
+   "side": "Over",
+   "book": "eurobet",
+   "odds": 3.9,
+   "fairOdds": 3.646249193358993,
+   "ev": 0.06959228324360556,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919222|nba:1629660|player_points_rebounds_assists|29.5|Over",
+   "loggedAt": "2026-12-05T08:07:35.373Z",
+   "eventId": "919222",
+   "game": "Memphis Grizzlies @ Portland Trail Blazers",
+   "start": "2026-12-06T03:10:00Z",
+   "player": "Ty Jerome",
+   "playerKey": "nba:1629660",
+   "market": "player_points_rebounds_assists",
+   "line": 29.5,
+   "side": "Over",
+   "book": "polymarket_us",
+   "odds": 2.2199999999999998,
+   "fairOdds": 2.07905138339921,
+   "ev": 0.06779467680608331,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919107|nba:1628989|player_points|12.5|Over",
+   "loggedAt": "2026-12-05T08:07:35.373Z",
+   "eventId": "919107",
+   "game": "Boston Celtics @ Detroit Pistons",
+   "start": "2026-12-06T00:40:00Z",
+   "player": "Kevin Huerter",
+   "playerKey": "nba:1628989",
+   "market": "player_points",
+   "line": 12.5,
+   "side": "Over",
+   "book": "eurobet",
+   "odds": 3.85,
+   "fairOdds": 3.620338982935161,
+   "ev": 0.06343632962199663,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919107|nba:1628989|player_points|11.5|Over",
+   "loggedAt": "2026-12-05T08:07:35.373Z",
+   "eventId": "919107",
+   "game": "Boston Celtics @ Detroit Pistons",
+   "start": "2026-12-06T00:40:00Z",
+   "player": "Kevin Huerter",
+   "playerKey": "nba:1628989",
+   "market": "player_points",
+   "line": 11.5,
+   "side": "Over",
+   "book": "eurobet",
+   "odds": 3.2,
+   "fairOdds": 3.02004800449585,
+   "ev": 0.05958580633031718,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919222|nba:1629630|player_assists|4.5|Under",
+   "loggedAt": "2026-12-05T08:07:35.373Z",
+   "eventId": "919222",
+   "game": "Memphis Grizzlies @ Portland Trail Blazers",
+   "start": "2026-12-06T03:10:00Z",
+   "player": "Ja Morant",
+   "playerKey": "nba:1629630",
+   "market": "player_assists",
+   "line": 4.5,
+   "side": "Under",
+   "book": "hardrock",
+   "odds": 3.6,
+   "fairOdds": 3.3995894710752665,
+   "ev": 0.05895139122823112,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919107|nba:1628369|player_points_rebounds_assists|39.5|Under",
+   "loggedAt": "2026-12-05T08:07:35.373Z",
+   "eventId": "919107",
+   "game": "Boston Celtics @ Detroit Pistons",
+   "start": "2026-12-06T00:40:00Z",
+   "player": "Jayson Tatum",
+   "playerKey": "nba:1628369",
+   "market": "player_points_rebounds_assists",
+   "line": 39.5,
+   "side": "Under",
+   "book": "bovada",
+   "odds": 2.25,
+   "fairOdds": 2.124871961224466,
+   "ev": 0.058887331123437914,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919107|nba:202331|player_assists|3.5|Under",
+   "loggedAt": "2026-12-05T08:07:35.373Z",
+   "eventId": "919107",
+   "game": "Boston Celtics @ Detroit Pistons",
+   "start": "2026-12-06T00:40:00Z",
+   "player": "Paul George",
+   "playerKey": "nba:202331",
+   "market": "player_assists",
+   "line": 3.5,
+   "side": "Under",
+   "book": "stoiximan",
+   "odds": 1.9803921568627452,
+   "fairOdds": 1.8703703703703702,
+   "ev": 0.05882352941176472,
+   "grade": "B",
+   "type": "cuota",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919107|nba:1630198|player_threes|4.5|Over",
+   "loggedAt": "2026-12-05T08:07:35.373Z",
+   "eventId": "919107",
+   "game": "Boston Celtics @ Detroit Pistons",
+   "start": "2026-12-06T00:40:00Z",
+   "player": "Isaiah Joe",
+   "playerKey": "nba:1630198",
+   "market": "player_threes",
+   "line": 4.5,
+   "side": "Over",
+   "book": "fanduel",
+   "odds": 3.9,
+   "fairOdds": 3.6917582417582415,
+   "ev": 0.05640720345289485,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919107|nba:1628381|player_points|13.5|Under",
+   "loggedAt": "2026-12-05T08:07:35.373Z",
+   "eventId": "919107",
+   "game": "Boston Celtics @ Detroit Pistons",
+   "start": "2026-12-06T00:40:00Z",
+   "player": "John Collins",
+   "playerKey": "nba:1628381",
+   "market": "player_points",
+   "line": 13.5,
+   "side": "Under",
+   "book": "hardrock",
+   "odds": 1.5882352941176472,
+   "fairOdds": 1.5036891387542448,
+   "ev": 0.056225820340396915,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919107|nba:1628381|player_points_rebounds_assists|15.5|Under",
+   "loggedAt": "2026-12-05T08:07:35.373Z",
+   "eventId": "919107",
+   "game": "Boston Celtics @ Detroit Pistons",
+   "start": "2026-12-06T00:40:00Z",
+   "player": "John Collins",
+   "playerKey": "nba:1628381",
+   "market": "player_points_rebounds_assists",
+   "line": 15.5,
+   "side": "Under",
+   "book": "bovada",
+   "odds": 2.45,
+   "fairOdds": 2.320296321997997,
+   "ev": 0.055899617980825766,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919222|nba:1642270|player_rebounds|13.5|Under",
+   "loggedAt": "2026-12-05T08:07:35.373Z",
+   "eventId": "919222",
+   "game": "Memphis Grizzlies @ Portland Trail Blazers",
+   "start": "2026-12-06T03:10:00Z",
+   "player": "Donovan Clingan",
+   "playerKey": "nba:1642270",
+   "market": "player_rebounds",
+   "line": 13.5,
+   "side": "Under",
+   "book": "polymarket_us",
+   "odds": 1.5882352941176472,
+   "fairOdds": 1.5055822402088699,
+   "ev": 0.054897734379034,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919107|nba:1628989|player_threes|0.5|Under",
+   "loggedAt": "2026-12-05T08:07:35.373Z",
+   "eventId": "919107",
+   "game": "Boston Celtics @ Detroit Pistons",
+   "start": "2026-12-06T00:40:00Z",
+   "player": "Kevin Huerter",
+   "playerKey": "nba:1628989",
+   "market": "player_threes",
+   "line": 0.5,
+   "side": "Under",
+   "book": "polymarket_us",
+   "odds": 3.45,
+   "fairOdds": 3.2733333333333325,
+   "ev": 0.05397148676171115,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919222|nba:1629660|player_threes|1.5|Under",
+   "loggedAt": "2026-12-05T08:07:35.373Z",
+   "eventId": "919222",
+   "game": "Memphis Grizzlies @ Portland Trail Blazers",
+   "start": "2026-12-06T03:10:00Z",
+   "player": "Ty Jerome",
+   "playerKey": "nba:1629660",
+   "market": "player_threes",
+   "line": 1.5,
+   "side": "Under",
+   "book": "polymarket_us",
+   "odds": 3.45,
+   "fairOdds": 3.2733333333333325,
+   "ev": 0.05397148676171115,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919222|nba:201950|player_points|15.5|Over",
+   "loggedAt": "2026-12-05T08:07:35.373Z",
+   "eventId": "919222",
+   "game": "Memphis Grizzlies @ Portland Trail Blazers",
+   "start": "2026-12-06T03:10:00Z",
+   "player": "Jrue Holiday",
+   "playerKey": "nba:201950",
+   "market": "player_points",
+   "line": 15.5,
+   "side": "Over",
+   "book": "eurobet",
+   "odds": 2.6,
+   "fairOdds": 2.4682175622542597,
+   "ev": 0.05339174299747773,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919222|nba:1631321|player_points|7.5|Over",
+   "loggedAt": "2026-12-05T08:07:35.373Z",
+   "eventId": "919222",
+   "game": "Memphis Grizzlies @ Portland Trail Blazers",
+   "start": "2026-12-06T03:10:00Z",
+   "player": "Sidy Cissoko",
+   "playerKey": "nba:1631321",
+   "market": "player_points",
+   "line": 7.5,
+   "side": "Over",
+   "book": "novig",
+   "odds": 2.2,
+   "fairOdds": 2.0892240185897077,
+   "ev": 0.053022548288081506,
+   "grade": "B",
+   "type": "cuota",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919107|nba:1630198|player_points|18.5|Over",
+   "loggedAt": "2026-12-05T08:07:35.373Z",
+   "eventId": "919107",
+   "game": "Boston Celtics @ Detroit Pistons",
+   "start": "2026-12-06T00:40:00Z",
+   "player": "Isaiah Joe",
+   "playerKey": "nba:1630198",
+   "market": "player_points",
+   "line": 18.5,
+   "side": "Over",
+   "book": "eurobet",
+   "odds": 2.9,
+   "fairOdds": 2.7544971909563496,
+   "ev": 0.05282372751054898,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919222|nba:1642270|player_points|13.5|Over",
+   "loggedAt": "2026-12-05T08:07:35.373Z",
+   "eventId": "919222",
+   "game": "Memphis Grizzlies @ Portland Trail Blazers",
+   "start": "2026-12-06T03:10:00Z",
+   "player": "Donovan Clingan",
+   "playerKey": "nba:1642270",
+   "market": "player_points",
+   "line": 13.5,
+   "side": "Over",
+   "book": "eurobet",
+   "odds": 2.7,
+   "fairOdds": 2.567504411528795,
+   "ev": 0.05160481433888231,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919222|nba:1641739|player_points|11.5|Under",
+   "loggedAt": "2026-12-05T08:07:35.373Z",
+   "eventId": "919222",
+   "game": "Memphis Grizzlies @ Portland Trail Blazers",
+   "start": "2026-12-06T03:10:00Z",
+   "player": "Toumani Camara",
+   "playerKey": "nba:1641739",
+   "market": "player_points",
+   "line": 11.5,
+   "side": "Under",
+   "book": "bovada",
+   "odds": 2.15,
+   "fairOdds": 2.056056056056056,
+   "ev": 0.04569133398247316,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919222|nba:1629630|player_points_rebounds_assists|24.5|Under",
+   "loggedAt": "2026-12-05T08:07:35.373Z",
+   "eventId": "919222",
+   "game": "Memphis Grizzlies @ Portland Trail Blazers",
+   "start": "2026-12-06T03:10:00Z",
+   "player": "Ja Morant",
+   "playerKey": "nba:1629630",
+   "market": "player_points_rebounds_assists",
+   "line": 24.5,
+   "side": "Under",
+   "book": "polymarket_us",
+   "odds": 2.38,
+   "fairOdds": 2.276568970282787,
+   "ev": 0.045432855787525206,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919107|nba:1630198|player_rebounds|4.5|Over",
+   "loggedAt": "2026-12-05T08:07:35.373Z",
+   "eventId": "919107",
+   "game": "Boston Celtics @ Detroit Pistons",
+   "start": "2026-12-06T00:40:00Z",
+   "player": "Isaiah Joe",
+   "playerKey": "nba:1630198",
+   "market": "player_rebounds",
+   "line": 4.5,
+   "side": "Over",
+   "book": "betmgm",
+   "odds": 3.5,
+   "fairOdds": 3.3495965887977026,
+   "ev": 0.04490194780628287,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919107|nba:1628381|player_rebounds|3.5|Under",
+   "loggedAt": "2026-12-05T08:07:35.373Z",
+   "eventId": "919107",
+   "game": "Boston Celtics @ Detroit Pistons",
+   "start": "2026-12-06T00:40:00Z",
+   "player": "John Collins",
+   "playerKey": "nba:1628381",
+   "market": "player_rebounds",
+   "line": 3.5,
+   "side": "Under",
+   "book": "hardrock",
+   "odds": 3.4,
+   "fairOdds": 3.257156862745098,
+   "ev": 0.04385516058152472,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919107|nba:1641709|player_rebounds|5.5|Under",
+   "loggedAt": "2026-12-05T08:07:35.373Z",
+   "eventId": "919107",
+   "game": "Boston Celtics @ Detroit Pistons",
+   "start": "2026-12-06T00:40:00Z",
+   "player": "Ausar Thompson",
+   "playerKey": "nba:1641709",
+   "market": "player_rebounds",
+   "line": 5.5,
+   "side": "Under",
+   "book": "polymarket_us",
+   "odds": 3.7,
+   "fairOdds": 3.549999999999999,
+   "ev": 0.04225352112676095,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919107|nba:1628369|player_points|22.5|Under",
+   "loggedAt": "2026-12-05T08:07:35.373Z",
+   "eventId": "919107",
+   "game": "Boston Celtics @ Detroit Pistons",
+   "start": "2026-12-06T00:40:00Z",
+   "player": "Jayson Tatum",
+   "playerKey": "nba:1628369",
+   "market": "player_points",
+   "line": 22.5,
+   "side": "Under",
+   "book": "bovada",
+   "odds": 3,
+   "fairOdds": 2.8792350611796698,
+   "ev": 0.041943410751205334,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
+   "result": null
+  },
+  {
+   "id": "919222|nba:1642907|player_points_rebounds_assists|27.5|Under",
+   "loggedAt": "2026-12-05T08:07:35.373Z",
+   "eventId": "919222",
+   "game": "Memphis Grizzlies @ Portland Trail Blazers",
+   "start": "2026-12-06T03:10:00Z",
+   "player": "Cedric Coward",
+   "playerKey": "nba:1642907",
+   "market": "player_points_rebounds_assists",
+   "line": 27.5,
+   "side": "Under",
+   "book": "bovada",
+   "odds": 2.05,
+   "fairOdds": 1.9693580511720543,
+   "ev": 0.04094834292827132,
+   "grade": "B",
+   "type": "línea",
+   "close": null,
+   "clv": null,
    "result": null
   }
  ],
- "updatedAt": "2026-12-04T22:38:29.400Z",
+ "updatedAt": "2026-12-05T08:07:35.373Z",
  "summary": {
   "A": {
-   "picks": 541,
-   "settled": 404,
-   "wins": 148,
-   "losses": 256,
-   "profit": -15.34027029343918,
-   "clvSum": 2.2814291732319862,
-   "clvN": 58,
-   "beatClose": 43,
-   "roi": -0.03797096607286926,
-   "avgClv": 0.039334985745379074
+   "picks": 570,
+   "settled": 502,
+   "wins": 183,
+   "losses": 319,
+   "profit": -20.782095581854932,
+   "clvSum": 3.2663728463959725,
+   "clvN": 82,
+   "beatClose": 59,
+   "roi": -0.04139859677660345,
+   "avgClv": 0.039833815199950884
   },
   "B": {
-   "picks": 785,
-   "settled": 575,
-   "wins": 224,
-   "losses": 351,
-   "profit": 42.41752465880427,
-   "clvSum": 4.980300776732458,
-   "clvN": 110,
-   "beatClose": 78,
-   "roi": 0.07376960810226829,
-   "avgClv": 0.045275461606658705
+   "picks": 835,
+   "settled": 722,
+   "wins": 275,
+   "losses": 447,
+   "profit": 39.76254323973937,
+   "clvSum": 8.476270183709424,
+   "clvN": 161,
+   "beatClose": 119,
+   "roi": 0.05507277457027614,
+   "avgClv": 0.05264764089260512
   }
  }
 }
